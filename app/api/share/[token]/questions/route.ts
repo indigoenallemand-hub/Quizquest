@@ -4,6 +4,7 @@ import { getPublicView } from "@/lib/question-resolver";
 import { readGuestAccess } from "@/lib/guest-access";
 import { getQuestionStatuses } from "@/lib/question-progress";
 import { chapterTitles, drawExamQuestions } from "@/lib/exam";
+import { drawSimulation } from "@/lib/simulation";
 
 export async function GET(request: Request, { params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
@@ -12,6 +13,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ toke
   const withStatus = searchParams.get("status") === "1";
   // ?exam=1: "LE TEST", a weighted random draw across every enabled chapter.
   const exam = searchParams.get("exam") === "1";
+  // ?simulation=1: "Simulateur d'examen", 8 exams (one per branch) drawn in order.
+  const simulation = searchParams.get("simulation") === "1";
 
   const link = await prisma.guestAccess.findUnique({
     where: { token },
@@ -41,6 +44,26 @@ export async function GET(request: Request, { params }: { params: Promise<{ toke
 
   const guestAccessId = await readGuestAccess(token);
   if (!guestAccessId) return NextResponse.json({ error: "Accès expiré." }, { status: 401 });
+
+  if (simulation) {
+    const titles = chapterTitles(link.quiz.themes);
+    const { branches, questions } = drawSimulation(
+      link.quiz.themes.map(({ parentThemeId, theme }) => ({
+        themeId: theme.id,
+        title: theme.title,
+        parentThemeId,
+        questions: theme.questions.map((q) => ({ ...q, themeTitle: titles.get(theme.id) })),
+      }))
+    );
+    return NextResponse.json({
+      branches,
+      themes: branches.map((b) => ({
+        id: b.key,
+        title: b.label,
+        questions: (questions.get(b.key) ?? []).map((q) => ({ ...getPublicView(q), themeTitle: q.themeTitle })),
+      })),
+    });
+  }
 
   if (exam) {
     const titles = chapterTitles(link.quiz.themes);

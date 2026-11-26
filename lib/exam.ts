@@ -66,7 +66,7 @@ export function chapterTitles(
   );
 }
 
-function shuffle<T>(items: T[]): T[] {
+export function shuffle<T>(items: T[]): T[] {
   const a = [...items];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -78,7 +78,7 @@ function shuffle<T>(items: T[]): T[] {
 // Splits `total` across buckets proportionally to `weights`, never giving a
 // bucket more than its `capacity`; what a full bucket can't take goes to the
 // others (largest-remainder rounding).
-function allocate(total: number, weights: number[], capacities: number[]): number[] {
+export function allocate(total: number, weights: number[], capacities: number[]): number[] {
   const result = weights.map(() => 0);
   let remaining = Math.min(total, capacities.reduce((s, c) => s + c, 0));
   let open = weights.map((w, i) => (w > 0 && capacities[i] > 0 ? i : -1)).filter((i) => i !== -1);

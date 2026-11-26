@@ -5,8 +5,19 @@ import Link from "next/link";
 import Calculator from "@/components/Calculator";
 import type { QuestionStatus } from "@/lib/status-summary";
 import { EXAM_DURATION_MS, swissGrade } from "@/lib/exam";
+import {
+  branchGrade,
+  SIMULATION_MIN_BRANCH_GRADE,
+  SIMULATION_PASS_AVERAGE,
+  type SimulationBranchInfo,
+} from "@/lib/simulation";
 
 const LABELS = ["A", "B", "C", "D", "E", "F", "G", "H"];
+
+// Colour of a Swiss grade: green from 5, orange from 4, red below.
+function gradeColor(grade: number): string {
+  return grade >= 5 ? "var(--qz-success)" : grade >= 4 ? "var(--qz-warning)" : "var(--qz-error)";
+}
 
 // h:mm:ss above an hour, m:ss below.
 function formatDuration(totalSeconds: number): string {
@@ -47,6 +58,9 @@ type PublicQuestion =
 
 type ThemeBlock = { id: string; title: string; questions: (PublicQuestion & { status?: QuestionStatus })[] };
 
+// branchKey: the simulator's exam (branch) the question belongs to.
+type SessionQuestion = PublicQuestion & { status?: QuestionStatus; branchKey?: string };
+
 interface AttemptResult {
   isCorrect: boolean;
   feedback?: string;
@@ -61,6 +75,7 @@ interface AnsweredRecord {
   selectedText: string;
   correctText: string;
   isCorrect: boolean;
+  branchKey?: string;
 }
 
 export default function QuizSession({
@@ -76,6 +91,7 @@ export default function QuizSession({
   onComplete,
   deadline,
   exam = false,
+  simulation = false,
 }: {
   mode: Mode;
   questionsUrl: string;
@@ -99,9 +115,17 @@ export default function QuizSession({
   // average time per answer, and a Swiss grade (1-6) on the result screen.
   // Each answer is still corrected right away, like a regular session.
   exam?: boolean;
+  // "Simulateur d'examen" (needs `exam`): the 8 branches are played one after
+  // the other in server order within the same 3-hour limit, with a short
+  // "next exam" screen between two branches; every branch's grade is only
+  // shown on the final result screen.
+  simulation?: boolean;
 }) {
   const [sessionId] = useState(() => (mode === "ENTRAINEMENT" ? undefined : crypto.randomUUID()));
-  const [questions, setQuestions] = useState<PublicQuestion[] | null>(null);
+  const [questions, setQuestions] = useState<SessionQuestion[] | null>(null);
+  const [branches, setBranches] = useState<SimulationBranchInfo[]>([]);
+  // Simulator: true while the "exam N finished" screen is shown between two branches.
+  const [intermission, setIntermission] = useState(false);
   const [loading, setLoading] = useState(true);
   const [index, setIndex] = useState(0);
   const [result, setResult] = useState<AttemptResult | null>(null);
@@ -128,8 +152,18 @@ export default function QuizSession({
   useEffect(() => {
     fetch(questionsUrl)
       .then((res) => res.json())
-      .then((data: { themes: ThemeBlock[] }) => {
-        let pool = data.themes.flatMap((t) => t.questions);
+      .then((data: { themes: ThemeBlock[]; branches?: SimulationBranchInfo[] }) => {
+        if (simulation) {
+          // Already drawn and shuffled per branch by the server: keep the branch order.
+          setQuestions(data.themes.flatMap((t) => t.questions.map((q) => ({ ...q, branchKey: t.id }))));
+          setBranches(data.branches ?? []);
+          // Opens on the "first exam" screen.
+          setIntermission(true);
+          setLoading(false);
+          setStartedAt(Date.now());
+          return;
+        }
+        let pool: SessionQuestion[] = data.themes.flatMap((t) => t.questions);
         if (section && section !== "all") pool = pool.filter((q) => q.section === section);
         pool = onlyMissed
           ? [...shuffleArray(pool.filter((q) => q.status !== "correct")), ...shuffleArray(pool.filter((q) => q.status === "correct"))]
@@ -169,7 +203,8 @@ export default function QuizSession({
     submitAnswer({ order: orderItems }, orderItems.map((el, i) => `${i + 1}. ${el}`).join(" ; "));
   }
 
-  const effectiveDeadline = deadline ?? (exam && startedAt !== null ? startedAt + EXAM_DURATION_MS : undefined);
+  const effectiveDeadline =
+    deadline ?? (exam && startedAt !== null ? startedAt + EXAM_DURATION_MS : undefined);
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
     // endedAt is set when the test is handed in: the clock stops there.
@@ -244,6 +279,7 @@ export default function QuizSession({
         selectedText,
         correctText: data.correctAnswerText ?? "",
         isCorrect: data.isCorrect,
+        branchKey: current.branchKey,
       },
     ]);
   }
@@ -274,6 +310,13 @@ export default function QuizSession({
       const target = e.target as HTMLElement | null;
       if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable)) return;
 
+      if (intermission) {
+        if ((e.key === "Enter" || e.key === " ") && !e.repeat) {
+          e.preventDefault();
+          setIntermission(false);
+        }
+        return;
+      }
       if (result) {
         if ((e.key === "Enter" || e.key === " ") && !e.repeat) {
           // preventDefault also stops a focused button from firing its own click.
@@ -327,6 +370,9 @@ export default function QuizSession({
 
   function next() {
     if (exam && questions && index + 1 >= questions.length) setEndedAt(Date.now());
+    if (simulation && questions && index + 1 < questions.length && questions[index + 1].branchKey !== current?.branchKey) {
+      setIntermission(true);
+    }
     resetAnswerState();
     setIndex((i) => i + 1);
   }
@@ -334,6 +380,169 @@ export default function QuizSession({
   if (loading || (finished && onComplete)) return <div className="qz-quiz-screen px-6 py-10">Chargement...</div>;
   if (!questions || questions.length === 0) {
     return <div className="qz-quiz-screen px-6 py-10">Aucune question disponible.</div>;
+  }
+
+  if (simulation && finished) {
+    const results = branches
+      .filter((b) => b.count > 0)
+      .map((b) => {
+        const correct = answers.filter((a) => a.branchKey === b.key && a.isCorrect).length;
+        return { ...b, correct, grade: branchGrade(correct, b.count) };
+      });
+    const pending = branches.filter((b) => b.count === 0);
+    const average = results.length > 0 ? results.reduce((s, r) => s + r.grade, 0) / results.length : 1;
+    const worst = results.length > 0 ? Math.min(...results.map((r) => r.grade)) : 1;
+    const averageOk = average >= SIMULATION_PASS_AVERAGE;
+    const worstOk = worst >= SIMULATION_MIN_BRANCH_GRADE;
+    const passed = averageOk && worstOk && results.length > 0;
+    const unanswered = questions.length - answers.length;
+    const wrongAnswers = answers.filter((a) => !a.isCorrect);
+    const labelOf = new Map(branches.map((b) => [b.key, b.label]));
+
+    return (
+      <div className="qz-quiz-screen px-6 py-10">
+        <div className="qz-result-card" style={{ maxWidth: 680 }}>
+          <div className="qz-result-emoji">{passed ? "🎓" : "📝"}</div>
+          <h1 className="qz-result-title">{timedOut ? "Temps ecoule !" : "Simulation terminee !"}</h1>
+
+          <div className="qz-score-display" style={{ color: passed ? "var(--qz-success)" : "var(--qz-error)" }}>
+            <span className="qz-score-fraction">Moyenne : {average.toFixed(2)}</span>
+            <span className="qz-score-percent">{passed ? "Examen reussi" : "Examen echoue"}</span>
+          </div>
+
+          <div className="qz-sim-rules">
+            <span className="qz-sim-rule" style={{ color: averageOk ? "var(--qz-success)" : "var(--qz-error)" }}>
+              {averageOk ? "✓" : "✗"} Moyenne d&apos;au moins {SIMULATION_PASS_AVERAGE} ({average.toFixed(2)})
+            </span>
+            <span className="qz-sim-rule" style={{ color: worstOk ? "var(--qz-success)" : "var(--qz-error)" }}>
+              {worstOk ? "✓" : "✗"} Aucune branche sous {SIMULATION_MIN_BRANCH_GRADE} (plus basse : {worst.toFixed(1)})
+            </span>
+          </div>
+
+          <table className="qz-sim-table">
+            <thead>
+              <tr>
+                <th>Examen</th>
+                <th className="qz-sim-num">Bonnes</th>
+                <th className="qz-sim-num">Note</th>
+              </tr>
+            </thead>
+            <tbody>
+              {branches.map((b, i) => {
+                const r = results.find((x) => x.key === b.key);
+                return (
+                  <tr key={b.key}>
+                    <td>
+                      {i + 1}. {b.label}
+                      <span className="qz-sim-branch-sub">{b.matieres.join(" · ")}</span>
+                    </td>
+                    {r ? (
+                      <>
+                        <td className="qz-sim-num">
+                          {r.correct} / {r.count}
+                          {r.count < b.planned && <span className="qz-sim-branch-sub">prevu : {b.planned}</span>}
+                        </td>
+                        <td className="qz-sim-num qz-sim-grade" style={{ color: gradeColor(r.grade) }}>
+                          {r.grade.toFixed(1)}
+                        </td>
+                      </>
+                    ) : (
+                      <td colSpan={2} className="qz-sim-num qz-sim-pending">
+                        pas encore de questions
+                      </td>
+                    )}
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+
+          <p className="qz-result-message" style={{ fontSize: "0.8125rem" }}>
+            Note de chaque branche = bonnes / questions x 5 + 1, arrondie au demi-point. Note finale = moyenne des branches.
+          </p>
+
+          {pending.length > 0 && (
+            <div className="qz-sim-warning">
+              Simulation incomplete, exclu de la moyenne faute de questions dans le quiz :{" "}
+              {pending.map((b) => b.label).join(", ")}.
+            </div>
+          )}
+
+          <div className="qz-result-stats">
+            <div className="qz-stat">
+              <span className="qz-stat-value">{formatDuration(elapsedSeconds)}</span>
+              <span className="qz-stat-label">Temps utilise (max {formatDuration(EXAM_DURATION_MS / 1000)})</span>
+            </div>
+            <div className="qz-stat">
+              <span className="qz-stat-value">{averageSeconds === null ? "-" : formatDuration(averageSeconds)}</span>
+              <span className="qz-stat-label">Temps moyen par question</span>
+            </div>
+            {unanswered > 0 && (
+              <div className="qz-stat">
+                <span className="qz-stat-value">{unanswered}</span>
+                <span className="qz-stat-label">Sans reponse (comptees fausses)</span>
+              </div>
+            )}
+          </div>
+
+          {wrongAnswers.length > 0 && (
+            <div style={{ width: "100%", display: "flex", flexDirection: "column", gap: "1rem" }}>
+              <button type="button" className="qz-btn-secondary" onClick={() => setShowReview((v) => !v)}>
+                {showReview ? "Masquer" : "Revoir"} les {wrongAnswers.length} mauvaises reponses
+              </button>
+              {showReview && (
+                <div className="qz-review-list">
+                  {wrongAnswers.map((a, i) => (
+                    <div key={i} className="qz-review-item">
+                      {a.branchKey && <span className="qz-sim-branch-sub">{labelOf.get(a.branchKey)}</span>}
+                      <p className="qz-review-question">
+                        {i + 1}. {a.question}
+                      </p>
+                      <p className="qz-review-wrong">Reponse donnee : {a.selectedText || "(pas de reponse)"}</p>
+                      <p className="qz-review-correct">Bonne reponse : {a.correctText}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          <Link href={backHref} className="qz-btn-primary">
+            Retour au quiz
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  // Simulator: the current question's branch and its position within it.
+  const branchIndex = simulation && current ? branches.findIndex((b) => b.key === current.branchKey) : -1;
+  const branch = branchIndex >= 0 ? branches[branchIndex] : undefined;
+  const firstOfBranch = branch ? questions.findIndex((x) => x.branchKey === branch.key) : 0;
+
+  // Announces the next branch only: the grades are kept for the final screen.
+  if (simulation && intermission && branch) {
+    return (
+      <div className="qz-quiz-screen px-6 py-10">
+        <div className="qz-result-card">
+          {secondsLeft !== null && (
+            <span className={`qz-score-pill qz-timer-pill ${secondsLeft <= 600 ? "is-urgent" : ""}`} title="Temps restant">
+              ⏱ {formatDuration(secondsLeft)}
+            </span>
+          )}
+          <span className="qz-sim-step">
+            Prochain examen ({branchIndex + 1} / {branches.length})
+          </span>
+          <h1 className="qz-result-title">{branch.label}</h1>
+          <p className="qz-result-message">
+            {branch.count} questions · {branch.matieres.join(" · ")}
+          </p>
+          <button type="button" className="qz-btn-primary" onClick={() => setIntermission(false)}>
+            Commencer l&apos;examen
+          </button>
+        </div>
+      </div>
+    );
   }
 
   if (exam && finished) {
@@ -512,7 +721,16 @@ export default function QuizSession({
       <div className="qz-quiz-header">
         <div className="qz-progress-info">
           <span className="qz-question-counter">
-            Question {index + 1} / {questions.length}
+            {branch ? (
+              <>
+                Examen {branchIndex + 1} / {branches.length} · {branch.label} · Question {index - firstOfBranch + 1} /{" "}
+                {branch.count}
+              </>
+            ) : (
+              <>
+                Question {index + 1} / {questions.length}
+              </>
+            )}
           </span>
           <div className="qz-header-right">
             {secondsLeft !== null && (
@@ -535,7 +753,7 @@ export default function QuizSession({
                   setEndedAt(Date.now());
                   setEndedEarly(true);
                 }} disabled={submitting}>
-                Terminer le test
+                {simulation ? "Terminer la simulation" : "Terminer le test"}
               </button>
             )}
             <Link href={backHref} className="qz-btn-quit">

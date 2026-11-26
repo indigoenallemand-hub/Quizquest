@@ -5,6 +5,7 @@ import { getSessionUserId } from "@/lib/session-user";
 import { canAccessQuiz } from "@/lib/quiz-access";
 import { getQuestionStatuses } from "@/lib/question-progress";
 import { chapterTitles, drawExamQuestions } from "@/lib/exam";
+import { drawSimulation } from "@/lib/simulation";
 
 // Returns the resolved, answer-safe question set for a full quiz session:
 // CALCUL questions get fresh server-generated variables on every call.
@@ -18,6 +19,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   const withStatus = searchParams.get("status") === "1";
   // ?exam=1: "LE TEST", a weighted random draw across every enabled chapter.
   const exam = searchParams.get("exam") === "1";
+  // ?simulation=1: "Simulateur d'examen", 8 exams (one per branch) drawn in order.
+  const simulation = searchParams.get("simulation") === "1";
 
   const quiz = await prisma.quiz.findUnique({
     where: { id },
@@ -41,6 +44,26 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
     },
   });
   if (!quiz || !canAccessQuiz(quiz, userId)) return NextResponse.json({ error: "Quiz introuvable." }, { status: 404 });
+
+  if (simulation) {
+    const titles = chapterTitles(quiz.themes);
+    const { branches, questions } = drawSimulation(
+      quiz.themes.map(({ parentThemeId, theme }) => ({
+        themeId: theme.id,
+        title: theme.title,
+        parentThemeId,
+        questions: theme.questions.map((q) => ({ ...q, themeId: theme.id, themeTitle: titles.get(theme.id) })),
+      }))
+    );
+    return NextResponse.json({
+      branches,
+      themes: branches.map((b) => ({
+        id: b.key,
+        title: b.label,
+        questions: (questions.get(b.key) ?? []).map((q) => ({ ...getPublicView(q), themeId: q.themeId, themeTitle: q.themeTitle })),
+      })),
+    });
+  }
 
   if (exam) {
     const titles = chapterTitles(quiz.themes);

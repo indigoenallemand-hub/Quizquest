@@ -15,12 +15,15 @@ export default function SessionPageClient({
   const { id: quizId } = use(params);
   const { mode: modeParam, themeId, section, count, missed, points, grid } = use(searchParams);
   // mode=EXAM is "LE TEST": graded like a QCM session, see QuizSession's `exam`.
-  const exam = modeParam === "EXAM";
+  // mode=SIMULATION is the "Simulateur d'examen": 8 exams, one per branch.
+  const simulation = modeParam === "SIMULATION";
+  const exam = modeParam === "EXAM" || simulation;
   const mode = exam ? "QCM" : modeParam === "QCM" || modeParam === "REPONSE_LIBRE" ? modeParam : "ENTRAINEMENT";
   const onlyMissed = mode === "ENTRAINEMENT" && missed === "1";
 
   const questionsParams = new URLSearchParams();
-  if (exam) questionsParams.set("exam", "1");
+  if (simulation) questionsParams.set("simulation", "1");
+  else if (exam) questionsParams.set("exam", "1");
   else if (themeId) questionsParams.set("themeId", themeId);
   if (onlyMissed) questionsParams.set("status", "1");
   const questionsUrl = `/api/quizzes/${quizId}/questions${questionsParams.size ? `?${questionsParams.toString()}` : ""}`;
@@ -40,6 +43,7 @@ export default function SessionPageClient({
       count={count ? Number(count) : undefined}
       onlyMissed={onlyMissed}
       exam={exam}
+      simulation={simulation}
       allowComment={!exam}
       quizId={isOwner ? quizId : undefined}
     />
