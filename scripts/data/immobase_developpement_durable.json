@@ -1,0 +1,1328 @@
+{
+  "title": "Développement durable",
+  "description": "Immobase — Développement durable et immobilier : 3 piliers et 4 principes, Constitution, Stratégie énergétique 2050, LEne, MoPEC et SIA 380/1, CECB et Minergie, Programme Bâtiments et conditions de subvention, utilisation rationnelle de l'énergie et pollutions dans les bâtiments (amiante, radon, plomb, COV).",
+  "questions": [
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Quels sont les 3 piliers du développement durable ?",
+        "propositions": [
+          "La qualité environnementale",
+          "L'équité sociale",
+          "L'efficacité économique",
+          "La croissance démographique",
+          "La souveraineté fiscale"
+        ],
+        "reponses_correctes": [
+          "L'équité sociale",
+          "L'efficacité économique",
+          "La qualité environnementale"
+        ],
+        "explication": "Le développement durable cherche à prendre en compte simultanément ces 3 piliers."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Quels sont les 4 principes fondamentaux du développement durable ?",
+        "propositions": [
+          "La précaution",
+          "La rentabilité",
+          "La concurrence",
+          "La participation",
+          "La responsabilité",
+          "La solidarité"
+        ],
+        "reponses_correctes": [
+          "La solidarité",
+          "La précaution",
+          "La participation",
+          "La responsabilité"
+        ],
+        "explication": "Les 3 piliers s'appuient sur 4 principes : solidarité, précaution, participation et responsabilité."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Que vise le pilier « équité sociale » ?",
+        "propositions": [
+          "Réparer les pollutions",
+          "Préserver les ressources naturelles",
+          "Satisfaire les besoins essentiels de l'humanité et réduire les inégalités",
+          "Assurer une gestion financière saine"
+        ],
+        "reponse_correcte": "Satisfaire les besoins essentiels de l'humanité et réduire les inégalités",
+        "explication": "Équité sociale : besoins essentiels et réduction des inégalités entre individus."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Que vise le pilier « efficacité économique » ?",
+        "propositions": [
+          "Une gestion saine et durable sans préjudice pour l'environnement et le social",
+          "Le partage des ressources entre générations",
+          "La réduction des impôts",
+          "La maximisation des profits à court terme"
+        ],
+        "reponse_correcte": "Une gestion saine et durable sans préjudice pour l'environnement et le social",
+        "explication": "Efficacité économique : gestion saine et durable, sans nuire à l'environnement ni au social."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Que vise le pilier « qualité environnementale » ?",
+        "propositions": [
+          "Réduire les inégalités sociales",
+          "Préserver les ressources naturelles à long terme et limiter les impacts environnementaux",
+          "Augmenter la rentabilité des immeubles",
+          "Favoriser la participation de tous"
+        ],
+        "reponse_correcte": "Préserver les ressources naturelles à long terme et limiter les impacts environnementaux",
+        "explication": "Qualité environnementale : préserver les ressources, maintenir l'équilibre écologique, limiter les impacts."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Quel principe est illustré par le « pollueur-payeur » ?",
+        "propositions": [
+          "La solidarité",
+          "La précaution",
+          "La participation",
+          "La responsabilité"
+        ],
+        "reponse_correcte": "La responsabilité",
+        "explication": "Responsabilité : celui qui abîme, dégrade ou pollue, répare."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Quel principe consiste à préserver les ressources pour les générations futures ?",
+        "propositions": [
+          "La participation",
+          "L'efficacité économique",
+          "La responsabilité",
+          "La solidarité"
+        ],
+        "reponse_correcte": "La solidarité",
+        "explication": "Solidarité : partage des ressources entre pays, peuples, générations et membres d'une même société."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Quel principe s'applique aux décisions lorsqu'on sait qu'il existe des risques, comme le CO2 et l'effet de serre ?",
+        "propositions": [
+          "La participation",
+          "La solidarité",
+          "La précaution",
+          "L'équité sociale"
+        ],
+        "reponse_correcte": "La précaution",
+        "explication": "Précaution : agir prudemment quand on sait qu'il existe des risques."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Piliers et principes",
+      "content": {
+        "enonce": "Quel principe demande l'implication de toutes les classes sociales pour réussir des projets durables ?",
+        "propositions": [
+          "La qualité environnementale",
+          "La participation",
+          "La responsabilité",
+          "La précaution"
+        ],
+        "reponse_correcte": "La participation",
+        "explication": "Participation : de tout un chacun, afin d'assurer la réussite de projets durables."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quelles prescriptions encadrent le développement durable dans le bâtiment en Suisse ?",
+        "propositions": [
+          "La Stratégie énergétique 2050 de l'OFEN",
+          "La Constitution fédérale (Cst)",
+          "L'OBLF",
+          "Le Code des frais de construction (CFC)",
+          "La loi sur l'énergie (LEne)",
+          "Le MoPEC"
+        ],
+        "reponses_correctes": [
+          "La Constitution fédérale (Cst)",
+          "La loi sur l'énergie (LEne)",
+          "Le MoPEC",
+          "La Stratégie énergétique 2050 de l'OFEN"
+        ],
+        "explication": "Prescriptions : Cst, OFEN/Stratégie 2050, LEne, EnDK, MoPEC. S'y ajoutent la norme SIA 380/1 et le label Minergie."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quel article de la Constitution fédérale traite du développement durable ?",
+        "propositions": [
+          "L'art. 73",
+          "L'art. 89",
+          "L'art. 109",
+          "L'art. 74"
+        ],
+        "reponse_correcte": "L'art. 73",
+        "explication": "Art. 73 Cst : équilibre durable entre la nature et son utilisation par l'être humain. Art. 74 : protection de l'environnement. Art. 89 : politique énergétique."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Selon l'art. 89 Cst, à qui reviennent au premier chef les mesures concernant la consommation d'énergie dans les bâtiments ?",
+        "propositions": [
+          "Aux propriétaires",
+          "Aux communes",
+          "Aux cantons",
+          "À la Confédération"
+        ],
+        "reponse_correcte": "Aux cantons",
+        "explication": "Les mesures concernant la consommation d'énergie dans les bâtiments sont au premier chef du ressort des cantons."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quel article de la Constitution traite de la protection de l'environnement ?",
+        "propositions": [
+          "L'art. 89",
+          "L'art. 74",
+          "L'art. 8",
+          "L'art. 73"
+        ],
+        "reponse_correcte": "L'art. 74",
+        "explication": "Art. 74 : la Confédération légifère sur la protection de l'être humain et de son environnement contre les atteintes nuisibles ou incommodantes."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quel événement a rendu nécessaire la réorientation de la stratégie énergétique suisse (Stratégie 2050) ?",
+        "propositions": [
+          "Le non-remplacement des centrales nucléaires",
+          "L'adhésion à l'Union européenne",
+          "L'interdiction du chauffage au bois",
+          "La fin des importations d'électricité"
+        ],
+        "reponse_correcte": "Le non-remplacement des centrales nucléaires",
+        "explication": "Il faut compenser la part d'électricité d'origine nucléaire, les centrales n'étant pas remplacées."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quelles sont les priorités de la Stratégie énergétique 2050 ?",
+        "propositions": [
+          "Construire de nouvelles centrales nucléaires",
+          "Supprimer toutes les importations",
+          "Réduire la consommation d'énergie",
+          "Développer les réseaux",
+          "Élargir l'offre",
+          "Renforcer la recherche sur les énergies"
+        ],
+        "reponses_correctes": [
+          "Réduire la consommation d'énergie",
+          "Élargir l'offre",
+          "Développer les réseaux",
+          "Renforcer la recherche sur les énergies"
+        ],
+        "explication": "Priorités : réduire la consommation, élargir l'offre, maintenir les importations, développer les réseaux et renforcer la recherche."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quel était l'objectif 2020 de recul de la consommation d'énergie par personne (référence an 2000) ?",
+        "propositions": [
+          "−3 %",
+          "−43 %",
+          "−16 %",
+          "−50 %"
+        ],
+        "reponse_correcte": "−16 %",
+        "explication": "Objectif 2020 : −16 % d'énergie et −3 % d'électricité par personne. Objectif atteint (−17,2 % et −6,4 %)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quel est l'objectif 2035 de recul de la consommation d'énergie par personne ?",
+        "propositions": [
+          "−13 %",
+          "−80 %",
+          "−43 %",
+          "−16 %"
+        ],
+        "reponse_correcte": "−43 %",
+        "explication": "Objectif 2035 : −43 % d'énergie et −13 % d'électricité par personne, par rapport à l'an 2000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quel est l'objectif 2035 de recul de la consommation d'électricité par personne ?",
+        "propositions": [
+          "−30 %",
+          "−13 %",
+          "−3 %",
+          "−43 %"
+        ],
+        "reponse_correcte": "−13 %",
+        "explication": "Objectif 2035 : −13 % d'électricité par personne (et −43 % d'énergie)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Quelle est l'année de référence des objectifs de la Stratégie 2050 ?",
+        "propositions": [
+          "2020",
+          "2010",
+          "L'an 2000",
+          "1990"
+        ],
+        "reponse_correcte": "L'an 2000",
+        "explication": "Les objectifs de diminution se calculent par rapport à l'an 2000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Les objectifs 2020 de la Stratégie 2050 ont-ils été atteints ?",
+        "propositions": [
+          "Oui : −17,2 % d'énergie et −6,4 % d'électricité par personne",
+          "Seulement pour l'électricité",
+          "Non, la consommation a augmenté",
+          "Seulement pour l'énergie globale"
+        ],
+        "reponse_correcte": "Oui : −17,2 % d'énergie et −6,4 % d'électricité par personne",
+        "explication": "Objectif atteint : −17,2 % d'énergie globale et −6,4 % d'électricité par personne."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases légales et Stratégie 2050",
+      "content": {
+        "enonce": "Qu'est-ce que l'EnDK ?",
+        "propositions": [
+          "Un label de construction",
+          "Une norme SIA",
+          "L'Office fédéral de l'énergie",
+          "La Conférence des directeurs cantonaux de l'énergie"
+        ],
+        "reponse_correcte": "La Conférence des directeurs cantonaux de l'énergie",
+        "explication": "L'EnDK est le centre de compétences en énergie commun des cantons. Elle publie notamment le MoPEC et le Programme Bâtiments."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "Quelle part de l'énergie primaire en Suisse les bâtiments consomment-ils ?",
+        "propositions": [
+          "Près de la moitié (environ 46 %)",
+          "Environ 10 %",
+          "Environ 25 %",
+          "Plus de 80 %"
+        ],
+        "reponse_correcte": "Près de la moitié (environ 46 %)",
+        "explication": "Les bâtiments consomment près de la moitié de l'énergie primaire en Suisse (46,2 %)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "Dans la consommation d'énergie des bâtiments, quelle part revient au chauffage et à l'eau chaude sanitaire ?",
+        "propositions": [
+          "6 %",
+          "14 %",
+          "46 %",
+          "30 %"
+        ],
+        "reponse_correcte": "30 %",
+        "explication": "Chauffage et ECS : 30 %, électricité : 14 %, construction et entretien : 6 %."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "Quelle part de l'énergie primaire est utilisée pour la construction et l'entretien des bâtiments ?",
+        "propositions": [
+          "6 %",
+          "20 %",
+          "30 %",
+          "14 %"
+        ],
+        "reponse_correcte": "6 %",
+        "explication": "Construction et entretien : 6 % (chauffage et ECS 30 %, électricité 14 %)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "Quelle part de l'énergie finale consommée en Suisse provient d'énergies non renouvelables ?",
+        "propositions": [
+          "Environ 50 %",
+          "Environ 20 %",
+          "Moins de 5 %",
+          "Environ 80 %"
+        ],
+        "reponse_correcte": "Environ 80 %",
+        "explication": "Environ 80 % de l'énergie finale consommée en Suisse est d'origine non renouvelable."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "Quelle part de la production de chaleur se fait actuellement avec des énergies fossiles ?",
+        "propositions": [
+          "70 % à 80 %",
+          "10 % à 20 %",
+          "Moins de 5 %",
+          "40 % à 50 %"
+        ],
+        "reponse_correcte": "70 % à 80 %",
+        "explication": "70 à 80 % de la production de chaleur se fait encore avec des énergies fossiles (gaz, produits pétroliers)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "Quelle est la consommation d'eau potable d'environ une personne par jour ?",
+        "propositions": [
+          "Environ 20 litres",
+          "Environ 160 litres",
+          "Environ 500 litres",
+          "Environ 1'000 litres"
+        ],
+        "reponse_correcte": "Environ 160 litres",
+        "explication": "La consommation d'eau potable est d'environ 160 litres par jour et par personne."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "L'aération des locaux est-elle recommandée malgré les pertes de chaleur ?",
+        "propositions": [
+          "Non, elle doit être évitée",
+          "Oui, c'est une mesure indispensable (SIA 180)",
+          "Seulement en été",
+          "Seulement dans les locaux commerciaux"
+        ],
+        "reponse_correcte": "Oui, c'est une mesure indispensable (SIA 180)",
+        "explication": "L'aération est indispensable (SIA 180) mais provoque des pertes de chaleur : d'où l'intérêt de l'aération contrôlée avec récupération de chaleur."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Consommation d'énergie des bâtiments",
+      "content": {
+        "enonce": "Comment passe-t-on de l'énergie primaire à l'énergie finale ?",
+        "propositions": [
+          "Il n'y a aucun lien entre les deux",
+          "L'énergie primaire est directement l'énergie consommée chez soi",
+          "Par la transformation d'agents primaires (atome, eau, soleil, fossiles) en agents secondaires (électricité, hydrogène…) puis en consommation finale",
+          "L'énergie finale est produite avant l'énergie primaire"
+        ],
+        "reponse_correcte": "Par la transformation d'agents primaires (atome, eau, soleil, fossiles) en agents secondaires (électricité, hydrogène…) puis en consommation finale",
+        "explication": "Agent primaire (kWh potentiels) → agent secondaire (kWh transformés) → consommation finale (kWh demandés : lumière, chaleur, mécanique)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Sur quelle norme SIA le MoPEC s'appuie-t-il pour ses prescriptions énergétiques ?",
+        "propositions": [
+          "SIA 180",
+          "SIA 416",
+          "SIA 118",
+          "SIA 380/1"
+        ],
+        "reponse_correcte": "SIA 380/1",
+        "explication": "Le MoPEC se base sur la norme SIA 380/1. La plupart des cantons s'y réfèrent, et plus de la moitié ont des critères plus sévères."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Qu'est-ce que le MoPEC ?",
+        "propositions": [
+          "Un programme de subventions",
+          "Le modèle de prescriptions énergétiques des cantons, qui sert de guide pour réviser les lois cantonales sur l'énergie",
+          "Une loi fédérale obligatoire",
+          "Un label privé comme Minergie"
+        ],
+        "reponse_correcte": "Le modèle de prescriptions énergétiques des cantons, qui sert de guide pour réviser les lois cantonales sur l'énergie",
+        "explication": "Le MoPEC sert de guide pour la révision des lois cantonales sur l'énergie. Il est publié par l'EnDK."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Quelle part minimale d'énergies renouvelables le MoPEC exige-t-il ?",
+        "propositions": [
+          "20 %",
+          "5 %",
+          "100 %",
+          "50 %"
+        ],
+        "reponse_correcte": "20 %",
+        "explication": "Le MoPEC exige au minimum 20 % d'énergies renouvelables."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Selon le MoPEC, quels besoins de chaleur maximaux pour un bâtiment neuf (chauffage + ECS) ?",
+        "propositions": [
+          "1 litre par m² et par an",
+          "7,5 litres par m² et par an",
+          "15 litres par m² et par an",
+          "4,8 litres d'équivalent mazout par m² et par an"
+        ],
+        "reponse_correcte": "4,8 litres d'équivalent mazout par m² et par an",
+        "explication": "Bâtiment neuf : 4,8 l d'équivalent mazout/m²/an, soit 4 à 5 fois moins qu'un bâtiment typique des années 1970."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Selon le MoPEC, quels besoins de chaleur maximaux pour un bâtiment entièrement rénové ?",
+        "propositions": [
+          "7,5 litres par m² et par an",
+          "4,8 litres par m² et par an",
+          "3 litres par m² et par an",
+          "20 litres par m² et par an"
+        ],
+        "reponse_correcte": "7,5 litres par m² et par an",
+        "explication": "Bâtiment entièrement rénové : 7,5 l/m²/an au maximum (neuf : 4,8 l)."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Quels sont les objectifs du MoPEC dans les grandes lignes ?",
+        "propositions": [
+          "Définir des exigences légales mesurables",
+          "Prescrire des objectifs plutôt que des procédures",
+          "Imposer une solution identique dans tous les cantons",
+          "Interdire tout chauffage au gaz dès aujourd'hui",
+          "Édicter des prescriptions seulement là où l'effet énergétique est significatif",
+          "Laisser une marge de manœuvre aux cantons"
+        ],
+        "reponses_correctes": [
+          "Prescrire des objectifs plutôt que des procédures",
+          "Définir des exigences légales mesurables",
+          "Laisser une marge de manœuvre aux cantons",
+          "Édicter des prescriptions seulement là où l'effet énergétique est significatif"
+        ],
+        "explication": "Le MoPEC veut des prescriptions applicables, mesurables, axées sur les objectifs, avec une marge pour des solutions sur mesure."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Que veut dire CECB ?",
+        "propositions": [
+          "Certificat énergétique cantonal des bâtiments",
+          "Code européen de construction bas carbone",
+          "Conférence des experts en construction du bâtiment",
+          "Contrôle environnemental des chauffages et bâtiments"
+        ],
+        "reponse_correcte": "Certificat énergétique cantonal des bâtiments",
+        "explication": "Le CECB indique la consommation d'énergie d'un bâtiment lors d'une utilisation standard. Le MoPEC veut généraliser son utilisation."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Quelles consommations le CECB prend-il en compte ?",
+        "propositions": [
+          "Les autres consommateurs électriques",
+          "Le chauffage",
+          "La consommation de carburant des voitures des habitants",
+          "L'éclairage",
+          "L'eau chaude sanitaire"
+        ],
+        "reponses_correctes": [
+          "Le chauffage",
+          "L'eau chaude sanitaire",
+          "L'éclairage",
+          "Les autres consommateurs électriques"
+        ],
+        "explication": "Le CECB indique la consommation en chauffage, ECS, éclairage et autres consommateurs électriques, en utilisation standard."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Comment le CECB classe-t-il les bâtiments ?",
+        "propositions": [
+          "Par étoiles, de 1 à 5",
+          "De A (très efficace) à G (peu efficace)",
+          "De 1 à 10",
+          "De G (très efficace) à A (peu efficace)"
+        ],
+        "reponse_correcte": "De A (très efficace) à G (peu efficace)",
+        "explication": "Classes de A à G, de « très efficace » à « peu efficace » énergétiquement."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Quels sont les 2 groupes d'analyse du CECB ?",
+        "propositions": [
+          "L'efficacité de l'enveloppe",
+          "L'efficacité acoustique",
+          "L'efficacité globale",
+          "L'efficacité sociale",
+          "L'efficacité fiscale"
+        ],
+        "reponses_correctes": [
+          "L'efficacité de l'enveloppe",
+          "L'efficacité globale"
+        ],
+        "explication": "Le CECB analyse l'efficacité de l'enveloppe et l'efficacité énergétique globale."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "À quoi sert notamment le CECB, en plus de mesurer la consommation ?",
+        "propositions": [
+          "À fixer le loyer maximal",
+          "À comparer le bâtiment avec d'autres et à proposer des mesures d'optimisation",
+          "À calculer l'impôt foncier",
+          "À obtenir un permis d'habiter"
+        ],
+        "reponse_correcte": "À comparer le bâtiment avec d'autres et à proposer des mesures d'optimisation",
+        "explication": "Il permet une comparaison avec d'autres bâtiments et propose des mesures d'optimisation."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Qu'est-ce que Minergie ?",
+        "propositions": [
+          "Une loi fédérale",
+          "Un label (standard de construction), déjà appliqué par certains cantons pour leur parc immobilier",
+          "Une ordonnance cantonale obligatoire",
+          "Un impôt sur l'énergie"
+        ],
+        "reponse_correcte": "Un label (standard de construction), déjà appliqué par certains cantons pour leur parc immobilier",
+        "explication": "Minergie est un label/standard, distinct des prescriptions légales et des normes SIA."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "MoPEC, CECB et Minergie",
+      "content": {
+        "enonce": "Selon la LEne, de combien l'isolation thermique peut-elle dépasser pour le calcul des distances aux limites dans un bâtiment Minergie ou MoPEC ?",
+        "propositions": [
+          "1 mètre au plus",
+          "50 cm au plus",
+          "5 cm au plus",
+          "20 cm au plus"
+        ],
+        "reponse_correcte": "20 cm au plus",
+        "explication": "Pour les bâtiments qui respectent au moins Minergie ou le MoPEC, un dépassement de 20 cm au plus est autorisé pour l'isolation (distances, hauteur, alignement…)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quel programme encourage l'amélioration de l'efficacité énergétique des bâtiments par des subventions ?",
+        "propositions": [
+          "Le Programme SIA",
+          "Le Programme Minergie",
+          "Le Programme OBLF",
+          "Le Programme Bâtiments"
+        ],
+        "reponse_correcte": "Le Programme Bâtiments",
+        "explication": "La Confédération et les cantons ont mis en place le Programme Bâtiments (dasgebaeudeprogramm.ch)."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quelles sont les conditions d'octroi d'une subvention du Programme Bâtiments ?",
+        "propositions": [
+          "Le montant par requête doit atteindre au minimum CHF 3'000",
+          "La demande doit être déposée avant le début des travaux",
+          "Le bâtiment doit dater d'avant l'an 2000",
+          "Le bâtiment doit être construit après 2010",
+          "La demande peut être déposée après la fin des travaux",
+          "Il doit être chauffé"
+        ],
+        "reponses_correctes": [
+          "Le bâtiment doit dater d'avant l'an 2000",
+          "Il doit être chauffé",
+          "La demande doit être déposée avant le début des travaux",
+          "Le montant par requête doit atteindre au minimum CHF 3'000"
+        ],
+        "explication": "Critères : bâtiment d'avant 2000, chauffé, demande avant les travaux, minimum CHF 3'000 ; CECB Plus au-delà de CHF 10'000 ; travaux dans les 24 mois."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quand la demande de subvention doit-elle être déposée ?",
+        "propositions": [
+          "Pendant les travaux",
+          "Avant le début des travaux",
+          "Dans l'année suivant les travaux",
+          "Après la fin des travaux"
+        ],
+        "reponse_correcte": "Avant le début des travaux",
+        "explication": "La demande doit impérativement être déposée avant le début des travaux."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quel montant minimal une requête de subvention doit-elle atteindre ?",
+        "propositions": [
+          "CHF 10'000",
+          "CHF 3'000",
+          "CHF 500",
+          "CHF 50'000"
+        ],
+        "reponse_correcte": "CHF 3'000",
+        "explication": "Le montant par requête doit atteindre au minimum CHF 3'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "À partir de quel montant subventionné un CECB Plus est-il obligatoire ?",
+        "propositions": [
+          "Plus de CHF 10'000",
+          "Plus de CHF 50'000",
+          "Plus de CHF 3'000",
+          "Il n'est jamais obligatoire"
+        ],
+        "reponse_correcte": "Plus de CHF 10'000",
+        "explication": "Si le montant subventionné dépasse CHF 10'000, un CECB Plus est obligatoire."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Dans quel délai les travaux subventionnés doivent-ils être réalisés ?",
+        "propositions": [
+          "5 ans",
+          "12 mois",
+          "24 mois",
+          "6 mois"
+        ],
+        "reponse_correcte": "24 mois",
+        "explication": "Les travaux doivent être réalisés dans un délai de 24 mois."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Le remplacement des fenêtres seul est-il encore subventionné par le Programme Bâtiments ?",
+        "propositions": [
+          "Oui, mais seulement à Genève",
+          "Oui, si le bâtiment date d'après 2000",
+          "Oui, à 100 %",
+          "Non, il n'est plus subventionné"
+        ],
+        "reponse_correcte": "Non, il n'est plus subventionné",
+        "explication": "Le remplacement des fenêtres n'est plus subventionné. En revanche, ces travaux restent fiscalement déductibles comme économies d'énergie."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Faut-il se renseigner aussi auprès de la commune pour des subventions ?",
+        "propositions": [
+          "Oui, certaines communes octroient aussi des subventions",
+          "Seulement pour les bâtiments publics",
+          "Non, les communes n'ont pas le droit de subventionner",
+          "Non, seule la Confédération subventionne"
+        ],
+        "reponse_correcte": "Oui, certaines communes octroient aussi des subventions",
+        "explication": "Il peut y avoir des subventions communales : il faut se renseigner au cas par cas selon le lieu de l'objet."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quelle amélioration de l'efficacité énergétique des bâtiments vise-t-on pour atteindre les objectifs de la Stratégie 2050 ?",
+        "propositions": [
+          "Environ 5 %",
+          "100 %",
+          "Environ 20 %",
+          "Plus de 50 %"
+        ],
+        "reponse_correcte": "Plus de 50 %",
+        "explication": "Il s'agit d'une amélioration de plus de 50 % de l'efficacité énergétique des bâtiments."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quels travaux améliorent l'efficacité énergétique de l'enveloppe et du bâtiment ?",
+        "propositions": [
+          "Changer les boîtes aux lettres",
+          "Remplacer les fenêtres",
+          "Repeindre les cages d'escalier",
+          "Isoler les façades",
+          "Isoler le sous-sol",
+          "Isoler la toiture"
+        ],
+        "reponses_correctes": [
+          "Isoler la toiture",
+          "Isoler les façades",
+          "Remplacer les fenêtres",
+          "Isoler le sous-sol"
+        ],
+        "explication": "Toiture, façades, fenêtres, sous-sol, et remplacement ou assainissement du chauffage. Avant toute chose : le CECB Plus."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Que faut-il faire avant toute chose avant de rénover énergétiquement un bâtiment ?",
+        "propositions": [
+          "Établir un CECB Plus",
+          "Remplacer le chauffage",
+          "Changer les fenêtres",
+          "Augmenter les loyers"
+        ],
+        "reponse_correcte": "Établir un CECB Plus",
+        "explication": "Avant toute chose : le CECB Plus, qui analyse le bâtiment et propose un plan de mesures."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quelles mesures permettent de produire de la chaleur avec des énergies renouvelables ?",
+        "propositions": [
+          "Une pompe à chaleur (PAC)",
+          "Un chauffage électrique direct à résistance",
+          "La biomasse",
+          "Une pompe à chaleur géothermique",
+          "Le chauffage à distance (CAD)",
+          "Une chaudière au mazout"
+        ],
+        "reponses_correctes": [
+          "Une pompe à chaleur (PAC)",
+          "Une pompe à chaleur géothermique",
+          "La biomasse",
+          "Le chauffage à distance (CAD)"
+        ],
+        "explication": "PAC, géothermie, biomasse, chauffage à distance et photovoltaïque sont cités. Mazout et résistances électriques ne sont pas renouvelables."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Subventions et rénovation",
+      "content": {
+        "enonce": "Quelle mesure permet d'aérer tout en économisant de l'énergie ?",
+        "propositions": [
+          "Supprimer toute aération",
+          "L'aération contrôlée avec récupération de chaleur",
+          "Laisser les fenêtres en imposte toute la journée",
+          "Augmenter la température du chauffage"
+        ],
+        "reponse_correcte": "L'aération contrôlée avec récupération de chaleur",
+        "explication": "L'aération contrôlée avec récupération de chaleur permet une économie d'énergie."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Utilisation rationnelle de l'énergie",
+      "content": {
+        "enonce": "Quel débit est idéal pour un robinet équipé d'un réducteur de débit ?",
+        "propositions": [
+          "6 litres par minute",
+          "1 litre par minute",
+          "30 litres par minute",
+          "15 litres par minute"
+        ],
+        "reponse_correcte": "6 litres par minute",
+        "explication": "Le débit idéal avec un réducteur est de 6 L/minute."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Utilisation rationnelle de l'énergie",
+      "content": {
+        "enonce": "Augmenter le réglage de la chaudière de 1 °C augmente la consommation d'énergie d'environ :",
+        "propositions": [
+          "5 à 7 %",
+          "20 à 25 %",
+          "50 %",
+          "0,5 %"
+        ],
+        "reponse_correcte": "5 à 7 %",
+        "explication": "+1 °C = 5 à 7 % de consommation d'énergie en plus."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Utilisation rationnelle de l'énergie",
+      "content": {
+        "enonce": "Quelles mesures techniques relèvent du fonctionnement rationnel d'un immeuble ?",
+        "propositions": [
+          "Remplacer les ampoules économiques par des halogènes",
+          "Augmenter la température de l'eau chaude au maximum",
+          "Isoler les conduites de chauffage et d'ECS",
+          "Installer des vannes thermostatiques",
+          "Régler correctement la chaudière",
+          "Installer des réducteurs de débit"
+        ],
+        "reponses_correctes": [
+          "Installer des réducteurs de débit",
+          "Installer des vannes thermostatiques",
+          "Régler correctement la chaudière",
+          "Isoler les conduites de chauffage et d'ECS"
+        ],
+        "explication": "Réducteurs de débit, éclairage intelligent, vannes thermostatiques, réglage de la chaudière et isolation des conduites."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Utilisation rationnelle de l'énergie",
+      "content": {
+        "enonce": "Quelle est la bonne manière d'aérer un logement ?",
+        "propositions": [
+          "En laissant les fenêtres en imposte toute la journée",
+          "De manière courte et intense",
+          "En gardant la porte d'entrée ouverte",
+          "Seulement une fois par mois"
+        ],
+        "reponse_correcte": "De manière courte et intense",
+        "explication": "Aérer de manière courte et intense, et non en ouvrant les fenêtres en imposte toute la journée."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Utilisation rationnelle de l'énergie",
+      "content": {
+        "enonce": "Quels gestes d'utilisation rationnelle peut-on recommander aux locataires ?",
+        "propositions": [
+          "Éteindre les lumières",
+          "Fermer les stores (volets) la nuit",
+          "Aérer de manière courte et intense",
+          "Laisser les fenêtres en imposte toute la journée",
+          "Chauffer davantage pour sécher le linge",
+          "Baisser les vannes thermostatiques"
+        ],
+        "reponses_correctes": [
+          "Fermer les stores (volets) la nuit",
+          "Baisser les vannes thermostatiques",
+          "Éteindre les lumières",
+          "Aérer de manière courte et intense"
+        ],
+        "explication": "Ces gestes, plus l'information aux locataires et l'encadrement du concierge, permettent des économies d'énergie."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Utilisation rationnelle de l'énergie",
+      "content": {
+        "enonce": "Qui faut-il informer et encadrer pour une utilisation rationnelle de l'énergie dans l'immeuble ?",
+        "propositions": [
+          "Uniquement la commune",
+          "Personne, la technique suffit",
+          "Les locataires et le concierge",
+          "Uniquement le propriétaire"
+        ],
+        "reponse_correcte": "Les locataires et le concierge",
+        "explication": "Le cours cite l'information aux locataires et l'information et l'encadrement du concierge."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Utilisation rationnelle de l'énergie",
+      "content": {
+        "enonce": "Quels moyens permettent d'économiser de l'électricité pour l'éclairage ?",
+        "propositions": [
+          "Des minuteries",
+          "Des détecteurs de présence",
+          "Des ampoules à incandescence",
+          "Des ampoules économiques",
+          "Laisser l'éclairage des communs allumé en permanence"
+        ],
+        "reponses_correctes": [
+          "Des minuteries",
+          "Des détecteurs de présence",
+          "Des ampoules économiques"
+        ],
+        "explication": "Éclairage contrôlé (minuterie, détecteur de présence) et ampoules économiques."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Quels polluants peut-on trouver à l'intérieur des logements ?",
+        "propositions": [
+          "L'ozone stratosphérique",
+          "Les fibres d'amiante",
+          "Le CO2 des véhicules sur l'autoroute",
+          "Le formaldéhyde",
+          "Les composés organiques volatils (COV)",
+          "Le radon"
+        ],
+        "reponses_correctes": [
+          "Les composés organiques volatils (COV)",
+          "Le formaldéhyde",
+          "Les fibres d'amiante",
+          "Le radon"
+        ],
+        "explication": "Polluants cités : COV, formaldéhyde, amiante, radon, monoxyde de carbone et oxydes d'azote."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Quelles sources peuvent dégager du monoxyde de carbone et des oxydes d'azote dans un logement ?",
+        "propositions": [
+          "Un réfrigérateur",
+          "Une cheminée de salon",
+          "Un chauffe-eau mural à gaz",
+          "Une cuisinière à gaz",
+          "Une ampoule LED"
+        ],
+        "reponses_correctes": [
+          "Une cuisinière à gaz",
+          "Une cheminée de salon",
+          "Un chauffe-eau mural à gaz"
+        ],
+        "explication": "Le monoxyde de carbone et les oxydes d'azote viennent des appareils à combustion."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Pourquoi accorde-t-on de l'importance au climat intérieur (température, humidité, courants d'air) ?",
+        "propositions": [
+          "Pour augmenter la valeur locative",
+          "Uniquement pour réduire les impôts",
+          "Pour le confort des occupants et pour éviter les moisissures, acariens et cafards qui causent des allergies",
+          "Pour respecter le droit du bail uniquement"
+        ],
+        "reponse_correcte": "Pour le confort des occupants et pour éviter les moisissures, acariens et cafards qui causent des allergies",
+        "explication": "Le climat intérieur sert le confort et évite moisissures, acariens ou cafards, souvent causes d'allergies."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Pourquoi les fibres d'amiante sont-elles dangereuses ?",
+        "propositions": [
+          "Elles pénètrent dans les alvéoles pulmonaires et peuvent provoquer des cancers",
+          "Elles s'évaporent à température ambiante",
+          "Elles sont radioactives",
+          "Elles provoquent le saturnisme"
+        ],
+        "reponse_correcte": "Elles pénètrent dans les alvéoles pulmonaires et peuvent provoquer des cancers",
+        "explication": "Les fibres d'amiante peuvent pénétrer dans les alvéoles pulmonaires et provoquer des cancers."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Où trouve-t-on de l'amiante dans les bâtiments ?",
+        "propositions": [
+          "Les joints isolants de chaudières et tableaux électriques",
+          "L'amiante floqué (crépis, revêtements)",
+          "Certaines colles (carrelage)",
+          "Les produits en fibrociment (façades, plaques ondulées)",
+          "Les panneaux photovoltaïques",
+          "Les vitrages modernes en triple verre"
+        ],
+        "reponses_correctes": [
+          "L'amiante floqué (crépis, revêtements)",
+          "Les produits en fibrociment (façades, plaques ondulées)",
+          "Les joints isolants de chaudières et tableaux électriques",
+          "Certaines colles (carrelage)"
+        ],
+        "explication": "Amiante floqué, panneaux et laines isolantes, fibrociment, joints, colles et nattes d'isolation de conduites."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Pour quels bâtiments le propriétaire doit-il s'assurer de l'absence d'amiante avant des travaux ?",
+        "propositions": [
+          "Les bâtiments construits avant 1991",
+          "Seulement les bâtiments publics",
+          "Les bâtiments construits avant 1950",
+          "Les bâtiments construits après 2000"
+        ],
+        "reponse_correcte": "Les bâtiments construits avant 1991",
+        "explication": "Avant toute intervention, le propriétaire d'un bâtiment construit avant 1991 doit s'assurer de l'absence d'amiante dans les parties concernées."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Qui peut réaliser un désamiantage ?",
+        "propositions": [
+          "Le locataire",
+          "Le concierge de l'immeuble",
+          "N'importe quel entrepreneur",
+          "Une entreprise agréée par la SUVA"
+        ],
+        "reponse_correcte": "Une entreprise agréée par la SUVA",
+        "explication": "Si de l'amiante est présent, le désamiantage doit être réalisé par une entreprise agréée par la SUVA."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Qu'est-ce que le radon ?",
+        "propositions": [
+          "Un solvant présent dans les peintures",
+          "Un gaz radioactif naturel, inodore et incolore, issu du sol",
+          "Une fibre minérale isolante",
+          "Un métal lourd"
+        ],
+        "reponse_correcte": "Un gaz radioactif naturel, inodore et incolore, issu du sol",
+        "explication": "Le radon vient de la désintégration du radium, lui-même issu de l'uranium présent partout dans le sol."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "De quoi dépend en premier lieu l'entrée du radon dans une maison ?",
+        "propositions": [
+          "De l'orientation des fenêtres",
+          "Du type de chauffage",
+          "De l'étanchéité de l'enveloppe du bâtiment en contact avec le terrain",
+          "De la hauteur du bâtiment"
+        ],
+        "reponse_correcte": "De l'étanchéité de l'enveloppe du bâtiment en contact avec le terrain",
+        "explication": "L'entrée du radon dépend de l'étanchéité de l'enveloppe en contact avec le terrain (fissures, passages de câbles, caves en terre…)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Quelle est la valeur de référence pour la concentration de radon dans les locaux d'habitation ?",
+        "propositions": [
+          "30 Bq/m³",
+          "300 Bq/m³",
+          "1'000 Bq/m³",
+          "3'000 Bq/m³"
+        ],
+        "reponse_correcte": "300 Bq/m³",
+        "explication": "Au-delà de 300 Bq/m³ dans les locaux d'habitation et de séjour, le propriétaire doit assainir."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Qui doit prendre en charge les mesures d'assainissement si la concentration de radon dépasse 300 Bq/m³ ?",
+        "propositions": [
+          "L'OFSP",
+          "Le locataire",
+          "La commune",
+          "Le propriétaire, à ses frais"
+        ],
+        "reponse_correcte": "Le propriétaire, à ses frais",
+        "explication": "C'est au propriétaire de prendre les mesures d'assainissement nécessaires à ses frais (ORaP)."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Quelles mesures permettent de réduire la teneur en radon d'un bâtiment existant ?",
+        "propositions": [
+          "Entraver sa propagation dans l'habitat",
+          "Augmenter la sous-pression dans le bâtiment",
+          "Diminuer la sous-pression dans le bâtiment",
+          "Peindre les murs avec une peinture au plomb",
+          "L'évacuer de l'habitat",
+          "Faire obstacle au radon provenant du sol"
+        ],
+        "reponses_correctes": [
+          "Diminuer la sous-pression dans le bâtiment",
+          "Faire obstacle au radon provenant du sol",
+          "Entraver sa propagation dans l'habitat",
+          "L'évacuer de l'habitat"
+        ],
+        "explication": "Les 4 mesures citées : diminuer la sous-pression, bloquer le radon du sol, entraver sa propagation et l'évacuer."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Quelle intoxication une exposition importante au plomb peut-elle provoquer ?",
+        "propositions": [
+          "La légionellose",
+          "Le saturnisme",
+          "L'asbestose",
+          "Le cancer du poumon dû au radon"
+        ],
+        "reponse_correcte": "Le saturnisme",
+        "explication": "Le plomb est à l'origine du saturnisme (troubles neurologiques, insomnies, maux de tête, vertiges)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Dans quel matériau trouvait-on principalement du plomb dans les bâtiments ?",
+        "propositions": [
+          "Les peintures",
+          "Le béton",
+          "Les vitres",
+          "Les tuiles"
+        ],
+        "reponse_correcte": "Les peintures",
+        "explication": "On en trouve encore dans les peintures : bâtiments d'avant 1950, enduits brillants lavables, communs, portes, armoires et fenêtres."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Depuis quand les peintures au plomb sont-elles officiellement interdites en Suisse ?",
+        "propositions": [
+          "2006",
+          "1991",
+          "1950",
+          "2020"
+        ],
+        "reponse_correcte": "2006",
+        "explication": "Les produits ont disparu du marché suisse bien avant leur interdiction officielle en 2006."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Où trouve-t-on encore parfois des peintures au plomb ?",
+        "propositions": [
+          "Dans les bâtiments Minergie récents",
+          "Sur les portes, armoires et fenêtres",
+          "Dans les enduits brillants lavables des cuisines et salles de bains",
+          "Dans les bâtiments construits avant les années 1950",
+          "Dans les communs (rambardes d'escalier, ascenseurs)"
+        ],
+        "reponses_correctes": [
+          "Dans les bâtiments construits avant les années 1950",
+          "Dans les enduits brillants lavables des cuisines et salles de bains",
+          "Dans les communs (rambardes d'escalier, ascenseurs)",
+          "Sur les portes, armoires et fenêtres"
+        ],
+        "explication": "Les communs, portes, armoires et fenêtres sont moins souvent rénovés que les appartements."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Qu'est-ce qui caractérise les COV (composés organiques volatils) ?",
+        "propositions": [
+          "Ce sont des gaz radioactifs naturels",
+          "Ce sont des métaux lourds",
+          "Ce sont des fibres minérales",
+          "Ils s'évaporent dans l'air à température ambiante"
+        ],
+        "reponse_correcte": "Ils s'évaporent dans l'air à température ambiante",
+        "explication": "Les COV s'évaporent dans l'air à température ambiante. Exemples : vapeurs d'essence, « odeurs de neuf »."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Pollutions dans les bâtiments",
+      "content": {
+        "enonce": "Dans quels produits trouve-t-on des COV ?",
+        "propositions": [
+          "Les produits de nettoyage",
+          "Les bois agglomérés",
+          "Les désodorisants et insecticides",
+          "L'eau du robinet",
+          "Les vernis, peintures et colles",
+          "Le verre"
+        ],
+        "reponses_correctes": [
+          "Les vernis, peintures et colles",
+          "Les produits de nettoyage",
+          "Les bois agglomérés",
+          "Les désodorisants et insecticides"
+        ],
+        "explication": "Les COV entrent dans de nombreux produits : nettoyage, vernis, peintures, colles, mousses isolantes, désodorisants, bois agglomérés, plastiques…"
+      }
+    }
+  ]
+}

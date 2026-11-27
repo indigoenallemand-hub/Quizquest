@@ -3,7 +3,7 @@
 // Passed when the average of the branch grades is at least 4 and no branch is
 // below 3. Breakdown from "Immobase_260_questions.xlsx" (260 questions).
 
-import { allocate, shuffle } from "@/lib/exam";
+import { allocate, EXAM_DURATION_MS, shuffle } from "@/lib/exam";
 
 export interface SimulationBranchDef {
   key: string;
@@ -85,7 +85,7 @@ export const SIMULATION_BRANCHES: SimulationBranchDef[] = [
 
 // Display order of the 8 exams (as in the Excel file). Matching order above
 // differs only so that the generic "bail" rule comes after the specific ones.
-const DISPLAY_ORDER = [
+export const SIMULATION_DISPLAY_ORDER = [
   "gerance-administration",
   "gerance-technique",
   "contrat-bail",
@@ -121,7 +121,20 @@ export interface SimulationBranchInfo {
 // Draws each branch's questions. Within a branch every subject (a chapter
 // plus its level-2 chapters) gets an equal share, topped up by the others
 // when it hasn't enough questions.
-export function drawSimulation<Q>(chapters: SimulationChapter<Q>[]): {
+// The full simulation lasts EXAM_DURATION_MS; a single branch played on its
+// own ("test individuel") gets the same time per question, rounded up to the
+// minute.
+export function simulationDurationMs(plannedQuestions: number): number {
+  const total = SIMULATION_BRANCHES.reduce((s, b) => s + b.questions, 0);
+  return Math.ceil((EXAM_DURATION_MS * plannedQuestions) / total / 60_000) * 60_000;
+}
+
+export function isSimulationBranch(key: string): boolean {
+  return SIMULATION_BRANCHES.some((b) => b.key === key);
+}
+
+// `onlyBranch`: draws just that branch, for a "test individuel".
+export function drawSimulation<Q>(chapters: SimulationChapter<Q>[], onlyBranch?: string): {
   branches: SimulationBranchInfo[];
   questions: Map<string, Q[]>;
 } {
@@ -141,7 +154,8 @@ export function drawSimulation<Q>(chapters: SimulationChapter<Q>[]): {
   }
 
   const questions = new Map<string, Q[]>();
-  const branches = DISPLAY_ORDER.map((key) => {
+  const keys = onlyBranch ? SIMULATION_DISPLAY_ORDER.filter((k) => k === onlyBranch) : SIMULATION_DISPLAY_ORDER;
+  const branches = keys.map((key) => {
     const def = SIMULATION_BRANCHES.find((b) => b.key === key)!;
     const pools = [...(subjects.get(key)?.values() ?? [])];
     const counts = allocate(

@@ -4,7 +4,7 @@ import { getPublicView } from "@/lib/question-resolver";
 import { readGuestAccess } from "@/lib/guest-access";
 import { getQuestionStatuses } from "@/lib/question-progress";
 import { chapterTitles, drawExamQuestions } from "@/lib/exam";
-import { drawSimulation } from "@/lib/simulation";
+import { drawSimulation, isSimulationBranch } from "@/lib/simulation";
 
 export async function GET(request: Request, { params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
@@ -15,6 +15,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ toke
   const exam = searchParams.get("exam") === "1";
   // ?simulation=1: "Simulateur d'examen", 8 exams (one per branch) drawn in order.
   const simulation = searchParams.get("simulation") === "1";
+  // &branch=<key>: only that branch of the simulator ("test individuel").
+  const branchParam = searchParams.get("branch");
+  const onlyBranch = branchParam && isSimulationBranch(branchParam) ? branchParam : undefined;
 
   const link = await prisma.guestAccess.findUnique({
     where: { token },
@@ -53,7 +56,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ toke
         title: theme.title,
         parentThemeId,
         questions: theme.questions.map((q) => ({ ...q, themeTitle: titles.get(theme.id) })),
-      }))
+      })),
+      onlyBranch
     );
     return NextResponse.json({
       branches,

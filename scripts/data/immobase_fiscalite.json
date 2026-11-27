@@ -1,0 +1,1622 @@
+{
+  "title": "Fiscalité immobilière",
+  "description": "Immobase — Fiscalité immobilière : système fiscal suisse à 3 niveaux, assujettissement illimité et limité, bases d'imposition, droits de mutation, valeur locative, frais déductibles (effectifs ou forfait de 20 %), impôt sur la fortune et impôt foncier, gain immobilier (systèmes moniste et dualiste, remploi, gain commercial) et TVA.",
+  "questions": [
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Le système fiscal suisse",
+      "content": {
+        "enonce": "Sur combien de niveaux le système fiscal suisse est-il organisé ?",
+        "propositions": [
+          "Un seul : la Confédération",
+          "Deux : Confédération et cantons",
+          "Quatre : Confédération, cantons, districts et communes",
+          "Trois : Confédération, cantons et communes"
+        ],
+        "reponse_correcte": "Trois : Confédération, cantons et communes",
+        "explication": "La Suisse connaît une imposition à 3 niveaux : Confédération, cantons et communes."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Le système fiscal suisse",
+      "content": {
+        "enonce": "Que peut en principe faire chaque niveau (Confédération, canton, commune) en matière fiscale ?",
+        "propositions": [
+          "Rien, seule la Confédération légifère",
+          "Seulement percevoir les impôts fédéraux pour le compte de Berne",
+          "Édicter ses propres lois, fixer ses taux et même ses bases d'imposition",
+          "Seulement appliquer les taux fixés par la Confédération"
+        ],
+        "reponse_correcte": "Édicter ses propres lois, fixer ses taux et même ses bases d'imposition",
+        "explication": "Chaque niveau peut édicter ses propres lois, définir ses taux, voire ses bases d'imposition et son mode de calcul : les réponses diffèrent donc d'un canton à l'autre."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Le système fiscal suisse",
+      "content": {
+        "enonce": "Lequel de ces impôts est prélevé par la Confédération ?",
+        "propositions": [
+          "L'impôt foncier",
+          "L'impôt sur les gains immobiliers",
+          "Les droits de mutation",
+          "La TVA"
+        ],
+        "reponse_correcte": "La TVA",
+        "explication": "La TVA, les droits de timbre et l'impôt anticipé sont des impôts fédéraux. L'impôt foncier, les droits de mutation et l'impôt sur les gains immobiliers sont cantonaux et communaux."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Le système fiscal suisse",
+      "content": {
+        "enonce": "La Confédération prélève-t-elle un impôt sur la fortune ?",
+        "propositions": [
+          "Oui, au même taux dans toute la Suisse",
+          "Oui, mais seulement sur la fortune immobilière",
+          "Non, l'impôt sur la fortune n'est prélevé que par les cantons et les communes",
+          "Oui, mais seulement pour les personnes morales"
+        ],
+        "reponse_correcte": "Non, l'impôt sur la fortune n'est prélevé que par les cantons et les communes",
+        "explication": "La Confédération ne prélève pas d'impôt sur la fortune : il n'existe qu'au niveau cantonal et communal."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Le système fiscal suisse",
+      "content": {
+        "enonce": "Lesquels de ces impôts sont prélevés au niveau cantonal (et souvent communal) ?",
+        "propositions": [
+          "L'impôt foncier",
+          "L'impôt anticipé",
+          "L'impôt sur les successions et donations",
+          "La TVA",
+          "Les droits de mutation",
+          "L'impôt sur les gains immobiliers"
+        ],
+        "reponses_correctes": [
+          "L'impôt sur les gains immobiliers",
+          "Les droits de mutation",
+          "L'impôt sur les successions et donations",
+          "L'impôt foncier"
+        ],
+        "explication": "Les gains immobiliers, droits de mutation, successions et donations et l'impôt foncier sont cantonaux/communaux. La TVA et l'impôt anticipé sont fédéraux."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Le système fiscal suisse",
+      "content": {
+        "enonce": "Qu'appelle-t-on la « souveraineté fiscale » ?",
+        "propositions": [
+          "Le droit pour une collectivité publique de lever des impôts",
+          "Le droit de la Confédération d'annuler un impôt cantonal",
+          "L'obligation de payer l'impôt dans le canton de son employeur",
+          "Le droit du contribuable de choisir son canton d'imposition"
+        ],
+        "reponse_correcte": "Le droit pour une collectivité publique de lever des impôts",
+        "explication": "La souveraineté fiscale désigne le droit d'une collectivité publique de lever des impôts. Confédération, cantons et communes peuvent tous lever l'impôt sur le revenu."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Quelle est la différence entre assujettissement illimité et assujettissement limité ?",
+        "propositions": [
+          "L'illimité repose sur un rattachement personnel, le limité sur un rattachement économique",
+          "L'illimité est fédéral, le limité est cantonal",
+          "Il n'y a aucune différence, ce sont deux termes synonymes",
+          "L'illimité concerne les personnes morales, le limité les personnes physiques"
+        ],
+        "reponse_correcte": "L'illimité repose sur un rattachement personnel, le limité sur un rattachement économique",
+        "explication": "Assujettissement illimité = rattachement personnel (domicile, séjour, siège). Assujettissement limité = rattachement économique (immeuble, activité en Suisse)."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Quelles situations entraînent un assujettissement illimité (rattachement personnel) en Suisse ?",
+        "propositions": [
+          "Un sportif étranger qui participe à une course en Suisse",
+          "Résider au moins 90 jours en Suisse sans activité lucrative",
+          "Posséder un chalet en Suisse en vivant à l'étranger",
+          "Une entreprise qui a son siège ou sa direction effective en Suisse",
+          "Résider au moins 30 jours en Suisse en y exerçant une activité lucrative",
+          "Être domicilié fiscalement en Suisse"
+        ],
+        "reponses_correctes": [
+          "Être domicilié fiscalement en Suisse",
+          "Résider au moins 30 jours en Suisse en y exerçant une activité lucrative",
+          "Résider au moins 90 jours en Suisse sans activité lucrative",
+          "Une entreprise qui a son siège ou sa direction effective en Suisse"
+        ],
+        "explication": "Domicile/séjour, 30 jours avec activité, 90 jours sans activité, siège ou direction effective : rattachement personnel. Posséder un immeuble ou se produire temporairement relève du rattachement économique (limité)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Combien de jours une personne doit-elle résider en Suisse sans y travailler pour y être assujettie de manière illimitée ?",
+        "propositions": [
+          "Au moins 183 jours",
+          "Au moins 365 jours",
+          "Au moins 90 jours",
+          "Au moins 30 jours"
+        ],
+        "reponse_correcte": "Au moins 90 jours",
+        "explication": "Sans activité lucrative, c'est 90 jours. Avec une activité lucrative, 30 jours suffisent."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Combien de jours une personne doit-elle résider en Suisse en y exerçant une activité lucrative pour y être assujettie de manière illimitée ?",
+        "propositions": [
+          "Au moins 60 jours",
+          "Au moins 90 jours",
+          "Au moins 183 jours",
+          "Au moins 30 jours"
+        ],
+        "reponse_correcte": "Au moins 30 jours",
+        "explication": "Avec activité lucrative : 30 jours. Sans activité : 90 jours."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Quelles situations relèvent de l'assujettissement limité (rattachement économique) ?",
+        "propositions": [
+          "Avoir le siège de sa société en Suisse",
+          "Être domicilié en Suisse",
+          "Résider à l'étranger et exercer une activité économique en Suisse",
+          "Être un artiste ou conférencier qui se produit temporairement en Suisse",
+          "Être propriétaire d'un immeuble en Suisse"
+        ],
+        "reponses_correctes": [
+          "Être propriétaire d'un immeuble en Suisse",
+          "Résider à l'étranger et exercer une activité économique en Suisse",
+          "Être un artiste ou conférencier qui se produit temporairement en Suisse"
+        ],
+        "explication": "Immeuble en Suisse, activité économique en Suisse depuis l'étranger, artistes/sportifs/conférenciers de passage : rattachement économique."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "La notion d'assujettissement illimité et limité existe-t-elle aussi entre les cantons suisses ?",
+        "propositions": [
+          "Seulement pour l'impôt fédéral direct",
+          "Non, seulement entre la Suisse et l'étranger",
+          "Non, seulement pour les personnes morales",
+          "Oui, elle s'applique aussi entre cantons"
+        ],
+        "reponse_correcte": "Oui, elle s'applique aussi entre cantons",
+        "explication": "La notion d'assujettissement illimité et limité existe aussi entre les différents cantons suisses (imposition intercantonale)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Un Suisse vit et travaille à Berlin et possède un chalet à Villars (VD). Est-il assujetti en Suisse ?",
+        "propositions": [
+          "Oui, sur l'ensemble de ses revenus mondiaux, car il est de nationalité suisse",
+          "Oui, mais uniquement à l'impôt fédéral direct",
+          "Non, car il n'est pas domicilié en Suisse",
+          "Oui, dans le canton de Vaud, pour son immeuble, par rattachement économique"
+        ],
+        "reponse_correcte": "Oui, dans le canton de Vaud, pour son immeuble, par rattachement économique",
+        "explication": "L'immeuble est taxé au lieu de situation : il paie dans le canton de Vaud sur la base du rattachement économique. La nationalité ne joue pas de rôle."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Une coiffeuse vit à Lausanne, exploite un salon à Genève et possède une résidence secondaire à Verbier. Où paie-t-elle l'impôt sur le revenu locatif et la fortune de l'appartement de Verbier ?",
+        "propositions": [
+          "En Valais",
+          "À Genève",
+          "Dans les trois cantons, à parts égales",
+          "Dans le canton de Vaud"
+        ],
+        "reponse_correcte": "En Valais",
+        "explication": "L'immeuble est toujours taxé à son lieu de situation : le Valais (rattachement économique). Genève taxe son activité, Vaud ses autres revenus et sa fortune."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Assujettissement",
+      "content": {
+        "enonce": "Une personne travaille à Genève (activité dépendante), habite dans le canton de Vaud et possède un chalet dans le canton de Fribourg. Où sera-t-elle taxée ?",
+        "propositions": [
+          "À Vaud seulement",
+          "À Vaud, Genève et Fribourg",
+          "À Genève et Fribourg seulement",
+          "À Vaud et Fribourg seulement"
+        ],
+        "reponse_correcte": "À Vaud, Genève et Fribourg",
+        "explication": "Vaud pour le domicile (rattachement personnel), Genève pour l'activité professionnelle et Fribourg pour le chalet (rattachements économiques). Question tirée du QCM du cours."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Quels impôts concernent les personnes physiques ?",
+        "propositions": [
+          "L'impôt sur les gains immobiliers",
+          "L'impôt complémentaire sur immeuble",
+          "L'impôt sur le bénéfice et le capital",
+          "L'impôt sur les successions et donations",
+          "L'impôt sur le revenu et la fortune"
+        ],
+        "reponses_correctes": [
+          "L'impôt sur le revenu et la fortune",
+          "L'impôt sur les successions et donations",
+          "L'impôt sur les gains immobiliers"
+        ],
+        "explication": "Le bénéfice et le capital, ainsi que l'impôt complémentaire sur immeuble, concernent les personnes morales."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Quels impôts concernent les personnes morales (sociétés, fondations, associations) ?",
+        "propositions": [
+          "L'impôt sur les successions et donations",
+          "L'impôt anticipé et les droits de timbre",
+          "L'impôt sur la valeur locative",
+          "L'impôt complémentaire sur immeuble",
+          "L'impôt sur le bénéfice et le capital",
+          "La TVA"
+        ],
+        "reponses_correctes": [
+          "L'impôt sur le bénéfice et le capital",
+          "La TVA",
+          "L'impôt anticipé et les droits de timbre",
+          "L'impôt complémentaire sur immeuble"
+        ],
+        "explication": "Successions et donations et valeur locative concernent les personnes physiques."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Dans quel canton les personnes morales qui vendent un immeuble ne paient-elles pas l'impôt sur les gains immobiliers selon le cours ?",
+        "propositions": [
+          "Fribourg",
+          "Genève",
+          "Vaud",
+          "Valais"
+        ],
+        "reponse_correcte": "Vaud",
+        "explication": "L'impôt sur les gains immobiliers frappe les personnes morales dans certains cantons, pas dans le canton de Vaud."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Quelles catégories de revenus d'une personne physique sont soumises à l'impôt ?",
+        "propositions": [
+          "La valeur de la fortune nette",
+          "Le revenu d'une activité lucrative dépendante ou indépendante",
+          "Les revenus de la prévoyance",
+          "Les dettes hypothécaires",
+          "Le rendement de la fortune mobilière",
+          "Le rendement de la fortune immobilière"
+        ],
+        "reponses_correctes": [
+          "Le revenu d'une activité lucrative dépendante ou indépendante",
+          "Le rendement de la fortune mobilière",
+          "Le rendement de la fortune immobilière",
+          "Les revenus de la prévoyance"
+        ],
+        "explication": "Revenus imposables : activité dépendante et indépendante, rendement de la fortune mobilière et immobilière, prévoyance et autres revenus. La fortune et les dettes relèvent de l'impôt sur la fortune."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Comment la loi encadre-t-elle la déduction des frais d'acquisition du revenu ?",
+        "propositions": [
+          "Elle n'autorise aucune déduction",
+          "De manière restrictive et exhaustive",
+          "Uniquement par un forfait unique national",
+          "Librement : tout frais peut être déduit"
+        ],
+        "reponse_correcte": "De manière restrictive et exhaustive",
+        "explication": "La loi prévoit la déduction des frais d'acquisition du revenu de manière restrictive et exhaustive."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Sur quelle fortune une personne physique domiciliée en Suisse est-elle imposée ?",
+        "propositions": [
+          "Sa fortune mondiale (avec quelques exceptions), dettes déduites",
+          "Uniquement sa fortune mobilière",
+          "Uniquement ses immeubles en Suisse",
+          "Uniquement sa fortune située dans son canton"
+        ],
+        "reponse_correcte": "Sa fortune mondiale (avec quelques exceptions), dettes déduites",
+        "explication": "Est soumise à l'impôt la fortune mondiale, avec quelques exceptions. On peut en déduire les dettes. Les immeubles situés à l'étranger sont taxés par le pays de situation."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Comment s'appelle, pour une personne morale, le revenu mondial diminué des frais justifiés par l'activité ?",
+        "propositions": [
+          "Le revenu net",
+          "Le bénéfice imposable",
+          "Le gain immobilier",
+          "Le capital imposable"
+        ],
+        "reponse_correcte": "Le bénéfice imposable",
+        "explication": "Pour les personnes morales, le revenu mondial diminué des frais justifiés par l'activité est le bénéfice imposable. Elles paient aussi l'impôt sur le capital (fonds propres)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Où un bien immobilier est-il toujours taxé ?",
+        "propositions": [
+          "Au domicile du propriétaire",
+          "Au lieu de travail du propriétaire",
+          "Au lieu de situation de l'immeuble",
+          "Au siège de la banque qui finance"
+        ],
+        "reponse_correcte": "Au lieu de situation de l'immeuble",
+        "explication": "Règle intercantonale : le bien immobilier est toujours taxé à son lieu de situation, peu importe où vit le propriétaire."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Où l'impôt sur les successions et donations est-il toujours taxé ?",
+        "propositions": [
+          "Toujours dans le canton de Berne",
+          "Au lieu de situation des biens mobiliers",
+          "Dans le canton de l'héritier",
+          "Dans le canton du défunt ou du donateur"
+        ],
+        "reponse_correcte": "Dans le canton du défunt ou du donateur",
+        "explication": "L'impôt sur les successions et donations est toujours taxé dans le canton du défunt ou du donateur."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Bases d'imposition",
+      "content": {
+        "enonce": "Une personne domiciliée en Suisse possède un immeuble à l'étranger. Comment la Suisse le traite-t-elle ?",
+        "propositions": [
+          "Elle le taxe comme un immeuble suisse",
+          "Elle le taxe seulement à l'impôt fédéral",
+          "Elle ne le taxe pas, mais en tient compte pour fixer le taux d'impôt",
+          "Elle l'ignore complètement"
+        ],
+        "reponse_correcte": "Elle ne le taxe pas, mais en tient compte pour fixer le taux d'impôt",
+        "explication": "L'immeuble à l'étranger est taxé par le pays de situation. La Suisse ne le taxe pas mais en tient compte pour déterminer le taux (réserve de progressivité)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Acquisition et construction",
+      "content": {
+        "enonce": "Sur quelle base le droit de mutation est-il calculé ?",
+        "propositions": [
+          "Sur la valeur d'assurance incendie",
+          "Sur la valeur locative",
+          "Sur la valeur de la transaction",
+          "Sur le gain réalisé par le vendeur"
+        ],
+        "reponse_correcte": "Sur la valeur de la transaction",
+        "explication": "Le droit de mutation est calculé sur la valeur de la transaction. Il n'est que de quelques pour cent (en principe entre 1 et 5 %)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Acquisition et construction",
+      "content": {
+        "enonce": "Quel est en principe l'ordre de grandeur du droit de mutation ?",
+        "propositions": [
+          "Entre 1 et 5 % de la valeur de la transaction",
+          "Entre 10 et 20 %",
+          "Environ 0,1 ‰",
+          "Toujours 7,7 %"
+        ],
+        "reponse_correcte": "Entre 1 et 5 % de la valeur de la transaction",
+        "explication": "Le droit de mutation n'est que de quelques pour cent, en principe entre 1 et 5 %."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Acquisition et construction",
+      "content": {
+        "enonce": "Quand et par qui les droits de mutation sont-ils dus ?",
+        "propositions": [
+          "Lors de l'aliénation d'un immeuble, par le vendeur",
+          "Lors de l'aliénation d'un immeuble, par l'acheteur",
+          "À la construction, par l'entrepreneur",
+          "Chaque année, par la personne inscrite au registre foncier au 31.12"
+        ],
+        "reponse_correcte": "Lors de l'aliénation d'un immeuble, par l'acheteur",
+        "explication": "Les droits de mutation sont dus lors du transfert de propriété, en principe par l'acquéreur. L'impôt dû chaque année par le propriétaire inscrit est l'impôt foncier."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Acquisition et construction",
+      "content": {
+        "enonce": "Sous quelles formes une acquisition immobilière peut-elle se faire ?",
+        "propositions": [
+          "En nom propre",
+          "Par simple location de longue durée",
+          "Par fusion ou transformation de sociétés",
+          "Par succession ou donation",
+          "Par l'achat des actions d'une société propriétaire de l'immeuble"
+        ],
+        "reponses_correctes": [
+          "En nom propre",
+          "Par l'achat des actions d'une société propriétaire de l'immeuble",
+          "Par succession ou donation",
+          "Par fusion ou transformation de sociétés"
+        ],
+        "explication": "Une location ne transfère pas la propriété. Les quatre autres formes sont citées dans le cours."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Acquisition et construction",
+      "content": {
+        "enonce": "Quels coûts peuvent être déduits du bénéfice soumis à l'impôt sur le gain immobilier ?",
+        "propositions": [
+          "Les intérêts débiteurs des crédits de construction et de transformation",
+          "Les coûts de construction",
+          "Les coûts de transformations lourdes",
+          "Les frais d'entretien courants déjà déduits du revenu",
+          "Les primes d'assurance ménage"
+        ],
+        "reponses_correctes": [
+          "Les coûts de construction",
+          "Les coûts de transformations lourdes",
+          "Les intérêts débiteurs des crédits de construction et de transformation"
+        ],
+        "explication": "Construction, transformations lourdes et intérêts des crédits de construction se déduisent du gain. D'où l'importance de conserver les justificatifs."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Acquisition et construction",
+      "content": {
+        "enonce": "Pourquoi est-il très important de conserver les justificatifs des coûts de construction et de transformation ?",
+        "propositions": [
+          "Parce qu'ils se déduisent du gain immobilier lors d'une vente, qui peut intervenir longtemps après",
+          "Parce qu'ils sont obligatoires pour l'état des lieux",
+          "Parce qu'ils permettent de réduire la TVA sur les loyers d'habitation",
+          "Parce que la banque les exige chaque année"
+        ],
+        "reponse_correcte": "Parce qu'ils se déduisent du gain immobilier lors d'une vente, qui peut intervenir longtemps après",
+        "explication": "Ces coûts se déduisent du bénéfice soumis à l'impôt sur le gain immobilier, et la vente peut intervenir des années plus tard."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Acquisition et construction",
+      "content": {
+        "enonce": "En cas de travaux de transformation, que deviennent les frais engagés ?",
+        "propositions": [
+          "Ils peuvent être déduits du revenu",
+          "Ils ne peuvent jamais être déduits",
+          "Ils sont remboursés par la commune",
+          "Ils peuvent être déduits du gain immobilier lors de la revente"
+        ],
+        "reponse_correcte": "Ils peuvent être déduits du gain immobilier lors de la revente",
+        "explication": "Les transformations (plus-value) ne sont pas déductibles du revenu, mais elles se déduisent du gain immobilier lors de la revente. Question tirée du QCM du cours."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : revenus et valeur locative",
+      "content": {
+        "enonce": "Quels sont les revenus bruts de la fortune immobilière ?",
+        "propositions": [
+          "Les loyers encaissés (terrains, appartements, maisons, immeubles)",
+          "Le prix de vente de l'immeuble",
+          "La valeur locative du bien occupé par son propriétaire",
+          "Le montant du prêt hypothécaire",
+          "Les revenus d'usufruit"
+        ],
+        "reponses_correctes": [
+          "Les loyers encaissés (terrains, appartements, maisons, immeubles)",
+          "Les revenus d'usufruit",
+          "La valeur locative du bien occupé par son propriétaire"
+        ],
+        "explication": "Revenus de mise à disposition (location, usufruit) et valeur locative en cas d'usage propre. Le prix de vente relève du gain immobilier."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : revenus et valeur locative",
+      "content": {
+        "enonce": "Les loyers perçus par un propriétaire sont considérés fiscalement comme :",
+        "propositions": [
+          "Une donation",
+          "Un gain immobilier",
+          "Un élément de fortune",
+          "Un revenu"
+        ],
+        "reponse_correcte": "Un revenu",
+        "explication": "Les loyers sont un rendement de la fortune immobilière, donc un revenu. Question tirée du QCM du cours."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : revenus et valeur locative",
+      "content": {
+        "enonce": "Si vous habitez l'immeuble dont vous êtes propriétaire, le fisc va :",
+        "propositions": [
+          "Taxer la valeur locative de l'immeuble",
+          "Taxer la valeur de rendement de l'immeuble",
+          "Récupérer un impôt fictif lors de la vente",
+          "Ne rien taxer, puisqu'il n'y a pas de loyer"
+        ],
+        "reponse_correcte": "Taxer la valeur locative de l'immeuble",
+        "explication": "L'usage propre est imposé via la valeur locative, un revenu fictif. Question tirée du QCM du cours."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : revenus et valeur locative",
+      "content": {
+        "enonce": "Qu'est-ce que la valeur locative ?",
+        "propositions": [
+          "Le loyer maximal autorisé par l'OBLF",
+          "Le montant de la caution du locataire",
+          "La valeur d'un immeuble calculée par capitalisation",
+          "Un revenu fictif imposé au propriétaire qui occupe son logement"
+        ],
+        "reponse_correcte": "Un revenu fictif imposé au propriétaire qui occupe son logement",
+        "explication": "La valeur locative est un revenu fictif : si le propriétaire n'était pas propriétaire, il devrait payer un loyer."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : revenus et valeur locative",
+      "content": {
+        "enonce": "Quelles affirmations sur la valeur locative sont correctes ?",
+        "propositions": [
+          "Elle est imposée sur les résidences principales et secondaires",
+          "Elle est calculée sur la base de la valeur du marché",
+          "Elle est fixée différemment selon le canton de situation",
+          "Elle bénéficie souvent d'un abattement de 10 % à 40 %",
+          "Elle ne s'applique qu'aux résidences secondaires",
+          "Elle est identique dans toute la Suisse"
+        ],
+        "reponses_correctes": [
+          "Elle est imposée sur les résidences principales et secondaires",
+          "Elle est calculée sur la base de la valeur du marché",
+          "Elle bénéficie souvent d'un abattement de 10 % à 40 %",
+          "Elle est fixée différemment selon le canton de situation"
+        ],
+        "explication": "La valeur locative touche résidences principales et secondaires, se calcule sur la valeur de marché, avec un abattement fréquent de 10 à 40 %, et chaque canton a ses propres critères."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : revenus et valeur locative",
+      "content": {
+        "enonce": "Quel abattement la valeur locative peut-elle souvent bénéficier ?",
+        "propositions": [
+          "Aucun abattement n'existe",
+          "De 50 % à 80 %",
+          "De 1 % à 5 %",
+          "De 10 % à 40 %"
+        ],
+        "reponse_correcte": "De 10 % à 40 %",
+        "explication": "La valeur locative bénéficie souvent d'abattements allant de 10 % à 40 %."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : revenus et valeur locative",
+      "content": {
+        "enonce": "Quels critères peuvent être utilisés par les cantons pour fixer la valeur locative ?",
+        "propositions": [
+          "Le revenu du propriétaire",
+          "L'état civil du propriétaire",
+          "La commune de situation",
+          "La surface habitable",
+          "Le confort et l'environnement",
+          "L'année de construction"
+        ],
+        "reponses_correctes": [
+          "La surface habitable",
+          "L'année de construction",
+          "La commune de situation",
+          "Le confort et l'environnement"
+        ],
+        "explication": "Critères cités : surface habitable, année de construction, commune, type de logement, confort, environnement, affectation, durée d'occupation."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quels frais effectifs peuvent être déduits des revenus immobiliers ?",
+        "propositions": [
+          "L'impôt foncier",
+          "Le remboursement (amortissement) de l'hypothèque",
+          "Les frais d'administration par des tiers",
+          "Les frais d'entretien",
+          "Les primes d'assurance relatives à l'immeuble",
+          "Les frais d'agrandissement de l'immeuble"
+        ],
+        "reponses_correctes": [
+          "Les frais d'entretien",
+          "Les primes d'assurance relatives à l'immeuble",
+          "Les frais d'administration par des tiers",
+          "L'impôt foncier"
+        ],
+        "explication": "Frais d'entretien, assurances, administration par des tiers, impôt foncier, remise en état, économies d'énergie, monuments historiques. L'agrandissement est une plus-value et l'amortissement n'est pas une charge."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "À combien s'élève la déduction forfaitaire des frais d'entretien ?",
+        "propositions": [
+          "5 % des loyers nets",
+          "50 % de la valeur locative",
+          "20 % des loyers bruts ou de la valeur locative",
+          "10 % de la valeur fiscale"
+        ],
+        "reponse_correcte": "20 % des loyers bruts ou de la valeur locative",
+        "explication": "Le forfait est de 20 % des loyers bruts ou de la valeur locative (même pourcentage que la déduction pour loyers meublés)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Un propriétaire encaisse CHF 60'000 de loyers bruts sur un immeuble d'habitation. Quel montant peut-il déduire au forfait ?",
+        "propositions": [
+          "CHF 20'000",
+          "CHF 12'000",
+          "CHF 3'000",
+          "CHF 6'000"
+        ],
+        "reponse_correcte": "CHF 12'000",
+        "explication": "Forfait = 20 % des loyers bruts : 60'000 × 20 % = CHF 12'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "À quelle fréquence le propriétaire peut-il choisir entre frais effectifs et forfait ?",
+        "propositions": [
+          "Seulement au moment de l'achat",
+          "À chaque période fiscale et pour chaque immeuble",
+          "Une seule fois, définitivement",
+          "Tous les 10 ans"
+        ],
+        "reponse_correcte": "À chaque période fiscale et pour chaque immeuble",
+        "explication": "Le choix effectif/forfait est possible à chaque période et pour chaque immeuble."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Pour quels locaux la déduction forfaitaire n'est-elle pas applicable ?",
+        "propositions": [
+          "Les maisons individuelles",
+          "Les appartements loués",
+          "Les résidences secondaires",
+          "Les locaux commerciaux"
+        ],
+        "reponse_correcte": "Les locaux commerciaux",
+        "explication": "Le forfait n'est pas applicable aux locaux commerciaux : seuls les frais effectifs y sont déductibles."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quelles dépenses ne sont en principe pas déductibles du revenu ?",
+        "propositions": [
+          "Les frais d'acte d'emprunt",
+          "Les frais d'entretien courants",
+          "Les intérêts de leasing",
+          "Les frais d'économie d'énergie",
+          "Les dépenses de transformation ou d'agrandissement",
+          "Les dépenses liées à un changement d'affectation"
+        ],
+        "reponses_correctes": [
+          "Les dépenses de transformation ou d'agrandissement",
+          "Les dépenses liées à un changement d'affectation",
+          "Les intérêts de leasing",
+          "Les frais d'acte d'emprunt"
+        ],
+        "explication": "Transformation, agrandissement et changement d'affectation créent une plus-value. Intérêts de leasing et frais d'acte d'emprunt ne sont pas déductibles. Entretien et économies d'énergie le sont."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quelle distinction est déterminante pour savoir si un frais est déductible du revenu ?",
+        "propositions": [
+          "Entreprise locale ou étrangère",
+          "Travaux faits en été ou en hiver",
+          "Facture payée comptant ou à crédit",
+          "Frais d'entretien (maintien de l'état) ou dépense d'investissement (plus-value)"
+        ],
+        "reponse_correcte": "Frais d'entretien (maintien de l'état) ou dépense d'investissement (plus-value)",
+        "explication": "Sont déductibles les frais nécessaires au maintien de l'état de l'immeuble. Les dépenses d'investissement apportant une plus-value ne le sont pas."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "En cas de travaux de rénovation, que deviennent les frais engagés ?",
+        "propositions": [
+          "Ils peuvent seulement être déduits du gain immobilier lors de la revente",
+          "Ils sont déduits de la fortune",
+          "Ils ne peuvent pas être déduits",
+          "Ils peuvent être déduits du revenu"
+        ],
+        "reponse_correcte": "Ils peuvent être déduits du revenu",
+        "explication": "La rénovation (maintien de l'état) se déduit du revenu, contrairement à la transformation. Question tirée du QCM du cours."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quelles exceptions sont déductibles du revenu bien qu'elles puissent apporter une amélioration ?",
+        "propositions": [
+          "La transformation d'un bureau en appartement",
+          "La remise en état d'un immeuble récemment acquis dont l'entretien a été négligé",
+          "La restauration de monuments historiques",
+          "L'agrandissement d'une villa",
+          "Les frais d'économie d'énergie"
+        ],
+        "reponses_correctes": [
+          "La remise en état d'un immeuble récemment acquis dont l'entretien a été négligé",
+          "Les frais d'économie d'énergie",
+          "La restauration de monuments historiques"
+        ],
+        "explication": "Remise en état d'un immeuble négligé, économies d'énergie et monuments historiques sont des exceptions déductibles."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Lesquels de ces travaux sont des frais d'économie d'énergie déductibles ?",
+        "propositions": [
+          "Le remplacement des fenêtres",
+          "L'installation d'une piscine chauffée",
+          "L'isolation",
+          "La pose d'une pompe à chaleur",
+          "L'agrandissement du salon",
+          "Un sas d'entrée non chauffé"
+        ],
+        "reponses_correctes": [
+          "L'isolation",
+          "Le remplacement des fenêtres",
+          "Un sas d'entrée non chauffé",
+          "La pose d'une pompe à chaleur"
+        ],
+        "explication": "Sont visés les frais qui réduisent les déperditions (isolation, fenêtres, sas) ou utilisent l'énergie plus rationnellement (pompe à chaleur, chauffage à distance)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quelle exception vaut pour les frais d'économie d'énergie selon le cours ?",
+        "propositions": [
+          "Ils ne sont pas déductibles durant les 5 premières années (hormis en Valais)",
+          "Ils sont toujours déductibles à 200 %",
+          "Ils ne sont déductibles qu'en Valais",
+          "Ils ne sont déductibles qu'après 10 ans de possession"
+        ],
+        "reponse_correcte": "Ils ne sont pas déductibles durant les 5 premières années (hormis en Valais)",
+        "explication": "Exception : les frais durant les 5 premières années ne sont pas déductibles, sauf en Valais."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quelle déduction est prévue pour les loyers meublés ?",
+        "propositions": [
+          "20 %",
+          "10 %",
+          "5 %",
+          "50 %"
+        ],
+        "reponse_correcte": "20 %",
+        "explication": "Une déduction de 20 % est prévue pour les loyers meublés."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "En PPE, les versements au fonds de rénovation sont-ils déductibles ?",
+        "propositions": [
+          "Non, jamais",
+          "Oui, sans condition",
+          "Seulement lors de leur utilisation",
+          "Oui, s'ils sont exclusivement affectés à l'entretien et à la rénovation d'installations communes"
+        ],
+        "reponse_correcte": "Oui, s'ils sont exclusivement affectés à l'entretien et à la rénovation d'installations communes",
+        "explication": "Les versements sont déductibles s'ils sont exclusivement affectés à l'entretien et la rénovation des parties communes. L'utilisation du fonds, elle, n'est pas déductible."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Comment la part d'un copropriétaire au fonds de rénovation de la PPE est-elle traitée ?",
+        "propositions": [
+          "Elle est déduite des dettes",
+          "Elle est soumise à la TVA",
+          "Elle n'a pas à être déclarée",
+          "Elle doit être déclarée comme fortune, et son rendement comme rendement de fortune"
+        ],
+        "reponse_correcte": "Elle doit être déclarée comme fortune, et son rendement comme rendement de fortune",
+        "explication": "La part au fonds de rénovation et son rendement éventuel sont à déclarer en tant que fortune et rendement de fortune."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quelle est la déduction maximale des intérêts passifs payés à des tiers ?",
+        "propositions": [
+          "Il n'y a aucune limite",
+          "Le rendement brut de la fortune + CHF 50'000",
+          "Le rendement net de la fortune + CHF 10'000",
+          "CHF 50'000 au total"
+        ],
+        "reponse_correcte": "Le rendement brut de la fortune + CHF 50'000",
+        "explication": "Les intérêts payés à des tiers sont déductibles jusqu'au rendement brut de la fortune + CHF 50'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Un contribuable a un rendement brut de fortune de CHF 30'000 et paie CHF 95'000 d'intérêts hypothécaires. Combien peut-il déduire ?",
+        "propositions": [
+          "CHF 95'000",
+          "CHF 50'000",
+          "CHF 30'000",
+          "CHF 80'000"
+        ],
+        "reponse_correcte": "CHF 80'000",
+        "explication": "Maximum = rendement brut de la fortune + CHF 50'000 = 30'000 + 50'000 = CHF 80'000."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Exploitation : frais déductibles",
+      "content": {
+        "enonce": "Quels frais financiers sont déductibles du revenu ?",
+        "propositions": [
+          "Les intérêts de leasing",
+          "Les frais d'acte d'emprunt",
+          "Les intérêts sur crédit de construction (hors Valais)",
+          "Les intérêts hypothécaires payés à des tiers",
+          "Les indemnités de résiliation d'hypothèque en cas de renouvellement"
+        ],
+        "reponses_correctes": [
+          "Les intérêts hypothécaires payés à des tiers",
+          "Les indemnités de résiliation d'hypothèque en cas de renouvellement"
+        ],
+        "explication": "Intérêts payés à des tiers et indemnités de résiliation en cas de renouvellement : déductibles. Leasing, crédit de construction (sauf VS) et frais d'acte d'emprunt : non."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Impôt sur la fortune et impôt foncier",
+      "content": {
+        "enonce": "À quels niveaux l'impôt sur la fortune des personnes physiques est-il prélevé ?",
+        "propositions": [
+          "Confédération, canton et commune",
+          "Uniquement commune",
+          "Uniquement Confédération",
+          "Uniquement canton et commune"
+        ],
+        "reponse_correcte": "Uniquement canton et commune",
+        "explication": "L'impôt sur la fortune n'existe qu'au niveau cantonal et communal."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Impôt sur la fortune et impôt foncier",
+      "content": {
+        "enonce": "Sur quoi l'impôt sur la fortune est-il prélevé ?",
+        "propositions": [
+          "Sur la fortune nette, après déduction des dettes",
+          "Sur la fortune brute, sans déduction",
+          "Sur la valeur d'assurance des biens",
+          "Sur les seuls revenus de la fortune"
+        ],
+        "reponse_correcte": "Sur la fortune nette, après déduction des dettes",
+        "explication": "L'impôt sur la fortune est prélevé sur la fortune nette, après déduction des dettes."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Impôt sur la fortune et impôt foncier",
+      "content": {
+        "enonce": "Comment les immeubles sont-ils évalués pour l'impôt sur la fortune ?",
+        "propositions": [
+          "Par une valeur unique fixée par la Confédération",
+          "Par une valeur fiscale fixée par les cantons, avec des pratiques très différentes",
+          "Toujours à la valeur d'assurance incendie",
+          "Toujours au prix d'achat"
+        ],
+        "reponse_correcte": "Par une valeur fiscale fixée par les cantons, avec des pratiques très différentes",
+        "explication": "En principe à la valeur vénale, mais les cantons fixent des valeurs fiscales selon des pratiques très différentes. Les actifs commerciaux sont évalués à la valeur comptable."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Impôt sur la fortune et impôt foncier",
+      "content": {
+        "enonce": "Comment l'impôt foncier est-il calculé ?",
+        "propositions": [
+          "En pour cent du gain réalisé",
+          "En pour cent du loyer encaissé",
+          "En pour mille (‰) de la valeur fiscale ou cadastrale de l'immeuble",
+          "En fonction du revenu du propriétaire"
+        ],
+        "reponse_correcte": "En pour mille (‰) de la valeur fiscale ou cadastrale de l'immeuble",
+        "explication": "L'impôt foncier est calculé en ‰ de la valeur fiscale ou cadastrale, sans tenir compte des dettes."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Impôt sur la fortune et impôt foncier",
+      "content": {
+        "enonce": "Quelles affirmations sur l'impôt foncier sont correctes ?",
+        "propositions": [
+          "Il est dû pour l'année entière par le propriétaire inscrit au registre foncier au moment de la taxation",
+          "Il est prélevé par la Confédération",
+          "Il n'est dû que par les personnes morales",
+          "Il ne tient pas compte de l'existence de dettes",
+          "Il est dû par tout propriétaire d'immeuble, personne physique ou morale",
+          "Il est aussi appelé impôt immobilier, taxe immobilière ou contribution immobilière"
+        ],
+        "reponses_correctes": [
+          "Il ne tient pas compte de l'existence de dettes",
+          "Il est dû par tout propriétaire d'immeuble, personne physique ou morale",
+          "Il est dû pour l'année entière par le propriétaire inscrit au registre foncier au moment de la taxation",
+          "Il est aussi appelé impôt immobilier, taxe immobilière ou contribution immobilière"
+        ],
+        "explication": "L'impôt foncier n'existe qu'au niveau canton et commune ; il touche PP et PM et ignore les dettes."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Impôt sur la fortune et impôt foncier",
+      "content": {
+        "enonce": "Selon le glossaire, l'impôt foncier communal est-il obligatoire pour les communes ?",
+        "propositions": [
+          "Non, c'est un prélèvement communal facultatif",
+          "Il est imposé par la Confédération",
+          "Oui, toutes les communes doivent le percevoir",
+          "Oui, mais seulement dans les villes"
+        ],
+        "reponse_correcte": "Non, c'est un prélèvement communal facultatif",
+        "explication": "La taxe immobilière fait partie des prélèvements communaux facultatifs : les communes sont libres de la percevoir ou non."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Impôt sur la fortune et impôt foncier",
+      "content": {
+        "enonce": "Un immeuble est vendu en cours d'année. Qui paie l'impôt foncier de l'année ?",
+        "propositions": [
+          "Les deux propriétaires au prorata",
+          "Le propriétaire inscrit au registre foncier au moment de la taxation, pour l'année entière",
+          "Toujours l'acheteur",
+          "Le notaire"
+        ],
+        "reponse_correcte": "Le propriétaire inscrit au registre foncier au moment de la taxation, pour l'année entière",
+        "explication": "L'impôt foncier est dû pour l'année entière par le propriétaire inscrit au RF au moment de la taxation (dans la pratique, les parties règlent souvent un prorata dans l'acte)."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Quels actes sont des aliénations qui déclenchent l'impôt sur le gain immobilier ?",
+        "propositions": [
+          "La constitution de certaines servitudes",
+          "Le transfert de la fortune privée dans la fortune commerciale",
+          "La vente d'actions d'une société immobilière",
+          "La conclusion d'un bail à loyer",
+          "Un transfert de propriété",
+          "Le renouvellement d'une hypothèque"
+        ],
+        "reponses_correctes": [
+          "Un transfert de propriété",
+          "La vente d'actions d'une société immobilière",
+          "Le transfert de la fortune privée dans la fortune commerciale",
+          "La constitution de certaines servitudes"
+        ],
+        "explication": "Les 4 types d'aliénation cités sont les transferts de propriété, la vente d'actions de sociétés immobilières, le transfert privé → commercial et certaines servitudes."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Dans le système dualiste, comment la vente d'un immeuble de la fortune privée est-elle imposée ?",
+        "propositions": [
+          "Par l'impôt sur le revenu (Confédération, cantons et communes)",
+          "Par l'impôt sur le bénéfice",
+          "Par la TVA",
+          "Par l'impôt spécial sur les gains immobiliers (cantons et communes)"
+        ],
+        "reponse_correcte": "Par l'impôt spécial sur les gains immobiliers (cantons et communes)",
+        "explication": "Dualiste : fortune privée → impôt sur les gains immobiliers ; fortune commerciale → impôt sur le revenu (PP) ou le bénéfice (PM)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "En quoi consiste le système « moniste » ?",
+        "propositions": [
+          "La vente d'immeubles est toujours soumise à l'impôt sur les gains immobiliers, qu'il s'agisse de fortune privée ou commerciale",
+          "Seule la Confédération impose les gains immobiliers",
+          "Les gains immobiliers sont imposés comme un revenu",
+          "Les entreprises qui réalisent des gains immobiliers sont imposées comme les personnes physiques"
+        ],
+        "reponse_correcte": "La vente d'immeubles est toujours soumise à l'impôt sur les gains immobiliers, qu'il s'agisse de fortune privée ou commerciale",
+        "explication": "Dans le système moniste, la vente d'immeubles est toujours soumise à l'impôt sur les gains immobiliers (loi spécifique). Question tirée du QCM du cours."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Quels cantons appliquent le système moniste ?",
+        "propositions": [
+          "Zurich",
+          "Bâle-Ville",
+          "Vaud",
+          "Genève",
+          "Jura",
+          "Berne"
+        ],
+        "reponses_correctes": [
+          "Zurich",
+          "Berne",
+          "Bâle-Ville",
+          "Jura"
+        ],
+        "explication": "Système moniste : ZH, BE, UR, SZ, UW, BS, BL, TG, TI et JU. La majorité des cantons, dont VD et GE, sont dualistes."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Quel système d'imposition des gains immobiliers est appliqué par la majorité des cantons ?",
+        "propositions": [
+          "Le système fédéral unique",
+          "Le système forfaitaire",
+          "Le système dualiste",
+          "Le système moniste"
+        ],
+        "reponse_correcte": "Le système dualiste",
+        "explication": "La majorité des cantons applique le système dualiste. Le moniste concerne ZH, BE, UR, SZ, UW, BS, BL, TG, TI et JU."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Dans quels cas l'impôt sur le gain immobilier est-il reporté ?",
+        "propositions": [
+          "Transfert lié au régime matrimonial ou à un divorce",
+          "Remploi",
+          "Remaniement parcellaire",
+          "Vente d'un immeuble commercial",
+          "Succession, donation ou transfert entre époux",
+          "Vente à un tiers sans réinvestissement"
+        ],
+        "reponses_correctes": [
+          "Succession, donation ou transfert entre époux",
+          "Transfert lié au régime matrimonial ou à un divorce",
+          "Remaniement parcellaire",
+          "Remploi"
+        ],
+        "explication": "Ces 4 cas donnent un report d'imposition. La durée de possession n'est alors pas interrompue pour déterminer le taux."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "En cas de report de l'impôt (succession, donation, remploi…), que se passe-t-il avec la durée de possession ?",
+        "propositions": [
+          "Elle repart à zéro",
+          "Elle est réduite de moitié",
+          "Elle ne compte plus du tout",
+          "Elle n'est pas interrompue pour déterminer le taux"
+        ],
+        "reponse_correcte": "Elle n'est pas interrompue pour déterminer le taux",
+        "explication": "En cas de report, il n'y a pas d'interruption de la durée de possession pour fixer le taux."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Quelles sont les conditions du remploi pour la résidence principale ?",
+        "propositions": [
+          "Le faire dans un délai de deux ans",
+          "Vendre sa résidence principale",
+          "Acheter une nouvelle résidence principale",
+          "Acheter d'abord, puis vendre est interdit",
+          "Rester obligatoirement dans le même canton"
+        ],
+        "reponses_correctes": [
+          "Vendre sa résidence principale",
+          "Acheter une nouvelle résidence principale",
+          "Le faire dans un délai de deux ans"
+        ],
+        "explication": "Le remploi s'applique même en cas de changement de canton, et le remploi inversé (achat puis vente) est possible."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Quel est le délai pour un remploi de la résidence principale ?",
+        "propositions": [
+          "Six mois",
+          "Cinq ans",
+          "Deux ans",
+          "Dix ans"
+        ],
+        "reponse_correcte": "Deux ans",
+        "explication": "Le remploi suppose l'achat d'une nouvelle résidence principale dans un délai de deux ans."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Le remploi s'applique-t-il si le propriétaire change de canton de domicile principal ?",
+        "propositions": [
+          "Seulement entre cantons romands",
+          "Non, seulement dans le même canton",
+          "Oui, même en cas de changement de canton",
+          "Seulement si les deux cantons sont monistes"
+        ],
+        "reponse_correcte": "Oui, même en cas de changement de canton",
+        "explication": "La notion de remploi s'applique même en cas de changement de canton du domicile principal."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Comment calcule-t-on le gain immobilier imposable ?",
+        "propositions": [
+          "Prix de vente − frais de vente − prix d'achat/construction − transformations lourdes − intérêts du crédit de construction − frais d'achat",
+          "Loyers encaissés − frais d'entretien",
+          "Prix de vente − valeur fiscale",
+          "Prix de vente − dette hypothécaire"
+        ],
+        "reponse_correcte": "Prix de vente − frais de vente − prix d'achat/construction − transformations lourdes − intérêts du crédit de construction − frais d'achat",
+        "explication": "Gain imposable = prix de vente − frais de vente − prix d'achat ou de construction − transformations lourdes − intérêts sur crédit de construction − frais d'achat (notaire)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Un immeuble acheté CHF 800'000 (frais de notaire CHF 40'000) est vendu CHF 1'200'000 (frais de vente CHF 30'000). Le propriétaire a fait CHF 100'000 de transformations lourdes. Quel est le gain imposable ?",
+        "propositions": [
+          "CHF 230'000",
+          "CHF 400'000",
+          "CHF 330'000",
+          "CHF 270'000"
+        ],
+        "reponse_correcte": "CHF 230'000",
+        "explication": "1'200'000 − 30'000 − 800'000 − 100'000 − 40'000 = CHF 230'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Comment évolue le taux de l'impôt sur le gain immobilier en fonction de la durée de possession ?",
+        "propositions": [
+          "Il est fixe, quelle que soit la durée",
+          "Il ne dépend que du prix de vente",
+          "Il est dégressif : plus la possession est longue, plus le taux baisse",
+          "Il est progressif : plus la possession est longue, plus il augmente"
+        ],
+        "reponse_correcte": "Il est dégressif : plus la possession est longue, plus le taux baisse",
+        "explication": "Le taux est dégressif en fonction de la durée de possession."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Dans le canton de Vaud, comment comptent les années d'occupation par le propriétaire lui-même ?",
+        "propositions": [
+          "Elles comptent triple",
+          "Elles comptent pour moitié",
+          "Elles comptent double (1 an = 2 ans)",
+          "Elles ne comptent pas"
+        ],
+        "reponse_correcte": "Elles comptent double (1 an = 2 ans)",
+        "explication": "À Vaud, les années d'occupation propre comptent double pour la durée de possession."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Selon le glossaire, que sont les impenses ?",
+        "propositions": [
+          "Les impôts impayés d'un contribuable",
+          "Les dettes hypothécaires",
+          "Les frais liés à l'achat ou à la vente et les dépenses donnant une plus-value, déductibles du gain immobilier",
+          "Les loyers non encaissés"
+        ],
+        "reponse_correcte": "Les frais liés à l'achat ou à la vente et les dépenses donnant une plus-value, déductibles du gain immobilier",
+        "explication": "Les impenses comprennent notamment droits de mutation, frais d'actes et d'enchères, commissions de courtage et dépenses de plus-value. Elles se déduisent du gain."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Dans quels cas le gain immobilier est-il considéré comme commercial ?",
+        "propositions": [
+          "Le bien est détenu par une personne physique et utilisé à des fins professionnelles",
+          "Le bien est détenu par une personne morale",
+          "Le propriétaire est considéré comme un professionnel de l'immobilier",
+          "Le bien est la résidence principale d'un salarié",
+          "Le bien a été hérité"
+        ],
+        "reponses_correctes": [
+          "Le bien est détenu par une personne morale",
+          "Le bien est détenu par une personne physique et utilisé à des fins professionnelles",
+          "Le propriétaire est considéré comme un professionnel de l'immobilier"
+        ],
+        "explication": "Le gain est commercial si le bien est détenu par une PM, ou par une PP qui l'utilise professionnellement ou est qualifiée de professionnel de l'immobilier."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Jusqu'à quel taux peut aller l'imposition d'un gain immobilier commercial ?",
+        "propositions": [
+          "Jusqu'à 10 %",
+          "Il est exonéré",
+          "Jusqu'à 20 %, sans AVS",
+          "Jusqu'à 50 %, et le bénéfice est aussi soumis à l'AVS"
+        ],
+        "reponse_correcte": "Jusqu'à 50 %, et le bénéfice est aussi soumis à l'AVS",
+        "explication": "Le taux d'imposition peut aller jusqu'à 50 % et ce bénéfice est également soumis à l'AVS."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Quels indices le fisc utilise-t-il pour qualifier quelqu'un de professionnel de l'immobilier ?",
+        "propositions": [
+          "Le fait d'habiter le bien",
+          "Une courte durée de possession",
+          "L'utilisation de fonds étrangers",
+          "Le fait d'être marié",
+          "Le caractère systématique des opérations",
+          "La fréquence des opérations"
+        ],
+        "reponses_correctes": [
+          "Le caractère systématique des opérations",
+          "La fréquence des opérations",
+          "L'utilisation de fonds étrangers",
+          "Une courte durée de possession"
+        ],
+        "explication": "Indices : lien avec l'activité professionnelle, systématique, connaissances particulières, fonds étrangers, fréquence, durée de possession, utilisation des bénéfices, intention de gain opportuniste…"
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Aliénation et gain immobilier",
+      "content": {
+        "enonce": "Quand le fisc qualifie-t-il une personne de professionnel de l'immobilier ?",
+        "propositions": [
+          "Avant l'achat, sur demande du contribuable",
+          "Lors de l'inscription au registre du commerce uniquement",
+          "Une fois l'opération réalisée, sur la base d'indices",
+          "Jamais pour une personne physique"
+        ],
+        "reponse_correcte": "Une fois l'opération réalisée, sur la base d'indices",
+        "explication": "La qualification est faite par le fisc une fois l'opération réalisée, en analysant des indices."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "À partir de quel chiffre d'affaires est-on assujetti à la TVA ?",
+        "propositions": [
+          "Plus de CHF 10'000",
+          "Dès le premier franc",
+          "Plus de CHF 1'000'000",
+          "Plus de CHF 100'000 de chiffre d'affaires imposable mondial"
+        ],
+        "reponse_correcte": "Plus de CHF 100'000 de chiffre d'affaires imposable mondial",
+        "explication": "Est assujetti quiconque exerce une activité commerciale et réalise plus de CHF 100'000 de chiffre d'affaires imposable mondial."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "Les loyers de logements (habitation) sont-ils soumis à la TVA ?",
+        "propositions": [
+          "Non, ils sont exclus de la TVA",
+          "Oui, toujours",
+          "Oui, si le propriétaire le décide",
+          "Seulement pour les logements meublés de luxe"
+        ],
+        "reponse_correcte": "Non, ils sont exclus de la TVA",
+        "explication": "Les loyers de locaux destinés à l'habitation sont exclus de la TVA. Seuls les locaux commerciaux peuvent y être soumis par option."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "Comment les loyers de locaux commerciaux peuvent-ils être soumis à la TVA ?",
+        "propositions": [
+          "Ils ne peuvent jamais l'être",
+          "Automatiquement, dans tous les cas",
+          "Par un système d'option choisi par le propriétaire",
+          "Sur décision du locataire"
+        ],
+        "reponse_correcte": "Par un système d'option choisi par le propriétaire",
+        "explication": "Le propriétaire peut opter pour l'imposition des loyers commerciaux."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "Quelles sont les conséquences de l'option TVA pour des loyers commerciaux ?",
+        "propositions": [
+          "Les loyers encaissés sont soumis à la TVA",
+          "Les loyers d'habitation de l'immeuble deviennent aussi soumis à la TVA",
+          "Le propriétaire est exonéré de l'impôt foncier",
+          "Le propriétaire récupère la TVA payée sur les coûts de construction et d'entretien"
+        ],
+        "reponses_correctes": [
+          "Les loyers encaissés sont soumis à la TVA",
+          "Le propriétaire récupère la TVA payée sur les coûts de construction et d'entretien"
+        ],
+        "explication": "Option = imposition des loyers encaissés et récupération de la TVA payée sur la construction et l'entretien."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "Quels éléments peuvent être soumis à la TVA ?",
+        "propositions": [
+          "Un bail d'habitation",
+          "Un bail commercial",
+          "Les frais de conciergerie si le concierge est employé directement par la PPE",
+          "Les frais de conciergerie facturés à la gérance puis refacturés",
+          "Une place de parc louée indépendamment d'un bail d'habitation",
+          "Une place de parc rattachée à un bail d'habitation",
+          "Une place de parc rattachée à un bail commercial"
+        ],
+        "reponses_correctes": [
+          "Un bail commercial",
+          "Une place de parc rattachée à un bail commercial",
+          "Une place de parc louée indépendamment d'un bail d'habitation",
+          "Les frais de conciergerie facturés à la gérance puis refacturés"
+        ],
+        "explication": "Question tirée du QCM du cours. Habitation et accessoires liés sont exclus ; un concierge employé par la PPE n'est pas soumis à la TVA."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "Une place de parc louée aux locataires des appartements de l'immeuble est-elle soumise à la TVA ?",
+        "propositions": [
+          "Oui, si le loyer dépasse CHF 100",
+          "Seulement à Genève",
+          "Oui, toujours",
+          "Non, elle est exclue de la TVA"
+        ],
+        "reponse_correcte": "Non, elle est exclue de la TVA",
+        "explication": "Liée à l'immeuble et louée aux locataires d'appartements, la place de parc suit le logement : exclue de la TVA. Louée indépendamment, elle est soumise."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "Un concierge employé par l'administrateur de l'immeuble et refacturé au propriétaire : qu'en est-il de la TVA ?",
+        "propositions": [
+          "C'est exclu de la TVA",
+          "Seul le concierge paie la TVA",
+          "C'est soumis seulement si l'immeuble est commercial",
+          "C'est soumis à la TVA"
+        ],
+        "reponse_correcte": "C'est soumis à la TVA",
+        "explication": "Concierge employé par la PPE : pas soumis. Employé par l'administrateur et refacturé : soumis à la TVA."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "TVA et immobilier",
+      "content": {
+        "enonce": "Quelles notices TVA s'appliquent à l'immobilier ?",
+        "propositions": [
+          "Aucune notice spécifique n'existe",
+          "Les notices 01 et 02",
+          "Les notices 04 et 17",
+          "La notice 50 uniquement"
+        ],
+        "reponse_correcte": "Les notices 04 et 17",
+        "explication": "Pour l'immobilier, ce sont les notices TVA 04 et 17 qui sont applicables. La qualification d'une promotion dépend de sa structure."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Taxes et glossaire",
+      "content": {
+        "enonce": "Quelles taxes liées à l'immobilier les collectivités peuvent-elles prélever ?",
+        "propositions": [
+          "Les taxes de permis d'habiter",
+          "L'impôt sur la bière",
+          "La taxe d'exemption de l'obligation de servir",
+          "Les taxes pour abri antiatomique",
+          "Les taxes de raccordement (eaux, énergies, communications)",
+          "Les taxes de permis de construire"
+        ],
+        "reponses_correctes": [
+          "Les taxes de permis de construire",
+          "Les taxes de raccordement (eaux, énergies, communications)",
+          "Les taxes pour abri antiatomique",
+          "Les taxes de permis d'habiter"
+        ],
+        "explication": "Permis de construire, raccordements, participation aux équipements, abris PC et permis d'habiter sont des taxes liées à l'immobilier."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Taxes et glossaire",
+      "content": {
+        "enonce": "Quelle taxe minimale la LAT prévoit-elle sur les terrains classés en zone à bâtir ?",
+        "propositions": [
+          "Au moins 20 % (taxe sur la plus-value)",
+          "Au moins 5 %",
+          "Au moins 50 %",
+          "Aucune taxe"
+        ],
+        "reponse_correcte": "Au moins 20 % (taxe sur la plus-value)",
+        "explication": "La LAT prévoit une taxe de 20 % minimum, due sur les terrains qui sont nouvellement classés en zone habitable."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Taxes et glossaire",
+      "content": {
+        "enonce": "Selon le glossaire, qu'est-ce que l'usufruit ?",
+        "propositions": [
+          "Une servitude de passage",
+          "Le droit d'habiter un logement sans en percevoir les revenus",
+          "Un impôt sur l'usage des biens",
+          "Le droit exclusif d'utiliser un bien dont une autre personne est propriétaire et d'en percevoir les revenus"
+        ],
+        "reponse_correcte": "Le droit exclusif d'utiliser un bien dont une autre personne est propriétaire et d'en percevoir les revenus",
+        "explication": "L'usufruitier utilise le bien et en perçoit les revenus. Il est imposé sur la fortune et les revenus de ce bien."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Taxes et glossaire",
+      "content": {
+        "enonce": "Selon le glossaire, qu'est-ce que le droit d'habitation ?",
+        "propositions": [
+          "Le droit de percevoir les loyers d'un immeuble",
+          "Le droit de louer un appartement à des tiers",
+          "L'autorisation communale d'habiter",
+          "Le pouvoir, pour une personne physique, d'habiter un bâtiment ou une partie de bâtiment"
+        ],
+        "reponse_correcte": "Le pouvoir, pour une personne physique, d'habiter un bâtiment ou une partie de bâtiment",
+        "explication": "Le droit d'habitation permet d'habiter un logement, sans le droit d'en percevoir les revenus comme l'usufruit."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Taxes et glossaire",
+      "content": {
+        "enonce": "Quelle est la période fiscale d'une personne physique en général ?",
+        "propositions": [
+          "L'exercice commercial",
+          "Deux ans",
+          "La durée de possession de l'immeuble",
+          "L'année civile"
+        ],
+        "reponse_correcte": "L'année civile",
+        "explication": "Pour les personnes physiques, c'est en général l'année civile (année fiscale). Pour les personnes morales, c'est l'exercice commercial."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Taxes et glossaire",
+      "content": {
+        "enonce": "Qu'est-ce qu'un sujet fiscal ?",
+        "propositions": [
+          "Un thème de la loi fiscale",
+          "Une personne physique ou morale légalement tenue de payer un impôt",
+          "Un objet soumis à l'impôt",
+          "Un fonctionnaire du fisc"
+        ],
+        "reponse_correcte": "Une personne physique ou morale légalement tenue de payer un impôt",
+        "explication": "Le sujet fiscal est la personne (physique ou morale) qui doit l'impôt."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Taxes et glossaire",
+      "content": {
+        "enonce": "Qu'est-ce qui distingue un impôt d'une taxe ?",
+        "propositions": [
+          "Il n'y a aucune différence",
+          "L'impôt est toujours fédéral",
+          "L'impôt n'a pas de contreprestation particulière en échange",
+          "L'impôt est toujours plus faible"
+        ],
+        "reponse_correcte": "L'impôt n'a pas de contreprestation particulière en échange",
+        "explication": "Un impôt est une prestation exigée sans contreprestation particulière. Une taxe (permis, raccordement) rémunère une prestation."
+      }
+    }
+  ]
+}

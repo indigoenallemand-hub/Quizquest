@@ -1,0 +1,1109 @@
+{
+  "title": "Estimation immobilière",
+  "description": "Immobase — Estimation immobilière : facteurs d'influence, méthodes d'évaluation et notions de valeur, valeur vénale, valeur intrinsèque et CFC 0 à 5 (prix au m³, pourcentages), valeur de rendement, charges, CMPC et calculs de capitalisation.",
+  "questions": [
+    {
+      "type": "QCM_SIMPLE",
+      "section": "L'estimation immobilière",
+      "content": {
+        "enonce": "Sur quels biens une expertise immobilière peut-elle porter ?",
+        "propositions": [
+          "Uniquement sur les biens en PPE",
+          "Uniquement sur les terrains",
+          "Sur tout objet construit ou cadastré (terrain, villa, immeuble, hôtel, servitudes…)",
+          "Uniquement sur les immeubles locatifs"
+        ],
+        "reponse_correcte": "Sur tout objet construit ou cadastré (terrain, villa, immeuble, hôtel, servitudes…)",
+        "explication": "L'expertise peut intervenir sur tous types de biens : terrain, maison, appartement, immeuble locatif, locaux artisanaux, hôtel, servitudes, droits réels…"
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "L'estimation immobilière",
+      "content": {
+        "enonce": "Qu'est-ce qui caractérise l'expertise immobilière ?",
+        "propositions": [
+          "Un prix fixé par l'administration fiscale",
+          "Une offre d'achat",
+          "Une évaluation selon des normes, méthodes et formations reconnues, qui engage la responsabilité juridique de son auteur",
+          "Une simple opinion sans engagement"
+        ],
+        "reponse_correcte": "Une évaluation selon des normes, méthodes et formations reconnues, qui engage la responsabilité juridique de son auteur",
+        "explication": "L'expertise suit des normes et méthodes reconnues et engage son auteur, qui assume une responsabilité juridique."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "L'estimation immobilière",
+      "content": {
+        "enonce": "Quels facteurs d'influence l'expert doit-il prendre en compte ?",
+        "propositions": [
+          "La couleur préférée du vendeur",
+          "Les facteurs économiques (conjoncture, taux, emploi)",
+          "Les goûts personnels de l'expert",
+          "Les facteurs physiques (nature, emplacement, état d'entretien)",
+          "Les facteurs juridiques (règlements, lois, normes)"
+        ],
+        "reponses_correctes": [
+          "Les facteurs juridiques (règlements, lois, normes)",
+          "Les facteurs physiques (nature, emplacement, état d'entretien)",
+          "Les facteurs économiques (conjoncture, taux, emploi)"
+        ],
+        "explication": "Le courtier ou l'expert tient compte de facteurs juridiques, physiques et économiques."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "L'estimation immobilière",
+      "content": {
+        "enonce": "Lesquels sont des facteurs d'influence juridiques ?",
+        "propositions": [
+          "La conjoncture locale",
+          "L'emplacement",
+          "Le Code civil (CCS)",
+          "Les règlements de construction",
+          "Le droit de l'aménagement du territoire",
+          "Le droit du bail"
+        ],
+        "reponses_correctes": [
+          "Les règlements de construction",
+          "Le droit de l'aménagement du territoire",
+          "Le droit du bail",
+          "Le Code civil (CCS)"
+        ],
+        "explication": "Juridiques : règlements, lois (aménagement du territoire, droit du bail, CCS…), normes. L'emplacement est physique, la conjoncture économique."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "L'estimation immobilière",
+      "content": {
+        "enonce": "Lesquels sont des facteurs d'influence physiques ?",
+        "propositions": [
+          "La nature de l'immeuble et son environnement",
+          "L'emplacement",
+          "L'état d'entretien",
+          "Le marché de l'emploi",
+          "Le niveau des taux hypothécaires",
+          "La qualité architecturale"
+        ],
+        "reponses_correctes": [
+          "La qualité architecturale",
+          "L'état d'entretien",
+          "L'emplacement",
+          "La nature de l'immeuble et son environnement"
+        ],
+        "explication": "Taux et marché de l'emploi sont des facteurs économiques."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "L'estimation immobilière",
+      "content": {
+        "enonce": "Lesquels sont des facteurs d'influence économiques ?",
+        "propositions": [
+          "Les servitudes",
+          "La qualité architecturale",
+          "Le marché de l'emploi",
+          "La conjoncture générale (dynamique du marché, taux)",
+          "La conjoncture locale",
+          "La conjoncture spécifique à l'immeuble"
+        ],
+        "reponses_correctes": [
+          "La conjoncture générale (dynamique du marché, taux)",
+          "La conjoncture locale",
+          "Le marché de l'emploi",
+          "La conjoncture spécifique à l'immeuble"
+        ],
+        "explication": "Les servitudes sont juridiques, la qualité architecturale physique."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Quelle distinction faut-il faire en premier lieu en estimation ?",
+        "propositions": [
+          "Entre immeubles neufs et anciens",
+          "Entre valeur fiscale et valeur d'assurance uniquement",
+          "Entre prix d'achat et prix de vente",
+          "Entre les méthodes d'évaluation (intrinsèque, rendement) et les notions de valeur (vénale, liquidation, gage)"
+        ],
+        "reponse_correcte": "Entre les méthodes d'évaluation (intrinsèque, rendement) et les notions de valeur (vénale, liquidation, gage)",
+        "explication": "Il ne faut pas confondre les méthodologies (valeur intrinsèque, de rendement) avec les notions de valeur liées au but du mandat (vénale, liquidation, gage)."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Lesquelles sont des méthodes d'évaluation (et non des notions de valeur liées au mandat) ?",
+        "propositions": [
+          "La valeur de rendement",
+          "La valeur de liquidation",
+          "La valeur vénale",
+          "La valeur intrinsèque",
+          "La valeur de gage"
+        ],
+        "reponses_correctes": [
+          "La valeur intrinsèque",
+          "La valeur de rendement"
+        ],
+        "explication": "Intrinsèque et rendement sont des méthodes. Vénale, liquidation et gage sont des notions de valeur liées au but du mandat."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Lesquelles sont des notions de valeur liées au but du mandat ?",
+        "propositions": [
+          "La valeur vénale",
+          "La valeur de liquidation",
+          "La valeur de rendement",
+          "La valeur intrinsèque",
+          "La valeur de gage"
+        ],
+        "reponses_correctes": [
+          "La valeur vénale",
+          "La valeur de liquidation",
+          "La valeur de gage"
+        ],
+        "explication": "Les méthodes (intrinsèque, rendement) servent à déterminer ces notions de valeur."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Qu'est-ce qui détermine la méthode choisie par l'expert ?",
+        "propositions": [
+          "L'âge de l'expert",
+          "La préférence du notaire",
+          "La loi fédérale, qui impose une seule méthode",
+          "L'objet et le mandant (la situation et la valeur requise)"
+        ],
+        "reponse_correcte": "L'objet et le mandant (la situation et la valeur requise)",
+        "explication": "L'expert choisit, en fonction de l'objet et du mandant, la méthode adaptée et la valeur requise."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Quelle valeur l'expert est-il le plus souvent appelé à déterminer ?",
+        "propositions": [
+          "La valeur de continuité",
+          "La valeur d'amateur",
+          "La valeur de liquidation",
+          "La valeur vénale"
+        ],
+        "reponse_correcte": "La valeur vénale",
+        "explication": "L'expert est le plus souvent appelé à déterminer la valeur vénale d'un immeuble."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Quelle est la définition de la valeur vénale ?",
+        "propositions": [
+          "La valeur retenue par le fisc pour l'impôt sur la fortune",
+          "Le prix d'une vente forcée aux enchères",
+          "Le prix de construction à neuf du bâtiment",
+          "Le prix auquel un bien peut être vendu par un vendeur consentant à un acquéreur non lié, sur le marché libre, dans des conditions normales et avec un délai de négociation suffisant"
+        ],
+        "reponse_correcte": "Le prix auquel un bien peut être vendu par un vendeur consentant à un acquéreur non lié, sur le marché libre, dans des conditions normales et avec un délai de négociation suffisant",
+        "explication": "Définition : prix de vente dans un acte privé, vendeur consentant, acquéreur non lié, marché libre, cession normale et période de négociation suffisante."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Quelles conditions font partie de la définition de la valeur vénale ?",
+        "propositions": [
+          "Un bien proposé sur le marché libre",
+          "Un vendeur consentant",
+          "Une vente forcée dans un délai très court",
+          "Un acquéreur non lié au vendeur",
+          "Une période suffisante pour la négociation",
+          "Un acquéreur qui est un proche parent du vendeur"
+        ],
+        "reponses_correctes": [
+          "Un vendeur consentant",
+          "Un acquéreur non lié au vendeur",
+          "Un bien proposé sur le marché libre",
+          "Une période suffisante pour la négociation"
+        ],
+        "explication": "Une vente forcée correspond plutôt à une valeur de liquidation ; un acquéreur lié fausse le prix."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "Les notions de valeur",
+      "content": {
+        "enonce": "Lesquelles de ces valeurs sont citées comme types de valeurs immobilières ?",
+        "propositions": [
+          "La valeur d'amateur",
+          "La valeur de continuité",
+          "La valeur de PPE",
+          "La valeur de liquidation",
+          "La valeur boursière",
+          "La valeur nominale"
+        ],
+        "reponses_correctes": [
+          "La valeur d'amateur",
+          "La valeur de continuité",
+          "La valeur de liquidation",
+          "La valeur de PPE"
+        ],
+        "explication": "Valeurs citées : rendement, amateur, continuité, liquidation, intrinsèque, vénale, PPE."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quels autres noms donne-t-on parfois à la valeur intrinsèque ?",
+        "propositions": [
+          "Valeur réelle, matérielle, substantielle ou valeur de pierre",
+          "Valeur vénale ou valeur de marché",
+          "Valeur de rendement ou valeur capitalisée",
+          "Valeur fiscale ou valeur cadastrale"
+        ],
+        "reponse_correcte": "Valeur réelle, matérielle, substantielle ou valeur de pierre",
+        "explication": "La valeur intrinsèque est aussi appelée valeur réelle, matérielle, substantielle ou valeur de pierre."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quels éléments s'additionnent pour obtenir la valeur intrinsèque ?",
+        "propositions": [
+          "Les frais secondaires et financiers, s'ils ne sont pas déjà compris",
+          "Le taux CMPC",
+          "Les loyers capitalisés",
+          "La valeur du terrain",
+          "La valeur de la construction (coût à neuf moins la dépréciation)",
+          "La valeur des équipements et aménagements extérieurs, moins la dépréciation"
+        ],
+        "reponses_correctes": [
+          "La valeur du terrain",
+          "La valeur de la construction (coût à neuf moins la dépréciation)",
+          "La valeur des équipements et aménagements extérieurs, moins la dépréciation",
+          "Les frais secondaires et financiers, s'ils ne sont pas déjà compris"
+        ],
+        "explication": "Valeur intrinsèque = terrain + construction dépréciée + aménagements extérieurs dépréciés + frais secondaires. Loyers et CMPC relèvent de la valeur de rendement."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Comment la valeur de la construction est-elle obtenue dans la valeur intrinsèque ?",
+        "propositions": [
+          "Coût de construction à neuf dans le confort actuel, diminué de la dépréciation et tenant compte de l'entretien",
+          "Valeur d'assurance sans dépréciation",
+          "Loyers annuels multipliés par 20",
+          "Prix d'achat historique du bâtiment"
+        ],
+        "reponse_correcte": "Coût de construction à neuf dans le confort actuel, diminué de la dépréciation et tenant compte de l'entretien",
+        "explication": "On part du coût de construction à neuf, diminué de la dépréciation, en tenant compte du degré d'entretien."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Pour quels objets la valeur intrinsèque s'utilise-t-elle encore aujourd'hui ?",
+        "propositions": [
+          "Tous les immeubles de rendement",
+          "Les immeubles locatifs",
+          "Les objets de consommation : maisons individuelles, PPE, objets sans revenu locatif, immeubles spéciaux",
+          "Les centres commerciaux"
+        ],
+        "reponse_correcte": "Les objets de consommation : maisons individuelles, PPE, objets sans revenu locatif, immeubles spéciaux",
+        "explication": "La valeur intrinsèque ne s'utilise plus que pour des objets où le rendement a une importance secondaire ou nulle."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Qu'est-ce que la « méthode mixte » et est-elle encore admise ?",
+        "propositions": [
+          "Une moyenne des offres reçues ; elle est la norme actuelle",
+          "Un mélange de valeur vénale et fiscale ; elle est obligatoire",
+          "Une moyenne entre valeur intrinsèque et valeur de rendement ; elle n'est plus admise dans la profession",
+          "Une combinaison des CFC 0 et 9 ; elle est recommandée"
+        ],
+        "reponse_correcte": "Une moyenne entre valeur intrinsèque et valeur de rendement ; elle n'est plus admise dans la profession",
+        "explication": "À la fin des années 1980, on faisait une moyenne entre valeur intrinsèque et de rendement. Cette méthode mixte n'est plus admise."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Que signifie CFC ?",
+        "propositions": [
+          "Code des frais de construction",
+          "Contrôle des frais communs",
+          "Coût final de chantier",
+          "Certificat fédéral de construction"
+        ],
+        "reponse_correcte": "Code des frais de construction",
+        "explication": "Le CFC est une classification qui regroupe les travaux selon leurs caractéristiques. Il est utilisé par tous les professionnels de la construction."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quels CFC concernent l'immobilier dans une estimation ?",
+        "propositions": [
+          "Les CFC 0 à 5",
+          "Les CFC 5 à 9",
+          "Les CFC 0 à 9",
+          "Les CFC 1 à 3"
+        ],
+        "reponse_correcte": "Les CFC 0 à 5",
+        "explication": "Seuls les CFC 0 à 5 concernent l'immobilier. Les CFC 6-7-8 sont une réserve, le CFC 9 (ameublement) n'est pas pris en compte."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "À quoi correspond le CFC 0 ?",
+        "propositions": [
+          "Les travaux préparatoires",
+          "Les frais secondaires",
+          "Le bâtiment",
+          "Le terrain"
+        ],
+        "reponse_correcte": "Le terrain",
+        "explication": "CFC 0 : terrain ; 1 : travaux préparatoires ; 2 : bâtiment ; 3 : équipements d'exploitation ; 4 : aménagements extérieurs ; 5 : frais secondaires."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "À quoi correspond le CFC 2 ?",
+        "propositions": [
+          "Les aménagements extérieurs",
+          "Le terrain",
+          "L'ameublement et la décoration",
+          "Le bâtiment"
+        ],
+        "reponse_correcte": "Le bâtiment",
+        "explication": "Le CFC 2 couvre le bâtiment, c'est-à-dire le coût de construction à neuf."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "À quoi correspond le CFC 4 ?",
+        "propositions": [
+          "Les équipements d'exploitation",
+          "Les aménagements extérieurs et le génie civil",
+          "Les frais secondaires",
+          "Le terrain"
+        ],
+        "reponse_correcte": "Les aménagements extérieurs et le génie civil",
+        "explication": "CFC 4 : raccordements (eaux, électricité, CAD…), accès, pavage, plantations."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "À quoi correspond le CFC 5 ?",
+        "propositions": [
+          "Les frais secondaires (permis, géomètre, assurances de chantier, intérêts intercalaires)",
+          "Le bâtiment",
+          "La réserve",
+          "L'ameublement"
+        ],
+        "reponse_correcte": "Les frais secondaires (permis, géomètre, assurances de chantier, intérêts intercalaires)",
+        "explication": "CFC 5 : frais secondaires et compte d'attente. Ce sont des frais administratifs liés à la construction."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Pourquoi le CFC 9 (ameublement et décoration) n'est-il pas pris en compte ?",
+        "propositions": [
+          "Parce qu'il est compris dans le CFC 2",
+          "Parce qu'il est soumis à la TVA",
+          "Parce que ces aménagements ne sont pas pérennes et peuvent changer avec l'occupant",
+          "Parce qu'il est toujours payé par le locataire"
+        ],
+        "reponse_correcte": "Parce que ces aménagements ne sont pas pérennes et peuvent changer avec l'occupant",
+        "explication": "Le CFC 9 concerne des aménagements intérieurs non pérennes, qui changent avec l'occupant."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Pour quels objets le CFC 3 (équipements d'exploitation) est-il surtout utilisé ?",
+        "propositions": [
+          "Les appartements en PPE",
+          "Les villas individuelles",
+          "Les objets avec une exploitation particulière (hôtel, restaurant, bien commercial)",
+          "Les terrains non bâtis"
+        ],
+        "reponse_correcte": "Les objets avec une exploitation particulière (hôtel, restaurant, bien commercial)",
+        "explication": "Le CFC 3 concerne les ascenseurs spéciaux, monte-charges, ponts roulants, escaliers mécaniques ou chambres froides des biens commerciaux."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Qu'est-ce qui détermine la valeur d'un terrain (CFC 0) ?",
+        "propositions": [
+          "Ce que l'on peut y construire (règlement, zone, servitudes)",
+          "Le montant de la dette hypothécaire",
+          "La valeur des meubles du propriétaire",
+          "Le marché (offre et demande)",
+          "Son emplacement (ensoleillement, vue, accessibilité)"
+        ],
+        "reponses_correctes": [
+          "Ce que l'on peut y construire (règlement, zone, servitudes)",
+          "Son emplacement (ensoleillement, vue, accessibilité)",
+          "Le marché (offre et demande)"
+        ],
+        "explication": "Un terrain ne vaut que ce que l'on peut construire dessus, selon l'emplacement et le marché."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quelle phrase résume la valeur d'un terrain selon le cours ?",
+        "propositions": [
+          "Un terrain ne vaut que ce que l'on peut construire dessus",
+          "Un terrain vaut toujours son prix d'achat",
+          "Un terrain vaut sa surface multipliée par un prix fixe cantonal",
+          "Un terrain n'a pas de valeur sans bâtiment"
+        ],
+        "reponse_correcte": "Un terrain ne vaut que ce que l'on peut construire dessus",
+        "explication": "Un terrain de villa et un terrain à tour peuvent avoir la même incidence foncière, mais pas le même prix au m²."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Qu'est-ce que l'incidence foncière ?",
+        "propositions": [
+          "Le rapport entre le prix du terrain et le prix de construction",
+          "L'impôt foncier annuel",
+          "La surface du terrain",
+          "La servitude grevant le terrain"
+        ],
+        "reponse_correcte": "Le rapport entre le prix du terrain et le prix de construction",
+        "explication": "L'incidence foncière est le rapport entre le prix de construction et le prix du terrain."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quels frais relèvent du CFC 1 (travaux préparatoires) ?",
+        "propositions": [
+          "La démolition d'une construction existante",
+          "Le permis de construire",
+          "Le déplacement de canalisations",
+          "Les plantations du jardin",
+          "Des travaux de dépollution",
+          "Des travaux de fouille particuliers"
+        ],
+        "reponses_correctes": [
+          "La démolition d'une construction existante",
+          "Le déplacement de canalisations",
+          "Des travaux de fouille particuliers",
+          "Des travaux de dépollution"
+        ],
+        "explication": "Le permis relève du CFC 5, les plantations du CFC 4. De nos jours, le CFC 1 est souvent compris dans le CFC 2."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Comment l'expert détermine-t-il le plus souvent le coût à neuf d'un bâtiment (CFC 2) ?",
+        "propositions": [
+          "Par les loyers capitalisés",
+          "Par le montant de l'assurance incendie uniquement",
+          "Par un prix au m³ bâti (parfois au m²), selon le type d'objet et la qualité des matériaux",
+          "Par le décompte de construction, qu'il obtient toujours"
+        ],
+        "reponse_correcte": "Par un prix au m³ bâti (parfois au m²), selon le type d'objet et la qualité des matériaux",
+        "explication": "L'expert n'obtient que rarement le décompte de construction. Il applique un coût à neuf basé sur le prix au m³."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quelle fourchette de prix au m³ pour les étages d'un immeuble locatif ?",
+        "propositions": [
+          "CHF 250.– à 300.–/m³",
+          "CHF 1'500.– à 2'000.–/m³",
+          "CHF 700.– à 850.–/m³",
+          "CHF 400.– à 550.–/m³"
+        ],
+        "reponse_correcte": "CHF 700.– à 850.–/m³",
+        "explication": "Immeuble locatif : sous-sols CHF 400–550/m³, étages CHF 700–850/m³, galetas CHF 250–300/m³."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quelle fourchette de prix au m³ pour les sous-sols d'un immeuble locatif ?",
+        "propositions": [
+          "CHF 250.– à 300.–/m³",
+          "CHF 650.– à 1'000.–/m³",
+          "CHF 400.– à 550.–/m³",
+          "CHF 700.– à 850.–/m³"
+        ],
+        "reponse_correcte": "CHF 400.– à 550.–/m³",
+        "explication": "Sous-sols : CHF 400–550/m³ ; étages : CHF 700–850/m³."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quelle fourchette de prix au m³ pour une maison individuelle ?",
+        "propositions": [
+          "CHF 650.– à 1'000.–/m³",
+          "CHF 250.– à 400.–/m³",
+          "CHF 2'000.– à 3'000.–/m³",
+          "CHF 350.– à 450.–/m³"
+        ],
+        "reponse_correcte": "CHF 650.– à 1'000.–/m³",
+        "explication": "Maison individuelle : CHF 650–1'000/m³ ; halle industrielle : CHF 250–400/m³ ; génie civil : CHF 350–450/m³."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quelle fourchette de prix au m³ pour une halle industrielle ?",
+        "propositions": [
+          "CHF 700.– à 850.–/m³",
+          "CHF 650.– à 1'000.–/m³",
+          "CHF 50.– à 100.–/m³",
+          "CHF 250.– à 400.–/m³"
+        ],
+        "reponse_correcte": "CHF 250.– à 400.–/m³",
+        "explication": "Halle industrielle : CHF 250–400/m³."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quel pourcentage du CFC 2 l'expert applique-t-il généralement pour les aménagements extérieurs (CFC 4) ?",
+        "propositions": [
+          "Environ 1 %",
+          "Environ 6 à 8 %",
+          "Environ 50 %",
+          "Environ 20 à 25 %"
+        ],
+        "reponse_correcte": "Environ 6 à 8 %",
+        "explication": "Environ 6 à 8 % du CFC 2, puis l'expert vérifie la plausibilité selon la taille de la parcelle."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quel pourcentage l'expert applique-t-il souvent pour les frais secondaires (CFC 5) ?",
+        "propositions": [
+          "Environ 6 à 8 % du CFC 0",
+          "Environ 1 % du terrain",
+          "Environ 6 à 10 % du CFC 2 + 4",
+          "Environ 20 % du CFC 2"
+        ],
+        "reponse_correcte": "Environ 6 à 10 % du CFC 2 + 4",
+        "explication": "Environ 6 à 10 % du CFC 2 + 4, puis l'expert vérifie la plausibilité selon la taille de l'objet."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur intrinsèque et les CFC",
+      "content": {
+        "enonce": "Quels frais font partie du CFC 5 (frais secondaires) ?",
+        "propositions": [
+          "Les intérêts intercalaires",
+          "La pose des gabarits",
+          "L'engazonnement",
+          "La démolition de l'ancien bâtiment",
+          "Le permis de construire (publication et frais)",
+          "L'intervention du géomètre"
+        ],
+        "reponses_correctes": [
+          "Le permis de construire (publication et frais)",
+          "La pose des gabarits",
+          "L'intervention du géomètre",
+          "Les intérêts intercalaires"
+        ],
+        "explication": "Démolition = CFC 1, engazonnement = CFC 4. Le CFC 5 comprend aussi les assurances de chantier."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Comment la valeur de rendement est-elle obtenue ?",
+        "propositions": [
+          "Par la capitalisation des revenus (bruts ou nets) au moyen d'un taux de capitalisation justifié",
+          "Par le coût de construction à neuf",
+          "Par la moyenne des prix de vente du quartier",
+          "Par l'addition du terrain et du bâtiment"
+        ],
+        "reponse_correcte": "Par la capitalisation des revenus (bruts ou nets) au moyen d'un taux de capitalisation justifié",
+        "explication": "Valeur de rendement = capitalisation des revenus, réels ou estimés, au moyen d'un taux à justifier."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Quelle est aujourd'hui la composante essentielle pour la valeur vénale des immeubles locatifs et commerciaux ?",
+        "propositions": [
+          "La méthode mixte",
+          "La valeur intrinsèque",
+          "La valeur fiscale",
+          "La valeur de rendement"
+        ],
+        "reponse_correcte": "La valeur de rendement",
+        "explication": "La valeur de rendement est la composante essentielle pour les immeubles locatifs et commerciaux."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Quels sont les deux éléments principaux de la valeur de rendement ?",
+        "propositions": [
+          "Les revenus nets générés par l'objet",
+          "Le coût de construction à neuf",
+          "Le taux d'actualisation / de capitalisation",
+          "Le prix au m³",
+          "La valeur du terrain"
+        ],
+        "reponses_correctes": [
+          "Les revenus nets générés par l'objet",
+          "Le taux d'actualisation / de capitalisation"
+        ],
+        "explication": "Revenus nets + taux. Le principe : l'immeuble vaut ce qu'il peut rapporter, comme d'autres placements."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Quel principe prévaut pour la valeur de rendement ?",
+        "propositions": [
+          "L'immeuble vaut sa valeur fiscale",
+          "L'immeuble vaut le prix que l'acheteur veut payer",
+          "L'immeuble vaut ce qu'il peut rapporter, comme d'autres placements (actions, obligations)",
+          "L'immeuble vaut ce qu'il a coûté à construire"
+        ],
+        "reponse_correcte": "L'immeuble vaut ce qu'il peut rapporter, comme d'autres placements (actions, obligations)",
+        "explication": "Par analogie aux autres placements, l'immeuble a une valeur qui correspond à ce qu'il peut rapporter."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Quelles recettes l'expert examine-t-il pour la valeur de rendement ?",
+        "propositions": [
+          "Les hausses et baisses légales possibles",
+          "Les baux, avenants, échelonnements et réserves locatives",
+          "La valeur des meubles",
+          "Les loyers nets appliqués",
+          "Le coût de construction à neuf"
+        ],
+        "reponses_correctes": [
+          "Les loyers nets appliqués",
+          "Les baux, avenants, échelonnements et réserves locatives",
+          "Les hausses et baisses légales possibles"
+        ],
+        "explication": "Il fixe aussi un loyer de marché pour les locaux vides, vacants ou occupés par le propriétaire."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Comment l'expert traite-t-il les locaux vacants ou occupés par le propriétaire ?",
+        "propositions": [
+          "Il les ignore",
+          "Il leur attribue un loyer nul",
+          "Il leur fixe un loyer selon les loyers pratiqués dans le quartier",
+          "Il applique le loyer maximal de l'OBLF"
+        ],
+        "reponse_correcte": "Il leur fixe un loyer selon les loyers pratiqués dans le quartier",
+        "explication": "L'expert fixe, selon les loyers du quartier, un loyer pour les locaux vides, vacants ou à l'usage du propriétaire."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Quelles charges l'expert examine-t-il pour la valeur de rendement ?",
+        "propositions": [
+          "Les charges d'exploitation",
+          "Le remboursement de l'hypothèque",
+          "Une provision annuelle pour travaux lourds",
+          "Les impôts sur le revenu du propriétaire",
+          "Les charges d'entretien"
+        ],
+        "reponses_correctes": [
+          "Les charges d'exploitation",
+          "Les charges d'entretien",
+          "Une provision annuelle pour travaux lourds"
+        ],
+        "explication": "Exploitation, entretien et provision pour travaux lourds (sorte de fonds de rénovation). L'expert corrige et justifie les charges trop élevées ou trop faibles."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "À quoi sert la provision annuelle pour travaux lourds ?",
+        "propositions": [
+          "À payer les impôts fonciers",
+          "À rembourser la dette hypothécaire",
+          "À financer l'ameublement",
+          "À couvrir les travaux lourds qui interviennent à intervalles réguliers, comme un fonds de rénovation"
+        ],
+        "reponse_correcte": "À couvrir les travaux lourds qui interviennent à intervalles réguliers, comme un fonds de rénovation",
+        "explication": "C'est une sorte de fonds de rénovation pour les travaux lourds récurrents."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Quelle est la partie la plus délicate pour déterminer une valeur de rendement ?",
+        "propositions": [
+          "La surface du terrain",
+          "Le taux",
+          "Le prix au m³",
+          "Le nombre de locataires"
+        ],
+        "reponse_correcte": "Le taux",
+        "explication": "Le taux est le plus délicat : sa composition peut conduire à de très grandes différences de valeur."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Que signifie CMPC ?",
+        "propositions": [
+          "Coût moyen pondéré du capital",
+          "Capital minimum par copropriétaire",
+          "Coefficient moyen de prix de construction",
+          "Charge mensuelle du propriétaire et du concierge"
+        ],
+        "reponse_correcte": "Coût moyen pondéré du capital",
+        "explication": "Le CMPC représente les frais financiers liés au bien-fonds."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "De quoi le CMPC est-il composé ?",
+        "propositions": [
+          "Du prix au m³",
+          "Des fonds étrangers (intérêts du prêt et primes de risque)",
+          "Des fonds propres (rendement attendu par le propriétaire)",
+          "Des loyers bruts",
+          "Des charges d'entretien"
+        ],
+        "reponses_correctes": [
+          "Des fonds étrangers (intérêts du prêt et primes de risque)",
+          "Des fonds propres (rendement attendu par le propriétaire)"
+        ],
+        "explication": "CMPC = coût des fonds étrangers et des fonds propres, chacun pondéré par sa quotité."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Comment le taux des fonds propres du CMPC est-il généralement fixé ?",
+        "propositions": [
+          "Par la Banque nationale suisse",
+          "Selon le taux hypothécaire de référence uniquement",
+          "Il est toujours de 0 %",
+          "En fonction de l'attente du client, en tenant compte de la législation et du droit du bail"
+        ],
+        "reponse_correcte": "En fonction de l'attente du client, en tenant compte de la législation et du droit du bail",
+        "explication": "Il dépend de l'attente du client, avec attention au droit du bail (rendement admissible)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Comment le taux des fonds étrangers du CMPC est-il fixé ?",
+        "propositions": [
+          "Selon l'attente de rendement du propriétaire",
+          "Selon le marché des prêts hypothécaires, plus des primes de risque",
+          "Selon la valeur locative",
+          "Selon le prix au m³"
+        ],
+        "reponse_correcte": "Selon le marché des prêts hypothécaires, plus des primes de risque",
+        "explication": "Le taux des fonds étrangers suit le marché hypothécaire, auquel on ajoute des primes de risque."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Pour une valeur de rendement, comment calcule-t-on la valeur à partir du revenu net ?",
+        "propositions": [
+          "Revenu net + valeur du terrain",
+          "Revenu brut − CMPC",
+          "Revenu net ÷ CMPC",
+          "Revenu net × CMPC"
+        ],
+        "reponse_correcte": "Revenu net ÷ CMPC",
+        "explication": "Valeur de rendement = revenu net déterminant ÷ CMPC (taux)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Que dire d'un taux de capitalisation plus élevé pour un même revenu net ?",
+        "propositions": [
+          "Il donne une valeur de rendement plus élevée",
+          "Il n'a aucun effet",
+          "Il double toujours la valeur",
+          "Il donne une valeur de rendement plus basse"
+        ],
+        "reponse_correcte": "Il donne une valeur de rendement plus basse",
+        "explication": "Le taux est au dénominateur : plus il est élevé, plus la valeur est basse. C'est pourquoi il est si délicat à fixer."
+      }
+    },
+    {
+      "type": "QCM_MULTIPLE",
+      "section": "La valeur de rendement",
+      "content": {
+        "enonce": "Quelles autres valeurs l'expert peut-il déterminer selon l'objectif du mandat ?",
+        "propositions": [
+          "La valeur de continuité",
+          "La valeur de liquidation",
+          "La valeur d'amateur",
+          "La valeur locative fiscale fédérale",
+          "La valeur nominale d'une action"
+        ],
+        "reponses_correctes": [
+          "La valeur de continuité",
+          "La valeur de liquidation",
+          "La valeur d'amateur"
+        ],
+        "explication": "Ces valeurs s'utilisent dans d'autres contextes, selon l'objet ou le mandat."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Fonds propres : taux 5,5 %, quotité 20 %. Fonds étrangers : taux 4 %, quotité 80 %. Quel est le CMPC ?",
+        "propositions": [
+          "4,75 %",
+          "5,1 %",
+          "4,3 %",
+          "9,5 %"
+        ],
+        "reponse_correcte": "4,3 %",
+        "explication": "5,5 % × 20 % = 1,1 % ; 4 % × 80 % = 3,2 % ; CMPC = 1,1 + 3,2 = 4,3 %."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Fonds propres : taux 6 %, quotité 25 %. Fonds étrangers : taux 3 %, quotité 75 %. Quel est le CMPC ?",
+        "propositions": [
+          "3,75 %",
+          "4,5 %",
+          "3 %",
+          "9 %"
+        ],
+        "reponse_correcte": "3,75 %",
+        "explication": "6 % × 25 % = 1,5 % ; 3 % × 75 % = 2,25 % ; CMPC = 3,75 %."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Un immeuble a un revenu net déterminant de CHF 300'000 et un CMPC de 3,75 %. Quelle est sa valeur de rendement ?",
+        "propositions": [
+          "CHF 11'250'000",
+          "CHF 1'125'000",
+          "CHF 8'000'000",
+          "CHF 800'000"
+        ],
+        "reponse_correcte": "CHF 8'000'000",
+        "explication": "300'000 ÷ 0,0375 = CHF 8'000'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Revenu locatif net CHF 500'000 ; exploitation CHF 50'000 ; entretien CHF 30'000 ; provision travaux lourds CHF 40'000 ; risque de vacant CHF 5'000. Quel est le revenu net déterminant ?",
+        "propositions": [
+          "CHF 420'000",
+          "CHF 375'000",
+          "CHF 500'000",
+          "CHF 455'000"
+        ],
+        "reponse_correcte": "CHF 375'000",
+        "explication": "500'000 − 50'000 − 30'000 − 40'000 − 5'000 = CHF 375'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Un revenu net déterminant de CHF 375'000 est capitalisé à 5 %. Quelle est la valeur de rendement ?",
+        "propositions": [
+          "CHF 18'750'000",
+          "CHF 750'000",
+          "CHF 7'500'000",
+          "CHF 3'750'000"
+        ],
+        "reponse_correcte": "CHF 7'500'000",
+        "explication": "375'000 ÷ 0,05 = CHF 7'500'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Dans l'exemple du cours, un revenu net déterminant de CHF 299'800 est capitalisé à 4,3 %. Quelle est la valeur de rendement (arrondie) ?",
+        "propositions": [
+          "CHF 697'200",
+          "CHF 6'972'000",
+          "CHF 4'200'000",
+          "CHF 12'891'400"
+        ],
+        "reponse_correcte": "CHF 6'972'000",
+        "explication": "299'800 ÷ 0,043 ≈ CHF 6'972'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Un immeuble rapporte CHF 420'000 de loyers nets et sa valeur de rendement est de CHF 6'972'000. Quel est le taux de capitalisation brut ?",
+        "propositions": [
+          "Environ 4,3 %",
+          "Environ 16,6 %",
+          "Environ 0,6 %",
+          "Environ 6,02 %"
+        ],
+        "reponse_correcte": "Environ 6,02 %",
+        "explication": "(420'000 ÷ 6'972'000) × 100 ≈ 6,02 %."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Villa : sous-sol de 200 m³ à CHF 500.–/m³ et étages de 600 m³ à CHF 800.–/m³. Quel est le coût à neuf du bâtiment (CFC 2) ?",
+        "propositions": [
+          "CHF 580'000",
+          "CHF 640'000",
+          "CHF 1'040'000",
+          "CHF 520'000"
+        ],
+        "reponse_correcte": "CHF 580'000",
+        "explication": "200 × 500 = 100'000 ; 600 × 800 = 480'000 ; total = CHF 580'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Un bâtiment a un coût à neuf de CHF 580'000 et une dépréciation due à l'âge de 20 %. Quelle est sa valeur dépréciée ?",
+        "propositions": [
+          "CHF 116'000",
+          "CHF 560'000",
+          "CHF 464'000",
+          "CHF 696'000"
+        ],
+        "reponse_correcte": "CHF 464'000",
+        "explication": "580'000 − 20 % (116'000) = CHF 464'000."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Un terrain de 800 m² vaut CHF 300.–/m². Quelle est la valeur du terrain (CFC 0) ?",
+        "propositions": [
+          "CHF 240'000",
+          "CHF 24'000",
+          "CHF 1'100'000",
+          "CHF 2'400'000"
+        ],
+        "reponse_correcte": "CHF 240'000",
+        "explication": "800 × 300 = CHF 240'000 (exemple de la villa du cours)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Le CFC 2 d'une villa est de CHF 725'000. Avec la fourchette habituelle de 6 à 8 %, quel montant est plausible pour les aménagements extérieurs (CFC 4) ?",
+        "propositions": [
+          "Environ CHF 45'000 à 58'000",
+          "Environ CHF 7'000",
+          "Environ CHF 500'000",
+          "Environ CHF 200'000"
+        ],
+        "reponse_correcte": "Environ CHF 45'000 à 58'000",
+        "explication": "6 % × 725'000 ≈ 43'500 ; 8 % ≈ 58'000. L'expert vérifie ensuite la plausibilité selon la parcelle (le cours retient CHF 40'000 en bloc)."
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "section": "Calculs",
+      "content": {
+        "enonce": "Dans l'exemple de la villa du cours, le bâtiment (CFC 2) a un coût à neuf de CHF 725'000 et une dépréciation de 10 %. Quelle est la valeur du bâtiment ?",
+        "propositions": [
+          "CHF 725'000",
+          "CHF 797'500",
+          "CHF 652'500",
+          "CHF 72'500"
+        ],
+        "reponse_correcte": "CHF 652'500",
+        "explication": "725'000 − 72'500 = CHF 652'500."
+      }
+    }
+  ]
+}

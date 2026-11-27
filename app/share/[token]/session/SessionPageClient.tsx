@@ -8,10 +8,10 @@ export default function SessionPageClient({
   searchParams,
 }: {
   params: Promise<{ token: string }>;
-  searchParams: Promise<{ mode?: string; themeId?: string; section?: string; count?: string; missed?: string; points?: string; grid?: string }>;
+  searchParams: Promise<{ mode?: string; themeId?: string; section?: string; count?: string; missed?: string; points?: string; grid?: string; branch?: string }>;
 }) {
   const { token } = use(params);
-  const { mode: modeParam, themeId, section, count, missed, points, grid } = use(searchParams);
+  const { mode: modeParam, themeId, section, count, missed, points, grid, branch } = use(searchParams);
   // mode=EXAM is "LE TEST": graded like a QCM session, see QuizSession's `exam`.
   // mode=SIMULATION is the "Simulateur d'examen": 8 exams, one per branch.
   const simulation = modeParam === "SIMULATION";
@@ -20,7 +20,11 @@ export default function SessionPageClient({
   const onlyMissed = mode === "ENTRAINEMENT" && missed === "1";
 
   const questionsParams = new URLSearchParams();
-  if (simulation) questionsParams.set("simulation", "1");
+  if (simulation) {
+    questionsParams.set("simulation", "1");
+    // branch=<key>: a single branch of the simulator ("test individuel").
+    if (branch) questionsParams.set("branch", branch);
+  }
   else if (exam) questionsParams.set("exam", "1");
   else if (themeId) questionsParams.set("themeId", themeId);
   if (onlyMissed) questionsParams.set("status", "1");

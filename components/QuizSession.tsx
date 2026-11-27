@@ -9,6 +9,7 @@ import {
   branchGrade,
   SIMULATION_MIN_BRANCH_GRADE,
   SIMULATION_PASS_AVERAGE,
+  simulationDurationMs,
   type SimulationBranchInfo,
 } from "@/lib/simulation";
 
@@ -203,8 +204,12 @@ export default function QuizSession({
     submitAnswer({ order: orderItems }, orderItems.map((el, i) => `${i + 1}. ${el}`).join(" ; "));
   }
 
+  // A single branch of the simulator ("test individuel") gets the simulator's
+  // time per question; the full simulation and "LE TEST" get EXAM_DURATION_MS.
+  const singleBranch = simulation && branches.length === 1;
+  const examDurationMs = singleBranch ? simulationDurationMs(branches[0].planned) : EXAM_DURATION_MS;
   const effectiveDeadline =
-    deadline ?? (exam && startedAt !== null ? startedAt + EXAM_DURATION_MS : undefined);
+    deadline ?? (exam && startedAt !== null ? startedAt + examDurationMs : undefined);
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
     // endedAt is set when the test is handed in: the clock stops there.
@@ -394,7 +399,8 @@ export default function QuizSession({
     const worst = results.length > 0 ? Math.min(...results.map((r) => r.grade)) : 1;
     const averageOk = average >= SIMULATION_PASS_AVERAGE;
     const worstOk = worst >= SIMULATION_MIN_BRANCH_GRADE;
-    const passed = averageOk && worstOk && results.length > 0;
+    // On its own, a branch is passed with a grade of at least 4.
+    const passed = (singleBranch ? averageOk : averageOk && worstOk) && results.length > 0;
     const unanswered = questions.length - answers.length;
     const wrongAnswers = answers.filter((a) => !a.isCorrect);
     const labelOf = new Map(branches.map((b) => [b.key, b.label]));
@@ -403,20 +409,30 @@ export default function QuizSession({
       <div className="qz-quiz-screen px-6 py-10">
         <div className="qz-result-card" style={{ maxWidth: 680 }}>
           <div className="qz-result-emoji">{passed ? "🎓" : "📝"}</div>
-          <h1 className="qz-result-title">{timedOut ? "Temps ecoule !" : "Simulation terminee !"}</h1>
+          <h1 className="qz-result-title">{timedOut ? "Temps ecoule !" : singleBranch ? "Test termine !" : "Simulation terminee !"}</h1>
 
           <div className="qz-score-display" style={{ color: passed ? "var(--qz-success)" : "var(--qz-error)" }}>
-            <span className="qz-score-fraction">Moyenne : {average.toFixed(2)}</span>
+            <span className="qz-score-fraction">
+              {singleBranch ? `Note : ${average.toFixed(1)}` : `Moyenne : ${average.toFixed(2)}`}
+            </span>
             <span className="qz-score-percent">{passed ? "Examen reussi" : "Examen echoue"}</span>
           </div>
 
           <div className="qz-sim-rules">
+            {singleBranch ? (
+              <span className="qz-sim-rule" style={{ color: averageOk ? "var(--qz-success)" : "var(--qz-error)" }}>
+                {averageOk ? "✓" : "✗"} Note d&apos;au moins {SIMULATION_PASS_AVERAGE}
+              </span>
+            ) : (
+            <>
             <span className="qz-sim-rule" style={{ color: averageOk ? "var(--qz-success)" : "var(--qz-error)" }}>
               {averageOk ? "✓" : "✗"} Moyenne d&apos;au moins {SIMULATION_PASS_AVERAGE} ({average.toFixed(2)})
             </span>
             <span className="qz-sim-rule" style={{ color: worstOk ? "var(--qz-success)" : "var(--qz-error)" }}>
               {worstOk ? "✓" : "✗"} Aucune branche sous {SIMULATION_MIN_BRANCH_GRADE} (plus basse : {worst.toFixed(1)})
             </span>
+            </>
+            )}
           </div>
 
           <table className="qz-sim-table">
@@ -458,12 +474,14 @@ export default function QuizSession({
           </table>
 
           <p className="qz-result-message" style={{ fontSize: "0.8125rem" }}>
-            Note de chaque branche = bonnes / questions x 5 + 1, arrondie au demi-point. Note finale = moyenne des branches.
+            {singleBranch
+              ? "Note = bonnes / questions x 5 + 1, arrondie au demi-point."
+              : "Note de chaque branche = bonnes / questions x 5 + 1, arrondie au demi-point. Note finale = moyenne des branches."}
           </p>
 
           {pending.length > 0 && (
             <div className="qz-sim-warning">
-              Simulation incomplete, exclu de la moyenne faute de questions dans le quiz :{" "}
+              {singleBranch ? "Pas encore de questions dans le quiz pour :" : "Simulation incomplete, exclu de la moyenne faute de questions dans le quiz :"}{" "}
               {pending.map((b) => b.label).join(", ")}.
             </div>
           )}
@@ -471,7 +489,7 @@ export default function QuizSession({
           <div className="qz-result-stats">
             <div className="qz-stat">
               <span className="qz-stat-value">{formatDuration(elapsedSeconds)}</span>
-              <span className="qz-stat-label">Temps utilise (max {formatDuration(EXAM_DURATION_MS / 1000)})</span>
+              <span className="qz-stat-label">Temps utilise (max {formatDuration(examDurationMs / 1000)})</span>
             </div>
             <div className="qz-stat">
               <span className="qz-stat-value">{averageSeconds === null ? "-" : formatDuration(averageSeconds)}</span>
@@ -531,7 +549,7 @@ export default function QuizSession({
             </span>
           )}
           <span className="qz-sim-step">
-            Prochain examen ({branchIndex + 1} / {branches.length})
+            {singleBranch ? "Test individuel" : `Prochain examen (${branchIndex + 1} / ${branches.length})`}
           </span>
           <h1 className="qz-result-title">{branch.label}</h1>
           <p className="qz-result-message">
@@ -723,7 +741,8 @@ export default function QuizSession({
           <span className="qz-question-counter">
             {branch ? (
               <>
-                Examen {branchIndex + 1} / {branches.length} · {branch.label} · Question {index - firstOfBranch + 1} /{" "}
+                {!singleBranch && <>Examen {branchIndex + 1} / {branches.length} · </>}
+                {branch.label} · Question {index - firstOfBranch + 1} /{" "}
                 {branch.count}
               </>
             ) : (
@@ -753,7 +772,7 @@ export default function QuizSession({
                   setEndedAt(Date.now());
                   setEndedEarly(true);
                 }} disabled={submitting}>
-                {simulation ? "Terminer la simulation" : "Terminer le test"}
+                {simulation && !singleBranch ? "Terminer la simulation" : "Terminer le test"}
               </button>
             )}
             <Link href={backHref} className="qz-btn-quit">

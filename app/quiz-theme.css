@@ -687,4 +687,15 @@
 .qz-sim-rules { width: 100%; display: flex; flex-direction: column; gap: 0.375rem; text-align: left; font-size: 0.875rem; }
 .qz-sim-rule { display: flex; gap: 0.5rem; align-items: baseline; }
 .qz-sim-warning { background: var(--qz-warning-light); color: var(--qz-text); border-radius: var(--qz-radius-sm); padding: 0.625rem 0.875rem; font-size: 0.8125rem; text-align: left; width: 100%; }
+/* "Test individuel": pick one branch of the simulator */
+.qz-sim-pick { width: 100%; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.375rem; }
+.qz-sim-pick-item {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;
+  padding: 0.5rem 0.75rem; border: 1px solid var(--qz-border, rgba(127,127,127,0.25)); border-radius: var(--qz-radius-sm);
+  color: var(--qz-text); text-decoration: none; text-align: left; font-size: 0.875rem;
+  transition: border-color 0.15s, background 0.15s;
+}
+.qz-sim-pick-item:hover, .qz-sim-pick-item:focus-visible { border-color: var(--qz-primary); background: var(--qz-primary-light, rgba(127,127,127,0.08)); }
+.qz-sim-pick-label { font-weight: 600; }
+.qz-sim-pick-meta { color: var(--qz-muted); font-size: 0.8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .qz-sim-step { font-size: 0.8125rem; font-weight: 700; color: var(--qz-primary); letter-spacing: 0.04em; text-transform: uppercase; }

@@ -5,7 +5,7 @@ import { getSessionUserId } from "@/lib/session-user";
 import { canAccessQuiz } from "@/lib/quiz-access";
 import { getQuestionStatuses } from "@/lib/question-progress";
 import { chapterTitles, drawExamQuestions } from "@/lib/exam";
-import { drawSimulation } from "@/lib/simulation";
+import { drawSimulation, isSimulationBranch } from "@/lib/simulation";
 
 // Returns the resolved, answer-safe question set for a full quiz session:
 // CALCUL questions get fresh server-generated variables on every call.
@@ -21,6 +21,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   const exam = searchParams.get("exam") === "1";
   // ?simulation=1: "Simulateur d'examen", 8 exams (one per branch) drawn in order.
   const simulation = searchParams.get("simulation") === "1";
+  // &branch=<key>: only that branch of the simulator ("test individuel").
+  const branchParam = searchParams.get("branch");
+  const onlyBranch = branchParam && isSimulationBranch(branchParam) ? branchParam : undefined;
 
   const quiz = await prisma.quiz.findUnique({
     where: { id },
@@ -53,7 +56,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
         title: theme.title,
         parentThemeId,
         questions: theme.questions.map((q) => ({ ...q, themeId: theme.id, themeTitle: titles.get(theme.id) })),
-      }))
+      })),
+      onlyBranch
     );
     return NextResponse.json({
       branches,
