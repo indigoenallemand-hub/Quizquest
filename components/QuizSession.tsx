@@ -1,12 +1,15 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import Calculator from "@/components/Calculator";
+import { BranchRadar, ThemeTimes, type RadarItem } from "@/components/ExamStats";
 import type { QuestionStatus } from "@/lib/status-summary";
 import { EXAM_DURATION_MS, swissGrade } from "@/lib/exam";
 import {
   branchGrade,
+  branchOfTitle,
+  SIMULATION_DISPLAY_ORDER,
   SIMULATION_MIN_BRANCH_GRADE,
   SIMULATION_PASS_AVERAGE,
   simulationDurationMs,
@@ -77,6 +80,9 @@ interface AnsweredRecord {
   correctText: string;
   isCorrect: boolean;
   branchKey?: string;
+  themeTitle?: string;
+  // Time from the question appearing to the answer.
+  seconds: number;
 }
 
 export default function QuizSession({
@@ -179,6 +185,13 @@ export default function QuizSession({
 
   const current = questions?.[index];
 
+  // When the current question appeared on screen (reset on every new
+  // question and when an intermission screen closes), for answer times.
+  const shownAtRef = useRef(0);
+  useEffect(() => {
+    shownAtRef.current = Date.now();
+  }, [index, intermission, loading]);
+
   // Shuffled + lettered (A/B/C...) choices for the current question. Stable
   // while the question is on screen (same order pre- and post-answer),
   // reshuffled whenever a new question comes up.
@@ -251,6 +264,7 @@ export default function QuizSession({
   async function submitAnswer(answer: unknown, selectedText: string) {
     if (!current || submitting) return;
     setSubmitting(true);
+    const answeredAt = Date.now();
 
     const trimmedComment = comment.trim() || undefined;
     const body =
@@ -285,6 +299,8 @@ export default function QuizSession({
         correctText: data.correctAnswerText ?? "",
         isCorrect: data.isCorrect,
         branchKey: current.branchKey,
+        themeTitle: current.themeTitle,
+        seconds: Math.max(0, (answeredAt - shownAtRef.current) / 1000),
       },
     ]);
   }
@@ -479,6 +495,8 @@ export default function QuizSession({
               : "Note de chaque branche = bonnes / questions x 5 + 1, arrondie au demi-point. Note finale = moyenne des branches."}
           </p>
 
+          {!singleBranch && <BranchRadar items={results} passGrade={SIMULATION_PASS_AVERAGE} />}
+
           {pending.length > 0 && (
             <div className="qz-sim-warning">
               {singleBranch ? "Pas encore de questions dans le quiz pour :" : "Simulation incomplete, exclu de la moyenne faute de questions dans le quiz :"}{" "}
@@ -502,6 +520,8 @@ export default function QuizSession({
               </div>
             )}
           </div>
+
+          <ThemeTimes answers={answers} />
 
           {wrongAnswers.length > 0 && (
             <div style={{ width: "100%", display: "flex", flexDirection: "column", gap: "1rem" }}>
@@ -571,6 +591,26 @@ export default function QuizSession({
     const unanswered = total - answers.length;
     const wrongAnswers = answers.filter((a) => !a.isCorrect);
     const gradeColor = grade >= 5 ? "var(--qz-success)" : passed ? "var(--qz-warning)" : "var(--qz-error)";
+    const branchTally = new Map<string, { label: string; count: number; correct: number }>();
+    const tally = (title: string | undefined) => {
+      const b = title ? branchOfTitle(title) : undefined;
+      if (!b) return undefined;
+      const t = branchTally.get(b.key) ?? { label: b.label, count: 0, correct: 0 };
+      branchTally.set(b.key, t);
+      return t;
+    };
+    for (const q of questions) {
+      const t = tally(q.themeTitle);
+      if (t) t.count += 1;
+    }
+    for (const a of answers) {
+      const t = a.isCorrect ? tally(a.themeTitle) : undefined;
+      if (t) t.correct += 1;
+    }
+    const radarItems: RadarItem[] = SIMULATION_DISPLAY_ORDER.flatMap((key) => {
+      const t = branchTally.get(key);
+      return t && t.count > 0 ? [{ key, label: t.label, count: t.count, correct: t.correct, grade: branchGrade(t.correct, t.count) }] : [];
+    });
 
     return (
       <div className="qz-quiz-screen px-6 py-10">
@@ -620,6 +660,10 @@ export default function QuizSession({
               <span className="qz-stat-label">Temps moyen par question</span>
             </div>
           </div>
+
+          <BranchRadar items={radarItems} passGrade={4} />
+
+          <ThemeTimes answers={answers} />
 
           {wrongAnswers.length > 0 && (
             <div style={{ width: "100%", display: "flex", flexDirection: "column", gap: "1rem" }}>
