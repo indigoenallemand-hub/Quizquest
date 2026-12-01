@@ -495,8 +495,8 @@ export default function QuizSession({
 
           <p className="qz-result-message" style={{ fontSize: "0.8125rem" }}>
             {singleBranch
-              ? "Note = bonnes / questions x 5 + 1, arrondie au demi-point."
-              : "Note de chaque branche = bonnes / questions x 5 + 1, arrondie au demi-point. Note finale = moyenne des branches."}
+              ? "Note = bonnes / questions x 5 + 1, arrondie au dixieme."
+              : "Note de chaque branche = bonnes / questions x 5 + 1, arrondie au dixieme. Note finale = moyenne des branches."}
           </p>
 
           {!singleBranch && <BranchRadar items={results} passGrade={SIMULATION_PASS_AVERAGE} />}
@@ -590,7 +590,7 @@ export default function QuizSession({
   if (exam && finished) {
     const total = questions.length;
     const grade = swissGrade(score, total);
-    const halfGrade = Math.round(grade * 2) / 2;
+    const roundedGrade = Math.round(grade * 10) / 10;
     const passed = grade >= 4;
     const unanswered = total - answers.length;
     const wrongAnswers = answers.filter((a) => !a.isCorrect);
@@ -625,7 +625,7 @@ export default function QuizSession({
           <div className="qz-score-display" style={{ color: gradeColor }}>
             <span className="qz-score-fraction">Note : {grade.toFixed(2)}</span>
             <span className="qz-score-percent">
-              Arrondie au demi-point : {halfGrade.toFixed(1)} · {passed ? "Reussi" : "Echoue"}
+              Arrondie au dixieme : {roundedGrade.toFixed(1)} · {passed ? "Reussi" : "Echoue"}
             </span>
           </div>
 

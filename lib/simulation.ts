@@ -171,8 +171,8 @@ export function drawSimulation<Q>(chapters: SimulationChapter<Q>[], onlyBranch?:
   return { branches, questions };
 }
 
-// Branch grade: Swiss scale (correct / total × 5 + 1) rounded to the half point.
+// Branch grade: Swiss scale (correct / total × 5 + 1) rounded to the tenth.
 export function branchGrade(correct: number, total: number): number {
   if (total <= 0) return 1;
-  return Math.round(((correct / total) * 5 + 1) * 2) / 2;
+  return Math.round(((correct / total) * 5 + 1) * 10) / 10;
 }
