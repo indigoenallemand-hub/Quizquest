@@ -131,6 +131,8 @@ export default function QuizSession({
   const [sessionId] = useState(() => (mode === "ENTRAINEMENT" ? undefined : crypto.randomUUID()));
   const [questions, setQuestions] = useState<SessionQuestion[] | null>(null);
   const [branches, setBranches] = useState<SimulationBranchInfo[]>([]);
+  // Time limit sent by the server (the "Examen fiches" has its own breakdown).
+  const [serverDurationMs, setServerDurationMs] = useState<number | null>(null);
   // Simulator: true while the "exam N finished" screen is shown between two branches.
   const [intermission, setIntermission] = useState(false);
   const [loading, setLoading] = useState(true);
@@ -159,11 +161,12 @@ export default function QuizSession({
   useEffect(() => {
     fetch(questionsUrl)
       .then((res) => res.json())
-      .then((data: { themes: ThemeBlock[]; branches?: SimulationBranchInfo[] }) => {
+      .then((data: { themes: ThemeBlock[]; branches?: SimulationBranchInfo[]; durationMs?: number }) => {
         if (simulation) {
           // Already drawn and shuffled per branch by the server: keep the branch order.
           setQuestions(data.themes.flatMap((t) => t.questions.map((q) => ({ ...q, branchKey: t.id }))));
           setBranches(data.branches ?? []);
+          if (data.durationMs) setServerDurationMs(data.durationMs);
           // Opens on the "first exam" screen.
           setIntermission(true);
           setLoading(false);
@@ -220,7 +223,8 @@ export default function QuizSession({
   // A single branch of the simulator ("test individuel") gets the simulator's
   // time per question; the full simulation and "LE TEST" get EXAM_DURATION_MS.
   const singleBranch = simulation && branches.length === 1;
-  const examDurationMs = singleBranch ? simulationDurationMs(branches[0].planned) : EXAM_DURATION_MS;
+  const examDurationMs =
+    serverDurationMs ?? (singleBranch ? simulationDurationMs(branches[0].planned) : EXAM_DURATION_MS);
   const effectiveDeadline =
     deadline ?? (exam && startedAt !== null ? startedAt + examDurationMs : undefined);
   const [now, setNow] = useState(() => Date.now());

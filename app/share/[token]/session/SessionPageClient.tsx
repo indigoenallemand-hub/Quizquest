@@ -14,14 +14,17 @@ export default function SessionPageClient({
   const { mode: modeParam, themeId, section, count, missed, points, grid, branch } = use(searchParams);
   // mode=EXAM is "LE TEST": graded like a QCM session, see QuizSession's `exam`.
   // mode=SIMULATION is the "Simulateur d'examen": 8 exams, one per branch.
-  const simulation = modeParam === "SIMULATION";
+  // mode=FICHES is the "Examen fiches ImmoBase": the simulator formula on the
+  // questions written from the presentation sheets.
+  const fiches = modeParam === "FICHES";
+  const simulation = modeParam === "SIMULATION" || fiches;
   const exam = modeParam === "EXAM" || simulation;
   const mode = exam ? "QCM" : modeParam === "QCM" || modeParam === "REPONSE_LIBRE" ? modeParam : "ENTRAINEMENT";
   const onlyMissed = mode === "ENTRAINEMENT" && missed === "1";
 
   const questionsParams = new URLSearchParams();
   if (simulation) {
-    questionsParams.set("simulation", "1");
+    questionsParams.set(fiches ? "fiches" : "simulation", "1");
     // branch=<key>: a single branch of the simulator ("test individuel").
     if (branch) questionsParams.set("branch", branch);
   }

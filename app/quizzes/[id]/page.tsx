@@ -13,6 +13,8 @@ import GuestLeaderboard from "@/components/GuestLeaderboard";
 import ShareSection from "@/components/ShareSection";
 import ExamLauncher from "@/components/ExamLauncher";
 import SimulationLauncher from "@/components/SimulationLauncher";
+import FichesExamLauncher from "@/components/FichesExamLauncher";
+import { fichesMarkerPrefix } from "@/lib/fiches-exam";
 
 export default async function QuizDetailPage({
   params,
@@ -57,6 +59,9 @@ export default async function QuizDetailPage({
       )
     : [];
 
+  // The "Examen fiches" questions live in themes linked to no quiz (lib/fiches-exam.ts).
+  const hasFichesExam = (await prisma.theme.count({ where: { description: { startsWith: fichesMarkerPrefix(quiz.id) } } })) > 0;
+
   return (
     <div className="mx-auto w-full max-w-4xl px-6 py-10" style={{ position: "relative", ...buildThemeStyle(quiz.themeColors) }}>
       {userId && (
@@ -91,6 +96,7 @@ export default async function QuizDetailPage({
 
       {chapters.length > 0 && <ExamLauncher href={`/quizzes/${quiz.id}/session?mode=EXAM`} />}
       {chapters.length > 0 && <SimulationLauncher href={`/quizzes/${quiz.id}/session?mode=SIMULATION`} />}
+      {hasFichesExam && <FichesExamLauncher href={`/quizzes/${quiz.id}/session?mode=FICHES`} />}
 
       {isOwner && leaderboard.length > 0 && (
         <div className="mt-6">

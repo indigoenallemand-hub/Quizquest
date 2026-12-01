@@ -6,6 +6,7 @@ import { canAccessQuiz } from "@/lib/quiz-access";
 import { getQuestionStatuses } from "@/lib/question-progress";
 import { chapterTitles, drawExamQuestions } from "@/lib/exam";
 import { drawSimulation, isSimulationBranch } from "@/lib/simulation";
+import { drawFichesExam, fichesMarkerPrefix, isFichesBranch } from "@/lib/fiches-exam";
 
 // Returns the resolved, answer-safe question set for a full quiz session:
 // CALCUL questions get fresh server-generated variables on every call.
@@ -24,6 +25,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   // &branch=<key>: only that branch of the simulator ("test individuel").
   const branchParam = searchParams.get("branch");
   const onlyBranch = branchParam && isSimulationBranch(branchParam) ? branchParam : undefined;
+  // ?fiches=1: "Examen fiches ImmoBase", the simulator formula on the questions
+  // written from the presentation sheets (see lib/fiches-exam.ts).
+  const fiches = searchParams.get("fiches") === "1";
 
   const quiz = await prisma.quiz.findUnique({
     where: { id },
@@ -47,6 +51,35 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
     },
   });
   if (!quiz || !canAccessQuiz(quiz, userId)) return NextResponse.json({ error: "Quiz introuvable." }, { status: 404 });
+
+  if (fiches) {
+    const themes = await prisma.theme.findMany({
+      where: { description: { startsWith: fichesMarkerPrefix(id) } },
+      select: {
+        id: true,
+        title: true,
+        description: true,
+        questions: { select: { id: true, type: true, content: true, section: true } },
+      },
+    });
+    const { branches, questions, durationMs } = drawFichesExam(
+      themes.map((t) => ({
+        title: t.title,
+        description: t.description,
+        questions: t.questions.map((q) => ({ ...q, themeId: t.id, themeTitle: t.title })),
+      })),
+      branchParam && isFichesBranch(branchParam) ? branchParam : undefined
+    );
+    return NextResponse.json({
+      branches,
+      durationMs,
+      themes: branches.map((b) => ({
+        id: b.key,
+        title: b.label,
+        questions: (questions.get(b.key) ?? []).map((q) => ({ ...getPublicView(q), themeId: q.themeId, themeTitle: q.themeTitle })),
+      })),
+    });
+  }
 
   if (simulation) {
     const titles = chapterTitles(quiz.themes);
