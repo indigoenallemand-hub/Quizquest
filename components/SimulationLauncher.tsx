@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BestGrade from "@/components/BestGrade";
 import { EXAM_DURATION_MS } from "@/lib/exam";
 import {
   SIMULATION_BRANCHES,
@@ -17,7 +18,8 @@ function formatMinutes(ms: number): string {
 
 // "Simulateur d'examen" entry point, shown under "LE TEST", followed by the
 // "test individuel": one branch of the simulator on its own.
-export default function SimulationLauncher({ href }: { href: string }) {
+// `best`: best grade per exam kind (lib/exam-results.ts), shown next to each exam.
+export default function SimulationLauncher({ href, best = {} }: { href: string; best?: Record<string, number> }) {
   const total = SIMULATION_BRANCHES.reduce((s, b) => s + b.questions, 0);
   const branches = SIMULATION_DISPLAY_ORDER.map((k) => SIMULATION_BRANCHES.find((b) => b.key === k)!);
   return (
@@ -31,6 +33,7 @@ export default function SimulationLauncher({ href }: { href: string }) {
             moyenne et aucune branche sous {SIMULATION_MIN_BRANCH_GRADE}.
           </p>
         </div>
+        <BestGrade grade={best["SIMULATION"]} decimals={2} />
         <Link href={href} className="qz-btn-primary qz-exam-launcher-btn">
           Lancer la simulation
         </Link>
@@ -49,8 +52,11 @@ export default function SimulationLauncher({ href }: { href: string }) {
             <li key={b.key}>
               <Link href={`${href}&branch=${b.key}`} className="qz-sim-pick-item">
                 <span className="qz-sim-pick-label">{b.label}</span>
-                <span className="qz-sim-pick-meta">
-                  {b.questions} questions · {formatMinutes(simulationDurationMs(b.questions))}
+                <span className="qz-sim-pick-side">
+                  <span className="qz-sim-pick-meta">
+                    {b.questions} questions · {formatMinutes(simulationDurationMs(b.questions))}
+                  </span>
+                  <BestGrade grade={best[`SIMULATION:${b.key}`]} compact />
                 </span>
               </Link>
             </li>

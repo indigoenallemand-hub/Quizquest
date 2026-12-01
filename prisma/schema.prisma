@@ -56,6 +56,7 @@ model User {
   quizzes  Quiz[]
   badges   Badge[]
   attempts Attempt[]
+  examResults ExamResult[]
 }
 
 model Quiz {
@@ -82,6 +83,7 @@ model Quiz {
   themes     QuizTheme[]
   guestLinks GuestAccess[]
   duels      Duel[]
+  examResults ExamResult[]
 }
 
 model Theme {
@@ -177,6 +179,7 @@ model GuestAccess {
   duelsSent     Duel[]       @relation("DuelChallenger")
   duelsReceived Duel[]       @relation("DuelOpponent")
   duelAnswers   DuelAnswer[]
+  examResults   ExamResult[]
 
   @@index([quizId])
 }
@@ -277,4 +280,28 @@ model DuelAnswer {
   guestAccess GuestAccess @relation(fields: [guestAccessId], references: [id], onDelete: Cascade)
 
   @@unique([roundId, guestAccessId, questionId])
+}
+
+// One finished exam (LE TEST, the simulator, a "test individuel", the
+// "Examen fiches" or one of its branches), used to show the best grade next to
+// each exam. `kind`: TEST, SIMULATION, SIMULATION:<branch>, FICHES or
+// FICHES:<branch> (lib/exam-results.ts). userId/guestAccessId: exactly one is set.
+model ExamResult {
+  id            String   @id @default(cuid())
+  quizId        String
+  userId        String?
+  guestAccessId String?
+  kind          String
+  // Swiss grade (1-6): the exam's grade, or the average of the branch grades for a full simulation.
+  grade         Float
+  correct       Int
+  total         Int
+  createdAt     DateTime @default(now())
+
+  quiz        Quiz         @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  user        User?        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  guestAccess GuestAccess? @relation(fields: [guestAccessId], references: [id], onDelete: Cascade)
+
+  @@index([quizId, userId])
+  @@index([quizId, guestAccessId])
 }

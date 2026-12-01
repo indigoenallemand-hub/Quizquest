@@ -21,6 +21,12 @@ export default function SessionPageClient({
   const exam = modeParam === "EXAM" || simulation;
   const mode = exam ? "QCM" : modeParam === "QCM" || modeParam === "REPONSE_LIBRE" ? modeParam : "ENTRAINEMENT";
   const onlyMissed = mode === "ENTRAINEMENT" && missed === "1";
+  // Saved at the end of an exam, for the best grade shown next to each exam (lib/exam-results.ts).
+  const examKind = !exam
+    ? undefined
+    : simulation
+      ? `${fiches ? "FICHES" : "SIMULATION"}${branch ? `:${branch}` : ""}`
+      : "TEST";
 
   const questionsParams = new URLSearchParams();
   if (simulation) {
@@ -49,6 +55,8 @@ export default function SessionPageClient({
       onlyMissed={onlyMissed}
       exam={exam}
       simulation={simulation}
+      examKind={examKind}
+      examResultsUrl={`/api/share/${token}/exam-results`}
       allowComment={!exam}
     />
   );

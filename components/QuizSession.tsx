@@ -99,6 +99,8 @@ export default function QuizSession({
   deadline,
   exam = false,
   simulation = false,
+  examKind,
+  examResultsUrl,
 }: {
   mode: Mode;
   questionsUrl: string;
@@ -127,6 +129,9 @@ export default function QuizSession({
   // "next exam" screen between two branches; every branch's grade is only
   // shown on the final result screen.
   simulation?: boolean;
+  // Exam kind (lib/exam-results.ts) and where to save the result when the exam ends.
+  examKind?: string;
+  examResultsUrl?: string;
 }) {
   const [sessionId] = useState(() => (mode === "ENTRAINEMENT" ? undefined : crypto.randomUUID()));
   const [questions, setQuestions] = useState<SessionQuestion[] | null>(null);
@@ -249,6 +254,35 @@ export default function QuizSession({
     window.addEventListener("beforeunload", onBeforeUnload);
     return () => window.removeEventListener("beforeunload", onBeforeUnload);
   }, [exam, finished, questions]);
+
+  // Saves the finished exam once (best grade shown next to each exam).
+  const resultSavedRef = useRef(false);
+  useEffect(() => {
+    if (!finished || !exam || !examKind || !examResultsUrl || !questions || questions.length === 0) return;
+    if (resultSavedRef.current) return;
+    resultSavedRef.current = true;
+    let grade: number;
+    let correct: number;
+    let total: number;
+    if (simulation) {
+      const graded = branches
+        .filter((b) => b.count > 0)
+        .map((b) => ({ ...b, correct: answers.filter((a) => a.branchKey === b.key && a.isCorrect).length }));
+      if (graded.length === 0) return;
+      grade = graded.reduce((s, b) => s + branchGrade(b.correct, b.count), 0) / graded.length;
+      correct = graded.reduce((s, b) => s + b.correct, 0);
+      total = graded.reduce((s, b) => s + b.count, 0);
+    } else {
+      correct = score;
+      total = questions.length;
+      grade = swissGrade(score, total);
+    }
+    fetch(examResultsUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ kind: examKind, grade: Math.round(grade * 100) / 100, correct, total }),
+    }).catch(() => {});
+  }, [finished, exam, examKind, examResultsUrl, questions, simulation, branches, answers, score]);
 
   const timedOut = endedAt === null && secondsLeft === 0;
   const endTime = endedAt ?? (timedOut && effectiveDeadline !== undefined ? effectiveDeadline : now);

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BestGrade from "@/components/BestGrade";
 import { EXAM_DURATION_MS } from "@/lib/exam";
 import { SIMULATION_BRANCHES, SIMULATION_DISPLAY_ORDER, SIMULATION_MIN_BRANCH_GRADE, SIMULATION_PASS_AVERAGE } from "@/lib/simulation";
 import { FICHES_PLAN, FICHES_TOTAL, fichesDurationMs } from "@/lib/fiches-exam";
@@ -12,7 +13,8 @@ function formatMinutes(ms: number): string {
 
 // "Examen fiches ImmoBase" entry point, shown under the simulator: the full
 // exam (8 branches in a row) or a single branch.
-export default function FichesExamLauncher({ href }: { href: string }) {
+// `best`: best grade per exam kind (lib/exam-results.ts), shown next to each exam.
+export default function FichesExamLauncher({ href, best = {} }: { href: string; best?: Record<string, number> }) {
   const branches = SIMULATION_DISPLAY_ORDER.map((k) => SIMULATION_BRANCHES.find((b) => b.key === k)!);
   return (
     <div className="qz-exam-launcher">
@@ -25,6 +27,7 @@ export default function FichesExamLauncher({ href }: { href: string }) {
           {SIMULATION_MIN_BRANCH_GRADE}. Ou une seule branche, avec le même temps par question.
         </p>
       </div>
+      <BestGrade grade={best["FICHES"]} decimals={2} />
       <Link href={href} className="qz-btn-primary qz-exam-launcher-btn">
         Lancer l&apos;examen fiches
       </Link>
@@ -33,8 +36,11 @@ export default function FichesExamLauncher({ href }: { href: string }) {
           <li key={b.key}>
             <Link href={`${href}&branch=${b.key}`} className="qz-sim-pick-item">
               <span className="qz-sim-pick-label">{b.label}</span>
-              <span className="qz-sim-pick-meta">
-                {FICHES_PLAN[b.key]} questions · {formatMinutes(fichesDurationMs(FICHES_PLAN[b.key]))}
+              <span className="qz-sim-pick-side">
+                <span className="qz-sim-pick-meta">
+                  {FICHES_PLAN[b.key]} questions · {formatMinutes(fichesDurationMs(FICHES_PLAN[b.key]))}
+                </span>
+                <BestGrade grade={best[`FICHES:${b.key}`]} compact />
               </span>
             </Link>
           </li>

@@ -718,3 +718,14 @@
 .qz-sim-pick-label { font-weight: 600; }
 .qz-sim-pick-meta { color: var(--qz-muted); font-size: 0.8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .qz-sim-step { font-size: 0.8125rem; font-weight: 700; color: var(--qz-primary); letter-spacing: 0.04em; text-transform: uppercase; }
+
+/* ── Best grade next to each exam ── */
+.qz-best-grade {
+  display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.125rem 0.625rem; border-radius: 999px;
+  font-size: 0.8125rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.qz-best-grade.is-good { background: var(--qz-success-light, rgba(34,197,94,0.12)); color: var(--qz-success); }
+.qz-best-grade.is-ok { background: var(--qz-warning-light, rgba(234,179,8,0.14)); color: var(--qz-warning); }
+.qz-best-grade.is-low { background: var(--qz-error-light, rgba(239,68,68,0.12)); color: var(--qz-error); }
+.qz-best-grade.is-empty { color: var(--qz-muted); font-weight: 500; }
+.qz-sim-pick-side { display: inline-flex; align-items: center; gap: 0.5rem; }
