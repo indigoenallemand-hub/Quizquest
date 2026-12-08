@@ -1,7 +1,7 @@
 // Finished exams, kept to show the best grade next to each exam.
 // Kinds: TEST ("LE TEST"), SIMULATION (the whole simulator),
 // SIMULATION:<branch> (a "test individuel"), FICHES (the whole "Examen
-// fiches"), FICHES:<branch> (one of its branches) and BLANC (the "Test à blanc").
+// fiches"), FICHES:<branch>, FICHES_DIFFICILE[:<branch>] (its harder set) (one of its branches) and BLANC (the "Test à blanc").
 
 import { z } from "zod";
 import { prisma } from "@/lib/prisma";
@@ -10,9 +10,9 @@ import { isSimulationBranch } from "@/lib/simulation";
 export type ExamIdentity = { userId: string } | { guestAccessId: string };
 
 export function isExamKind(kind: string): boolean {
-  if (kind === "TEST" || kind === "BLANC" || kind === "SIMULATION" || kind === "FICHES") return true;
+  if (kind === "TEST" || kind === "BLANC" || kind === "SIMULATION" || kind === "FICHES" || kind === "FICHES_DIFFICILE") return true;
   const [family, branch, ...rest] = kind.split(":");
-  return rest.length === 0 && (family === "SIMULATION" || family === "FICHES") && !!branch && isSimulationBranch(branch);
+  return rest.length === 0 && (family === "SIMULATION" || family === "FICHES" || family === "FICHES_DIFFICILE") && !!branch && isSimulationBranch(branch);
 }
 
 export const examResultSchema = z.object({

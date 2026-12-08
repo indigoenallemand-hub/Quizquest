@@ -28,7 +28,10 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   const onlyBranch = branchParam && isSimulationBranch(branchParam) ? branchParam : undefined;
   // ?fiches=1: "Examen fiches ImmoBase", the simulator formula on the questions
   // written from the presentation sheets (see lib/fiches-exam.ts).
-  const fiches = searchParams.get("fiches") === "1";
+  // &fiches=difficile: its harder set.
+  const fichesParam = searchParams.get("fiches");
+  const fiches = fichesParam === "1" || fichesParam === "difficile";
+  const fichesVariant = fichesParam === "difficile" ? "FICHES_DIFFICILE" : "FICHES";
   // ?blanc=1: "Test à blanc", the 3 questions of lib/blank-exam.ts.
   const blanc = searchParams.get("blanc") === "1";
 
@@ -70,7 +73,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
 
   if (fiches) {
     const themes = await prisma.theme.findMany({
-      where: { description: { startsWith: fichesMarkerPrefix(id) } },
+      where: { description: { startsWith: fichesMarkerPrefix(id, fichesVariant) } },
       select: {
         id: true,
         title: true,

@@ -17,7 +17,15 @@ export const FICHES_MARKER = "examen-fiches";
 export const FICHES_SECTION_MAIN = "Principale";
 export const FICHES_SECTION_BONUS = "Bonus";
 
-export const fichesMarkerPrefix = (quizId: string) => `${FICHES_MARKER}:${quizId}:`;
+// Second, harder set ("Examen fiches ImmoBase – difficile", 400 questions,
+// some asked in the negative), same formula, its own marker and exam kind.
+export const FICHES_HARD_MARKER = "examen-fiches-difficile";
+export type FichesVariant = "FICHES" | "FICHES_DIFFICILE";
+export const FICHES_VARIANTS: FichesVariant[] = ["FICHES", "FICHES_DIFFICILE"];
+export const isFichesVariant = (v: string | null | undefined): v is FichesVariant => v === "FICHES" || v === "FICHES_DIFFICILE";
+
+export const fichesMarkerPrefix = (quizId: string, variant: FichesVariant = "FICHES") =>
+  `${variant === "FICHES_DIFFICILE" ? FICHES_HARD_MARKER : FICHES_MARKER}:${quizId}:`;
 
 // Questions per branch: the 280-question breakdown of the Excel file.
 export const FICHES_PLAN: Record<string, number> = {

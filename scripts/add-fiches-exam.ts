@@ -8,6 +8,7 @@
  *   npx tsx scripts/add-fiches-exam.ts --quiz=immobase            # dry run
  *   npx tsx scripts/add-fiches-exam.ts --quiz=immobase --execute  # writes
  *   npx tsx scripts/add-fiches-exam.ts --quiz=immobase --replace --execute  # deletes the previous import first
+ *   add --variant=difficile for the harder set
  *
  * Refuses to run if the quiz already has fiches themes, unless --replace is
  * given (which also deletes their attempts, by cascade).
@@ -20,11 +21,14 @@ import { prisma } from "@/lib/prisma";
 import { questionInputSchema } from "@/lib/schemas";
 import { fichesMarkerPrefix, isFichesBranch } from "@/lib/fiches-exam";
 
+// --variant=difficile: the harder set (scripts/data/immobase_examen_fiches_difficile.json).
+const HARD = process.argv.includes("--variant=difficile");
+
 const EXECUTE = process.argv.includes("--execute");
 const REPLACE = process.argv.includes("--replace");
 const arg = (name: string) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split("=").slice(1).join("=");
 const quizQuery = arg("quiz");
-const file = arg("file") ?? "scripts/data/immobase_examen_fiches.json";
+const file = arg("file") ?? (HARD ? "scripts/data/immobase_examen_fiches_difficile.json" : "scripts/data/immobase_examen_fiches.json");
 
 const fileSchema = z.object({
   title: z.string(),
@@ -63,7 +67,7 @@ async function main() {
     return;
   }
   const quiz = quizzes[0];
-  const prefix = fichesMarkerPrefix(quiz.id);
+  const prefix = fichesMarkerPrefix(quiz.id, HARD ? "FICHES_DIFFICILE" : "FICHES");
   const existing = await prisma.theme.findMany({ where: { description: { startsWith: prefix } }, select: { id: true } });
 
   const total = parsed.data.themes.reduce((s, t) => s + t.questions.length, 0);
