@@ -17,8 +17,10 @@ export default function SessionPageClient({
   // mode=FICHES is the "Examen fiches ImmoBase": the simulator formula on the
   // questions written from the presentation sheets.
   const fiches = modeParam === "FICHES";
+  // mode=BLANC is the "Test à blanc": 3 questions graded like LE TEST.
+  const blanc = modeParam === "BLANC";
   const simulation = modeParam === "SIMULATION" || fiches;
-  const exam = modeParam === "EXAM" || simulation;
+  const exam = modeParam === "EXAM" || blanc || simulation;
   const mode = exam ? "QCM" : modeParam === "QCM" || modeParam === "REPONSE_LIBRE" ? modeParam : "ENTRAINEMENT";
   const onlyMissed = mode === "ENTRAINEMENT" && missed === "1";
   // Saved at the end of an exam, for the best grade shown next to each exam (lib/exam-results.ts).
@@ -26,7 +28,9 @@ export default function SessionPageClient({
     ? undefined
     : simulation
       ? `${fiches ? "FICHES" : "SIMULATION"}${branch ? `:${branch}` : ""}`
-      : "TEST";
+      : blanc
+        ? "BLANC"
+        : "TEST";
 
   const questionsParams = new URLSearchParams();
   if (simulation) {
@@ -34,6 +38,7 @@ export default function SessionPageClient({
     // branch=<key>: a single branch of the simulator ("test individuel").
     if (branch) questionsParams.set("branch", branch);
   }
+  else if (blanc) questionsParams.set("blanc", "1");
   else if (exam) questionsParams.set("exam", "1");
   else if (themeId) questionsParams.set("themeId", themeId);
   if (onlyMissed) questionsParams.set("status", "1");

@@ -178,6 +178,7 @@ export default function QuizSession({
           setStartedAt(Date.now());
           return;
         }
+        if (data.durationMs) setServerDurationMs(data.durationMs);
         let pool: SessionQuestion[] = data.themes.flatMap((t) => t.questions);
         if (section && section !== "all") pool = pool.filter((q) => q.section === section);
         pool = onlyMissed

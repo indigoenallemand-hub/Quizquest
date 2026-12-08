@@ -1,0 +1,44 @@
+{
+  "title": "Test à blanc",
+  "questions": [
+    {
+      "type": "QCM_SIMPLE",
+      "content": {
+        "enonce": "Quel est le délai de résiliation légal minimal d'un bail d'habitation (logement) ?",
+        "propositions": [
+          "1 mois, pour la fin d'un mois (comme pour une chambre meublée)",
+          "3 mois",
+          "6 mois, pour le prochain terme fixé par l'usage local"
+        ],
+        "reponse_correcte": "3 mois",
+        "explication": "Pour un logement, chaque partie peut résilier en respectant un délai de congé de 3 mois pour le terme fixé par l'usage local ou, à défaut, pour la fin d'un trimestre de bail. (Source : art. 266c CO)"
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "content": {
+        "enonce": "Pour un logement, quel est le montant maximal de la garantie de loyer que le bailleur peut exiger ?",
+        "propositions": [
+          "2 mois de loyer (charges comprises)",
+          "3 mois de loyer",
+          "4 mois de loyer ; 6 mois pour un logement meublé"
+        ],
+        "reponse_correcte": "3 mois de loyer",
+        "explication": "Pour un bail d'habitation, la garantie ne peut pas dépasser 3 mois de loyer ; elle est déposée sur un compte bancaire au nom du locataire. (Source : art. 257e CO)"
+      }
+    },
+    {
+      "type": "QCM_SIMPLE",
+      "content": {
+        "enonce": "Dans quel délai le locataire peut-il contester le loyer initial devant l'autorité de conciliation ?",
+        "propositions": [
+          "10 jours dès la signature du bail",
+          "3 mois dès l'entrée en vigueur du bail ; 6 mois en cas de pénurie",
+          "30 jours dès la réception de la chose"
+        ],
+        "reponse_correcte": "30 jours dès la réception de la chose",
+        "explication": "Le locataire peut contester le loyer initial comme abusif dans les 30 jours qui suivent la réception de la chose, notamment s'il y a été contraint ou si le loyer a sensiblement augmenté. (Source : art. 270 CO)"
+      }
+    }
+  ]
+}

@@ -10,6 +10,8 @@ import ExamLauncher from "@/components/ExamLauncher";
 import SimulationLauncher from "@/components/SimulationLauncher";
 import FichesExamLauncher from "@/components/FichesExamLauncher";
 import { fichesMarkerPrefix } from "@/lib/fiches-exam";
+import BlankExamLauncher from "@/components/BlankExamLauncher";
+import { blankMarker } from "@/lib/blank-exam";
 import { getBestGrades } from "@/lib/exam-results";
 import QuizCarousel from "@/components/QuizCarousel";
 import PointsSummary from "@/components/PointsSummary";
@@ -73,6 +75,7 @@ export default async function SharedQuizPlayPage({
   // The "Examen fiches" questions live in themes linked to no quiz (lib/fiches-exam.ts).
   // Best grade per exam, shown next to each exam to give a target to beat.
   const bestGrades = await getBestGrades(quiz.id, { guestAccessId });
+  const blankCount = await prisma.question.count({ where: { theme: { description: blankMarker(quiz.id) } } });
   const hasFichesExam = (await prisma.theme.count({ where: { description: { startsWith: fichesMarkerPrefix(quiz.id) } } })) > 0;
 
   return (
@@ -113,6 +116,7 @@ export default async function SharedQuizPlayPage({
       {chapters.length > 0 && <ExamLauncher href={`/share/${token}/session?mode=EXAM`} best={bestGrades["TEST"]} />}
       {chapters.length > 0 && <SimulationLauncher href={`/share/${token}/session?mode=SIMULATION`} best={bestGrades} />}
       {hasFichesExam && <FichesExamLauncher href={`/share/${token}/session?mode=FICHES`} best={bestGrades} />}
+      {blankCount > 0 && <BlankExamLauncher href={`/share/${token}/session?mode=BLANC`} count={blankCount} best={bestGrades["BLANC"]} />}
 
       {leaderboard.length > 0 && (
         <div className="mt-6">

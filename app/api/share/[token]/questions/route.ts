@@ -5,6 +5,7 @@ import { readGuestAccess } from "@/lib/guest-access";
 import { getQuestionStatuses } from "@/lib/question-progress";
 import { chapterTitles, drawExamQuestions } from "@/lib/exam";
 import { drawSimulation, isSimulationBranch } from "@/lib/simulation";
+import { BLANK_DURATION_MS, blankMarker } from "@/lib/blank-exam";
 import { drawFichesExam, fichesMarkerPrefix, isFichesBranch } from "@/lib/fiches-exam";
 
 export async function GET(request: Request, { params }: { params: Promise<{ token: string }> }) {
@@ -22,6 +23,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ toke
   // ?fiches=1: "Examen fiches ImmoBase", the simulator formula on the questions
   // written from the presentation sheets (see lib/fiches-exam.ts).
   const fiches = searchParams.get("fiches") === "1";
+  // ?blanc=1: "Test à blanc", the 3 questions of lib/blank-exam.ts.
+  const blanc = searchParams.get("blanc") === "1";
 
   const link = await prisma.guestAccess.findUnique({
     where: { token },
@@ -51,6 +54,19 @@ export async function GET(request: Request, { params }: { params: Promise<{ toke
 
   const guestAccessId = await readGuestAccess(token);
   if (!guestAccessId) return NextResponse.json({ error: "Accès expiré." }, { status: 401 });
+
+  if (blanc) {
+    const theme = await prisma.theme.findFirst({
+      where: { description: blankMarker(link.quiz.id) },
+      select: { id: true, title: true, questions: { select: { id: true, type: true, content: true, section: true } } },
+    });
+    return NextResponse.json({
+      durationMs: BLANK_DURATION_MS,
+      themes: theme
+        ? [{ id: theme.id, title: theme.title, questions: theme.questions.map((q) => ({ ...getPublicView(q), themeId: theme.id })) }]
+        : [],
+    });
+  }
 
   if (fiches) {
     const themes = await prisma.theme.findMany({
