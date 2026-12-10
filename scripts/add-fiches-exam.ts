@@ -8,7 +8,7 @@
  *   npx tsx scripts/add-fiches-exam.ts --quiz=immobase            # dry run
  *   npx tsx scripts/add-fiches-exam.ts --quiz=immobase --execute  # writes
  *   npx tsx scripts/add-fiches-exam.ts --quiz=immobase --replace --execute  # deletes the previous import first
- *   add --variant=difficile for the harder set
+ *   add --variant=difficile or --variant=3 for the other sets
  *
  * Refuses to run if the quiz already has fiches themes, unless --replace is
  * given (which also deletes their attempts, by cascade).
@@ -19,16 +19,19 @@ import path from "node:path";
 import { z } from "zod";
 import { prisma } from "@/lib/prisma";
 import { questionInputSchema } from "@/lib/schemas";
-import { fichesMarkerPrefix, isFichesBranch } from "@/lib/fiches-exam";
+import { fichesMarkerPrefix, fichesVariantFromParam, isFichesBranch } from "@/lib/fiches-exam";
 
-// --variant=difficile: the harder set (scripts/data/immobase_examen_fiches_difficile.json).
-const HARD = process.argv.includes("--variant=difficile");
+// --variant=difficile or --variant=3: another question set (lib/fiches-exam.ts
+// FICHES_VARIANTS), read by default from scripts/data/immobase_examen_fiches_<variant>.json.
+const variantArg = process.argv.find((a) => a.startsWith("--variant="))?.split("=")[1];
+const VARIANT = variantArg ? fichesVariantFromParam(variantArg) : "FICHES";
+if (!VARIANT) throw new Error(`Variante inconnue : ${variantArg}`);
 
 const EXECUTE = process.argv.includes("--execute");
 const REPLACE = process.argv.includes("--replace");
 const arg = (name: string) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split("=").slice(1).join("=");
 const quizQuery = arg("quiz");
-const file = arg("file") ?? (HARD ? "scripts/data/immobase_examen_fiches_difficile.json" : "scripts/data/immobase_examen_fiches.json");
+const file = arg("file") ?? (variantArg ? `scripts/data/immobase_examen_fiches_${variantArg}.json` : "scripts/data/immobase_examen_fiches.json");
 
 const fileSchema = z.object({
   title: z.string(),
@@ -67,7 +70,7 @@ async function main() {
     return;
   }
   const quiz = quizzes[0];
-  const prefix = fichesMarkerPrefix(quiz.id, HARD ? "FICHES_DIFFICILE" : "FICHES");
+  const prefix = fichesMarkerPrefix(quiz.id, VARIANT);
   const existing = await prisma.theme.findMany({ where: { description: { startsWith: prefix } }, select: { id: true } });
 
   const total = parsed.data.themes.reduce((s, t) => s + t.questions.length, 0);

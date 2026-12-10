@@ -7,7 +7,7 @@ import { getQuestionStatuses } from "@/lib/question-progress";
 import { chapterTitles, drawExamQuestions } from "@/lib/exam";
 import { drawSimulation, isSimulationBranch } from "@/lib/simulation";
 import { BLANK_DURATION_MS, blankMarker } from "@/lib/blank-exam";
-import { drawFichesExam, fichesMarkerPrefix, isFichesBranch } from "@/lib/fiches-exam";
+import { drawFichesExam, fichesMarkerPrefix, fichesVariantFromParam, isFichesBranch } from "@/lib/fiches-exam";
 
 // Returns the resolved, answer-safe question set for a full quiz session:
 // CALCUL questions get fresh server-generated variables on every call.
@@ -28,10 +28,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   const onlyBranch = branchParam && isSimulationBranch(branchParam) ? branchParam : undefined;
   // ?fiches=1: "Examen fiches ImmoBase", the simulator formula on the questions
   // written from the presentation sheets (see lib/fiches-exam.ts).
-  // &fiches=difficile: its harder set.
-  const fichesParam = searchParams.get("fiches");
-  const fiches = fichesParam === "1" || fichesParam === "difficile";
-  const fichesVariant = fichesParam === "difficile" ? "FICHES_DIFFICILE" : "FICHES";
+  // ?fiches=difficile or ?fiches=3: its other sets (FICHES_VARIANTS).
+  const fichesVariant = fichesVariantFromParam(searchParams.get("fiches")) ?? "FICHES";
+  const fiches = searchParams.has("fiches") && !!fichesVariantFromParam(searchParams.get("fiches"));
   // ?blanc=1: "Test à blanc", the 3 questions of lib/blank-exam.ts.
   const blanc = searchParams.get("blanc") === "1";
 

@@ -2,6 +2,7 @@
 
 import { use } from "react";
 import QuizSession from "@/components/QuizSession";
+import { FICHES_VARIANTS, isFichesVariant } from "@/lib/fiches-exam";
 
 export default function SessionPageClient({
   params,
@@ -16,8 +17,8 @@ export default function SessionPageClient({
   // mode=SIMULATION is the "Simulateur d'examen": 8 exams, one per branch.
   // mode=FICHES is the "Examen fiches ImmoBase": the simulator formula on the
   // questions written from the presentation sheets.
-  // mode=FICHES_DIFFICILE: its harder set.
-  const fiches = modeParam === "FICHES" || modeParam === "FICHES_DIFFICILE";
+  // mode=FICHES_DIFFICILE or FICHES_3: its other sets.
+  const fiches = isFichesVariant(modeParam);
   // mode=BLANC is the "Test à blanc": 3 questions graded like LE TEST.
   const blanc = modeParam === "BLANC";
   const simulation = modeParam === "SIMULATION" || fiches;
@@ -35,7 +36,7 @@ export default function SessionPageClient({
 
   const questionsParams = new URLSearchParams();
   if (simulation) {
-    questionsParams.set(fiches ? "fiches" : "simulation", modeParam === "FICHES_DIFFICILE" ? "difficile" : "1");
+    questionsParams.set(fiches ? "fiches" : "simulation", isFichesVariant(modeParam) ? FICHES_VARIANTS[modeParam].param : "1");
     // branch=<key>: a single branch of the simulator ("test individuel").
     if (branch) questionsParams.set("branch", branch);
   }

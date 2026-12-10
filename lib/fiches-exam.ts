@@ -17,15 +17,42 @@ export const FICHES_MARKER = "examen-fiches";
 export const FICHES_SECTION_MAIN = "Principale";
 export const FICHES_SECTION_BONUS = "Bonus";
 
-// Second, harder set ("Examen fiches ImmoBase – difficile", 400 questions,
-// some asked in the negative), same formula, its own marker and exam kind.
-export const FICHES_HARD_MARKER = "examen-fiches-difficile";
-export type FichesVariant = "FICHES" | "FICHES_DIFFICILE";
-export const FICHES_VARIANTS: FichesVariant[] = ["FICHES", "FICHES_DIFFICILE"];
-export const isFichesVariant = (v: string | null | undefined): v is FichesVariant => v === "FICHES" || v === "FICHES_DIFFICILE";
+// Each question set ("variant") is a separate exam with the same formula, its
+// own theme marker, exam kind (= the variant key, see lib/exam-results.ts),
+// ?fiches=<param> API value and launcher texts. FICHES is the original set;
+// FICHES_DIFFICILE and FICHES_3 are two sets of 400 harder questions, some
+// asked in the negative.
+export const FICHES_VARIANTS = {
+  FICHES: {
+    marker: FICHES_MARKER,
+    param: "1",
+    title: "EXAMEN FICHES IMMOBASE",
+    button: "Lancer l'examen fiches",
+    text: "Questions à 3 choix tirées des fiches de présentation ImmoBase (questions principales et bonus).",
+  },
+  FICHES_DIFFICILE: {
+    marker: "examen-fiches-difficile",
+    param: "difficile",
+    title: "EXAMEN FICHES IMMOBASE – DIFFICILE",
+    button: "Lancer l'examen fiches difficile",
+    text: "Version plus difficile : questions à 3 choix plus pointues sur les fiches de présentation ImmoBase, dont certaines posées à la négative.",
+  },
+  FICHES_3: {
+    marker: "examen-fiches-3",
+    param: "3",
+    title: "EXAMEN FICHES IMMOBASE – SÉRIE 3",
+    button: "Lancer l'examen fiches série 3",
+    text: "Troisième série : 400 nouvelles questions à 3 choix, du même niveau que la version difficile, dont certaines posées à la négative.",
+  },
+} as const;
+export type FichesVariant = keyof typeof FICHES_VARIANTS;
+export const FICHES_VARIANT_KEYS = Object.keys(FICHES_VARIANTS) as FichesVariant[];
+export const isFichesVariant = (v: string | null | undefined): v is FichesVariant => !!v && v in FICHES_VARIANTS;
+export const fichesVariantFromParam = (param: string | null): FichesVariant | undefined =>
+  FICHES_VARIANT_KEYS.find((k) => FICHES_VARIANTS[k].param === param);
 
 export const fichesMarkerPrefix = (quizId: string, variant: FichesVariant = "FICHES") =>
-  `${variant === "FICHES_DIFFICILE" ? FICHES_HARD_MARKER : FICHES_MARKER}:${quizId}:`;
+  `${FICHES_VARIANTS[variant].marker}:${quizId}:`;
 
 // Questions per branch: the 280-question breakdown of the Excel file.
 export const FICHES_PLAN: Record<string, number> = {
